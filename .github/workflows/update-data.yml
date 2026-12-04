@@ -1,0 +1,50 @@
+# Scheduled refresh of the site data from official Hong Kong Observatory products.
+# Times are UTC. HKT = UTC+8, so 23:17, 02:17, 05:17, 08:17, 11:17, 14:17 UTC
+# = 07:17, 10:17, 13:17, 16:17, 19:17, 22:17 HKT (six runs a day).
+name: Update weather data
+
+on:
+  schedule:
+    - cron: "17 23,2,5,8,11,14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-weather-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      # Change this to the folder that holds index.html in the repository (repo root = ".").
+      - name: Fetch official HKO data and rebuild site data
+        id: update
+        working-directory: .
+        run: python3 scripts/update_data.py
+
+      - name: Commit updated data
+        if: always() && steps.update.outcome != 'skipped'
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "Update weather data from HKO ($(TZ=Asia/Hong_Kong date '+%Y-%m-%d %H:%M HKT'))"
+            git push
+          fi
+
+      - name: Report failed HKO products
+        if: steps.update.outcome == 'failure'
+        run: |
+          echo "::error::One or more HKO products could not be fetched or parsed. Previous data was kept for those products. See data/update_status.json."
+          exit 1

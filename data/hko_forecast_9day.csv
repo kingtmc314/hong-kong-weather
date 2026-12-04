@@ -1,0 +1,10 @@
+forecast_date,weekday_en,weekday_tc,forecast_min_temp_c,forecast_max_temp_c,forecast_min_rh_pct,forecast_max_rh_pct,PSR,forecast_weather_en,forecast_weather_tc,forecast_wind_en,forecast_wind_tc
+2026-12-05,Saturday,星期六,24,27,80,95,Low,Mainly cloudy. One or two rain patches at first. Sunny intervals in the afternoon. Coastal mist at night.,大致多雲，初時有一兩陣雨。下午短暫時間有陽光。晚上沿岸有薄霧。,"East force 4 to 5, occasionally force 6 on high ground at first. Becoming southeast force 3 later.",東風4至5級，初時高地間中6級。後轉東南風3級。
+2026-12-06,Sunday,星期日,24,28,75,95,Low,Sunny periods. Coastal mist in the morning. Hot during the day.,部分時間有陽光。早上沿岸有薄霧。日間炎熱。,South to southeast force 2 to 3.,南至東南風2至3級。
+2026-12-07,Monday,星期一,25,28,80,95,Low,Sunny intervals and one or two showers. Visibility relatively low in some areas in the morning. Hot during the day.,短暫時間有陽光，有一兩陣驟雨。早上部分地區能見度較低。日間炎熱。,South to southeast force 3.,南至東南風3級。
+2026-12-08,Tuesday,星期二,24,28,80,95,Medium Low,Mainly cloudy with a few showers. Visibility relatively low in some areas in the morning and at night. Hot with sunny intervals during the day.,大致多雲，有幾陣驟雨。早晚部分地區能見度較低。日間短暫時間有陽光及炎熱。,South to southeast force 3.,南至東南風3級。
+2026-12-09,Wednesday,星期三,21,26,75,95,Medium Low,Mainly cloudy with a few showers. Visibility relatively low in some areas at first. Temperatures will fall gradually later.,大致多雲，有幾陣驟雨。初時部分地區能見度較低。稍後氣溫逐漸下降。,"Light winds force 2, becoming northeast force 4 later.",微風2級，後轉東北風4級。
+2026-12-10,Thursday,星期四,18,22,75,95,Medium,Cloudy with a few rain patches. Slightly cooler.,多雲，有幾陣雨。天氣稍涼。,North to northeast force 4 to 5.,北至東北風4至5級。
+2026-12-11,Friday,星期五,17,21,75,90,Medium Low,Mainly cloudy with a few rain patches. It will be cool.,大致多雲，有幾陣雨。天氣清涼。,"North to northeast force 5, occasionally force 6 on high ground.",北至東北風5級，高地間中6級。
+2026-12-12,Saturday,星期六,18,22,65,85,Low,Mainly cloudy. Sunny intervals during the day. Slightly cooler in the morning.,大致多雲，日間短暫時間有陽光。早上稍涼。,Northeast force 4 to 5.,東北風4至5級。
+2026-12-13,Sunday,星期日,20,24,65,85,Low,Mainly cloudy.,大致多雲。,"East to northeast force 4 to 5, occasionally force 6 offshore.",東至東北風4至5級，離岸間中6級。

@@ -1,0 +1,99 @@
+{
+ "run_started_hkt": "2026-12-04 14:57 HKT",
+ "products": {
+  "daily_element_2025": {
+   "ok": true,
+   "url": "https://www.hko.gov.hk/cis/individual_day/daily_2025.xml",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": ""
+  },
+  "daily_element_2026": {
+   "ok": true,
+   "url": "https://www.hko.gov.hk/cis/individual_day/daily_2026.xml",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": ""
+  },
+  "daily_extract_202612": {
+   "ok": true,
+   "url": "https://www.hko.gov.hk/cis/dailyExtract/dailyExtract_202612.xml",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": ""
+  },
+  "daily_extract_202611": {
+   "ok": true,
+   "url": "https://www.hko.gov.hk/cis/dailyExtract/dailyExtract_202611.xml",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": ""
+  },
+  "monthly_extract": {
+   "ok": true,
+   "url": "https://www.hko.gov.hk/cis/monthlyExtract/monthlyExtract.xml",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": "1715 months"
+  },
+  "yearly_extract": {
+   "ok": true,
+   "url": "https://www.hko.gov.hk/cis/yearlyExtract/yearlyExtract.xml",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": "135 years"
+  },
+  "forecast_9day": {
+   "ok": true,
+   "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": "issued 2026-12-04 11:30 HKT"
+  },
+  "current_weather_report": {
+   "ok": true,
+   "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=en",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": "issued 2026-12-04 14:02 HKT"
+  },
+  "warning_summary": {
+   "ok": true,
+   "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=en",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": ""
+  },
+  "month_forecast_en": {
+   "ok": true,
+   "url": "https://www.hko.gov.hk/en/wxinfo/month/month.htm",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": "period December 2026"
+  },
+  "month_forecast_tc": {
+   "ok": true,
+   "url": "https://www.hko.gov.hk/tc/wxinfo/month/month.htm",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": "period 2026年12月"
+  },
+  "season_forecast_en": {
+   "ok": true,
+   "url": "https://www.hko.gov.hk/en/wxinfo/season/season.htm",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": "period Winter 2026/27 (December 2026-February 2027)"
+  },
+  "season_forecast_tc": {
+   "ok": true,
+   "url": "https://www.hko.gov.hk/tc/wxinfo/season/season.htm",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": "period 2026/27年冬季（2026年12月-2027年2月）"
+  },
+  "annual_outlook_en": {
+   "ok": true,
+   "url": "https://www.hko.gov.hk/en/wxinfo/season/anlf.htm",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": ""
+  },
+  "annual_outlook_tc": {
+   "ok": true,
+   "url": "https://www.hko.gov.hk/tc/wxinfo/season/anlf.htm",
+   "retrieved_hkt": "2026-12-04 14:57 HKT",
+   "detail": ""
+  }
+ },
+ "errors": [],
+ "daily_rows_changed": 0,
+ "run_finished_hkt": "2026-12-04 14:57 HKT",
+ "observed_through": "2026-12-03"
+}

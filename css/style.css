@@ -1,0 +1,136 @@
+:root {
+  --nav-h: 48px;
+  --text: #111;
+  --muted: #555;
+  --line: #ccc;
+  --bg: #fff;
+  --obs: #1f4e79;
+  --obs-max: #b23a2a;
+  --obs-min: #2e7d8c;
+  --fc: #d2691e;
+  --band: rgba(210, 105, 30, 0.15);
+  --normal: #777;
+  --trend: #6a3d9a;
+  --hl: #c00000;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: auto; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Fixed navigation bar */
+.topnav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--nav-h);
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  z-index: 100;
+}
+.topnav__inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  height: 100%;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.topnav__brand {
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.topnav__links {
+  display: flex;
+  gap: 14px;
+  flex: 1;
+  overflow-x: auto;
+}
+.topnav__links a { color: var(--text); text-decoration: none; white-space: nowrap; }
+.topnav__links a:hover { text-decoration: underline; }
+
+.lang { display: flex; border: 1px solid var(--line); }
+.lang button {
+  border: 0;
+  background: #fff;
+  padding: 4px 10px;
+  font: inherit;
+  cursor: pointer;
+}
+.lang button + button { border-left: 1px solid var(--line); }
+.lang button[aria-pressed="true"] { background: #eee; font-weight: 600; }
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: calc(var(--nav-h) + 16px) 16px 32px;
+}
+
+.section { padding-top: 8px; margin-bottom: 32px; scroll-margin-top: calc(var(--nav-h) + 8px); }
+
+h1 { font-size: 1.6rem; margin: 8px 0; }
+h2 { font-size: 1.3rem; margin: 24px 0 8px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+h3 { font-size: 1.05rem; margin: 16px 0 4px; }
+
+.sub, .note { color: var(--muted); font-size: 0.92rem; }
+.brief { padding-left: 20px; }
+.brief li { margin: 6px 0; }
+
+.chart { margin: 20px 0 28px; padding: 0; }
+.chart figcaption p { margin: 2px 0 6px; color: var(--muted); font-size: 0.92rem; }
+.chart__controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 6px 0; font-size: 0.92rem; }
+.chart__plot { width: 100%; }
+.chart__plot svg { display: block; width: 100%; height: auto; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 0.88rem; margin: 4px 0 0; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { display: inline-block; width: 26px; height: 0; border-top: 2px solid; }
+.legend i.dashed { border-top-style: dashed; }
+.legend i.dotted { border-top-style: dotted; }
+.legend i.box { height: 12px; border: 0; }
+.legend i.dot { width: 10px; height: 10px; border: 0; border-radius: 50%; }
+
+.table-wrap { overflow-x: auto; }
+table.data { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+table.data th, table.data td { border: 1px solid var(--line); padding: 4px 8px; text-align: left; vertical-align: top; }
+table.data th { background: #f5f5f5; font-weight: 600; }
+table.data td.num { text-align: right; white-space: nowrap; }
+
+.footer { max-width: 1000px; margin: 0 auto; padding: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+
+.tip {
+  position: absolute;
+  pointer-events: none;
+  background: #fff;
+  border: 1px solid #999;
+  padding: 4px 6px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  display: none;
+  z-index: 50;
+}
+
+@media (max-width: 700px) {
+  :root { --nav-h: 132px; }
+  .topnav__inner { flex-wrap: wrap; padding: 6px 12px; row-gap: 4px; }
+  .topnav__links { order: 3; flex: 0 0 100%; width: 100%; flex-wrap: wrap; gap: 4px 14px; }
+  .lang { margin-left: auto; }
+}
+table.data td.nowrap, table.data th.nowrap { white-space: nowrap; }
+.topnav__links { margin-right: auto; }
+
+/* Long source URLs wrap so tables fit on phones */
+#sources-table td a { overflow-wrap: anywhere; }
