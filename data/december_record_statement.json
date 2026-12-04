@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03",
+  "daily_max_c": 28.9,
+  "daily_mean_c": 25.1,
+  "daily_min_c": 22.6,
+  "bulletin_time_hkt": "18:45 HKT, 3 Dec 2026",
+  "bulletin_source": "HKO press weather bulletin, as recorded in the 4 Dec 2026 snapshot (data/hk_weather_hko.json, december_records)",
+  "bulletin_confirmed_daily_max_record": true,
+  "bulletin_confirmed_daily_mean_record": false,
+  "previous_december_max_c": 28.7,
+  "previous_december_max_dates": ["1953-12-01", "2023-12-12"],
+  "text_en": "HKO press weather bulletin (18:45 HKT, 3 Dec 2026): the maximum temperature recorded at the Observatory was 28.9 degrees, the highest so far on record since 1884 for December.",
+  "text_tc": "天文台新聞稿天氣稿（2026 年 12 月 3 日 18:45）：天文台錄得的最高氣溫為 28.9 度，是自 1884 年以來十二月的最高紀錄。（譯自英文原稿）"
+}

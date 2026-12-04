@@ -1,50 +1,164 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-HK">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hong Kong Weather Desk — 4 December 2026</title>
-  <meta name="description" content="Hong Kong Observatory snapshot at 13:30 HKT on 4 December 2026. The Observatory maximum on 3 December was 28.9°C, the highest December temperature since 1884. Hot days of 27–28°C through 8 December, then a cold front and a forecast low of 17°C on 11 December.">
-  <meta name="theme-color" content="#14352f">
-  <link rel="canonical" href="https://kingtmc314.github.io/hong-kong-weather/">
-  <meta property="og:title" content="Hong Kong Weather Desk — 4 December 2026">
-  <meta property="og:description" content="HKO snapshot: 28.9°C on 3 December, the highest December temperature at the Observatory since 1884. No warnings in force. Hot through 8 December, then a cold front.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://kingtmc314.github.io/hong-kong-weather/">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="manifest" href="site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <title>Hong Kong Weather: History and Forecast</title>
+  <meta name="description" content="Hong Kong Observatory headquarters climate records since 1884, with official HKO forecasts.">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip" href="#content">Skip to content</a>
-  <div id="app" aria-busy="true">
-    <p class="loading" id="status">Loading the Hong Kong Observatory snapshot…</p>
-  </div>
-  <noscript>
-    <main class="wrap noscript-brief">
-      <h1>Hong Kong Weather Desk</h1>
-      <p>This page reads the Observatory snapshot in <a href="data/hk_weather_hko.json">data/hk_weather_hko.json</a>. Enable JavaScript for the full briefing, or open the data files directly.</p>
-      <p>Snapshot collected at 13:30 HKT on Friday 4 December 2026. Figures are from the Hong Kong Observatory. This copy does not update.</p>
-      <ul>
-        <li>3 December 2026 daily maximum at the Observatory: 28.9°C. The HKO press bulletin at 18:45 HKT called this the highest December temperature on record since 1884. The previous December record was 28.7°C, on 1 December 1953 and 12 December 2023.</li>
-        <li>The 3 December daily mean was 25.1°C, above the highest December daily mean in HKO’s daily series through 2025 (24.8°C on 4 December 2018). That comparison is from HKO data. The bulletin confirmed the daily maximum only.</li>
-        <li>4 December at the snapshot: cloudy and dry, about 25°C (25°C in the 13:00 report, 24.8°C at 13:20), no warnings in force, tropical cyclone track list NIL.</li>
-        <li>Forecast issued 11:30 HKT: highs of 27–28°C and lows of 24–25°C through Tuesday 8 December, then a midweek cold front. The Friday 11 December forecast is 17–21°C.</li>
-      </ul>
-      <p>
-        <a href="data/hk_weather_hko.json">JSON snapshot</a> ·
-        <a href="data/aws_observations.csv">Automatic weather stations</a> ·
-        <a href="data/nine_day_forecast.csv">9-day forecast</a> ·
-        <a href="data/daily_extract_nov_dec_2026.csv">Daily extract</a> ·
-        <a href="data/monthly_2026_vs_normals.csv">Monthly 2026</a> ·
-        <a href="data/tides_quarry_bay_4_13_dec_2026.csv">Quarry Bay tides</a> ·
-        <a href="data/analysis_notes.md">Analysis notes</a>
-      </p>
-    </main>
-  </noscript>
+  <header class="topnav" id="topnav">
+    <div class="topnav__inner">
+      <a class="topnav__brand" href="#briefing" data-i18n="brand">香港天氣：歷年數據與預測</a>
+      <nav class="topnav__links" aria-label="Sections" data-i18n-aria="nav_aria">
+        <a href="#briefing" data-i18n="nav_briefing">簡報</a>
+        <a href="#history" data-i18n="nav_history">歷年圖表</a>
+        <a href="#forecast" data-i18n="nav_forecast">預測</a>
+        <a href="#december" data-i18n="nav_december">十二月紀錄</a>
+        <a href="#sources" data-i18n="nav_sources">資料來源</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language / 語言">
+        <button type="button" data-lang="tc" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="content">
+    <section id="briefing" class="section">
+      <h1 data-i18n="title">香港天氣：歷年數據與預測</h1>
+      <p class="sub" data-i18n="subtitle">香港天文台總部紀錄（1884 年起）及天文台官方預測。數據截至 2026 年 12 月 3 日。</p>
+      <h2 data-i18n="briefing_h">簡報（2026 年 12 月 4 日）</h2>
+      <ul class="brief" id="brief-list"></ul>
+    </section>
+
+    <section id="history" class="section">
+      <h2 data-i18n="history_h">歷年圖表</h2>
+
+      <figure class="chart">
+        <figcaption>
+          <h3 data-i18n="c1_title">每年平均氣溫，1885–2025</h3>
+          <p data-i18n="c1_desc">實線：觀測的每年平均氣溫。虛線：線性趨勢（本研究以天文台數據計算）。</p>
+        </figcaption>
+        <div class="chart__controls">
+          <label><input type="checkbox" id="c1-trend-long" checked> <span data-i18n="trend_long">趨勢 1885–2025</span></label>
+          <label><input type="checkbox" id="c1-trend-recent" checked> <span data-i18n="trend_recent">趨勢 1996–2025</span></label>
+          <label><input type="checkbox" id="c1-normal" checked> <span data-i18n="normal_1991_2020">1991–2020 正常值</span></label>
+        </div>
+        <div id="chart-annual-temp" class="chart__plot"></div>
+        <p class="note" data-i18n="c1_note"></p>
+      </figure>
+
+      <figure class="chart">
+        <figcaption>
+          <h3 data-i18n="c2_title">每年總雨量，1884–2025，及 2026 年全年展望</h3>
+          <p data-i18n="c2_desc">直條：觀測的每年總雨量。2026 年：截至 12 月 3 日的累積雨量（觀測），以及天文台全年展望的雨量範圍 2400–3000 毫米。</p>
+        </figcaption>
+        <div id="chart-annual-rain" class="chart__plot"></div>
+        <p class="note" data-i18n="c2_note"></p>
+      </figure>
+
+      <figure class="chart">
+        <figcaption>
+          <h3 data-i18n="c3_title">2026 年每月平均氣溫與正常值比較</h3>
+          <p data-i18n="c3_desc">直條：2026 年每月平均氣溫減 1991–2020 正常值（本研究計算）。</p>
+        </figcaption>
+        <div class="chart__controls">
+          <label for="c3-year" data-i18n="year_label">年份</label>
+          <select id="c3-year"></select>
+        </div>
+        <div id="chart-monthly-anom" class="chart__plot"></div>
+        <p class="note" data-i18n="c3_note"></p>
+      </figure>
+    </section>
+
+    <section id="forecast" class="section">
+      <h2 data-i18n="forecast_h">歷年數據＋未來預測</h2>
+
+      <figure class="chart">
+        <figcaption>
+          <h3 data-i18n="c4_title">每日氣溫：觀測（2026 年 10 月 1 日–12 月 3 日）及九日預報（12 月 5–13 日）</h3>
+          <p data-i18n="c4_desc">實線：觀測的每日最高、平均、最低氣溫。虛線及淺色帶：九日預報的每日最高（上限）及最低（下限）氣溫。點線：1991–2020 每日正常值。</p>
+        </figcaption>
+        <div class="chart__controls">
+          <label for="c4-start" data-i18n="show_from">顯示由</label>
+          <select id="c4-start">
+            <option value="2026-10-01">2026-10-01</option>
+            <option value="2026-11-01" selected>2026-11-01</option>
+            <option value="2026-11-15">2026-11-15</option>
+          </select>
+          <label><input type="checkbox" id="c4-normal" checked> <span data-i18n="daily_normal">每日正常值</span></label>
+        </div>
+        <div id="chart-daily" class="chart__plot"></div>
+        <p class="note" data-i18n="c4_note"></p>
+      </figure>
+
+      <h3 data-i18n="f9_h">九日天氣預報（天文台，2026 年 12 月 4 日 11:30 發出）</h3>
+      <div class="table-wrap">
+        <table id="f9-table" class="data"></table>
+      </div>
+
+      <h3 data-i18n="outlook_h">天文台月預報、季度預報及全年展望</h3>
+      <div class="table-wrap">
+        <table id="outlook-table" class="data"></table>
+      </div>
+      <p class="note" data-i18n="outlook_note"></p>
+    </section>
+
+    <section id="december" class="section">
+      <h2 data-i18n="december_h">十二月紀錄</h2>
+      <figure class="chart">
+        <figcaption>
+          <h3 data-i18n="c5_title">每年十二月的最高每日最高氣溫，1884–2026</h3>
+          <p data-i18n="c5_desc">每點為該年十二月內最高的每日最高氣溫。2026 年只包括 12 月 1–3 日。</p>
+        </figcaption>
+        <div class="chart__controls">
+          <label for="c5-var" data-i18n="variable">變量</label>
+          <select id="c5-var">
+            <option value="max" data-i18n="var_max">每日最高氣溫</option>
+            <option value="mean" data-i18n="var_mean">每日平均氣溫</option>
+          </select>
+        </div>
+        <div id="chart-dec-extremes" class="chart__plot"></div>
+        <p class="note" data-i18n="c5_note"></p>
+      </figure>
+
+      <figure class="chart">
+        <figcaption>
+          <h3 data-i18n="c6_title">歷來十二月每日氣溫分佈</h3>
+          <p data-i18n="c6_desc">每個十二月日子一點（1884–2026）。紅點：2026 年 12 月 1–3 日。</p>
+        </figcaption>
+        <div class="chart__controls">
+          <label for="c6-var" data-i18n="variable">變量</label>
+          <select id="c6-var">
+            <option value="max" data-i18n="var_max">每日最高氣溫</option>
+            <option value="mean" data-i18n="var_mean">每日平均氣溫</option>
+            <option value="min" data-i18n="var_min">每日最低氣溫</option>
+          </select>
+        </div>
+        <div id="chart-dec-daily" class="chart__plot"></div>
+        <p class="note" data-i18n="c6_note"></p>
+      </figure>
+    </section>
+
+    <section id="sources" class="section">
+      <h2 data-i18n="sources_h">資料來源</h2>
+      <p data-i18n="sources_intro">所有數據均來自香港天文台官方產品（hko.gov.hk 及 data.weather.gov.hk）。擷取時間：2026 年 12 月 4 日 14:30–14:42（香港時間）。</p>
+      <div class="table-wrap">
+        <table id="sources-table" class="data"></table>
+      </div>
+      <p class="note" id="update-status" hidden></p>
+      <p class="note" data-i18n="sources_note">「天文台表述」指天文台原文；「本研究計算」指以天文台數據計算的比較或趨勢。本頁並非天文台官方網站。</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footer">數據來源：香港天文台。靜態網站，數據由 GitHub Actions 定時更新。</p>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/charts.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

@@ -1,0 +1,34 @@
+{
+  "note": "Official HKO categorical outlooks, transcribed from HKO pages (English and Traditional Chinese versions). No numeric temperature forecast is published in these products except the ranges noted.",
+  "products": [
+    {
+      "product": "Monthly Forecast",
+      "valid_period": "December 2026",
+      "assessment_date": "2026-11-27",
+      "temperature": {"en": "above-normal", "tc": "高於正常", "numeric_range": null},
+      "rainfall": {"en": "normal to above-normal", "tc": "正常至偏多", "numeric_range": null},
+      "source_url_en": "https://www.hko.gov.hk/en/wxinfo/month/month.htm",
+      "source_url_tc": "https://www.hko.gov.hk/tc/wxinfo/month/month.htm"
+    },
+    {
+      "product": "Seasonal Forecast",
+      "valid_period": "Winter 2026/27 (December 2026 - February 2027)",
+      "assessment_date": "2026-11-27",
+      "temperature": {"en": "normal to above-normal", "tc": "正常至偏高", "numeric_range": null},
+      "rainfall": {"en": "normal to above-normal", "tc": "正常至偏多", "numeric_range": null},
+      "cold_days": {"en": "normal to below-normal, about 6 to 14 days", "tc": "正常至偏少，約6至14日", "range_days": [6, 14], "normal_range_days": [9, 17], "definition": "Cold weather refers to temperatures falling to 12°C or below"},
+      "source_url_en": "https://www.hko.gov.hk/en/wxinfo/season/season.htm",
+      "source_url_tc": "https://www.hko.gov.hk/tc/wxinfo/season/season.htm"
+    },
+    {
+      "product": "Annual Outlook",
+      "valid_period": "Year 2026",
+      "assessment_date": "2026-07-31",
+      "annual_rainfall": {"en": "Normal to above normal (between 2400 and 3000 mm)", "tc": "正常至偏多 (介乎2400至3000毫米)", "range_mm": [2400, 3000]},
+      "tropical_cyclones_within_500km": {"en": "Near normal (4 to 7)", "tc": "接近正常 (4至7個)", "range_count": [4, 7]},
+      "annual_mean_temperature": {"en": "Above normal", "tc": "偏高", "numeric_range": null},
+      "source_url_en": "https://www.hko.gov.hk/en/wxinfo/season/anlf.htm",
+      "source_url_tc": "https://www.hko.gov.hk/tc/wxinfo/season/anlf.htm"
+    }
+  ]
+}
