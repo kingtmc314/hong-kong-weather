@@ -14,6 +14,10 @@
       <a class="topnav__brand" href="#map-section" data-i18n="brand">香港天氣分析</a>
       <nav class="topnav__links" aria-label="Sections" data-i18n-aria="nav_aria">
         <a href="#map-section" data-i18n="nav_map">地圖</a>
+        <a href="#observations" data-i18n="nav_obs">觀測</a>
+        <a href="#warnings" data-i18n="nav_warnings">警告</a>
+        <a href="#radar" data-i18n="nav_radar">雷達</a>
+        <a href="#tides" data-i18n="nav_tides">潮汐</a>
         <a href="#briefing" data-i18n="nav_briefing">簡報</a>
         <a href="#history" data-i18n="nav_history">歷年圖表</a>
         <a href="#forecast" data-i18n="nav_forecast">預測</a>
@@ -33,6 +37,7 @@
       <div class="stat"><div class="stat__k" data-i18n="sb_hq_temp">天文台總部氣溫</div><div class="stat__v" id="sb-temp">—</div><div class="stat__s" id="sb-temp-t"></div></div>
       <div class="stat"><div class="stat__k" data-i18n="sb_hq_rh">相對濕度</div><div class="stat__v" id="sb-rh">—</div><div class="stat__s" id="sb-rh-t"></div></div>
       <div class="stat"><div class="stat__k" data-i18n="sb_hq_pressure">平均海平面氣壓</div><div class="stat__v" id="sb-mslp">—</div><div class="stat__s" id="sb-mslp-t"></div></div>
+      <div class="stat"><div class="stat__k" data-i18n="sb_uv">紫外線指數（京士柏）</div><div class="stat__v" id="sb-uv">—</div><div class="stat__s" id="sb-uv-t"></div></div>
       <div class="stat stat--text"><div class="stat__k" data-i18n="sb_warnings">天氣警告及信號</div><div class="stat__v" id="sb-warn">—</div><div class="stat__s" id="sb-warn-t"></div></div>
       <div class="stat"><div class="stat__k" data-i18n="sb_stations">地圖氣象站</div><div class="stat__v" id="sb-stn">—</div><div class="stat__s" id="sb-stn-t"></div></div>
       <div class="stat"><div class="stat__k" data-i18n="sb_updated">數據更新</div><div class="stat__v" id="sb-upd">—</div><div class="stat__s" id="sb-upd-t"></div></div>
@@ -55,6 +60,12 @@
               <button type="button" data-metric="temperature" aria-pressed="true" data-i18n="m_temperature">氣溫</button>
               <button type="button" data-metric="rain" aria-pressed="false" data-i18n="m_rain">過去一小時雨量</button>
               <button type="button" data-metric="wind" aria-pressed="false" data-i18n="m_wind">風速</button>
+              <button type="button" data-metric="gust" aria-pressed="false" data-i18n="m_gust">陣風</button>
+              <button type="button" data-metric="humidity" aria-pressed="false" data-i18n="m_humidity">相對濕度</button>
+              <button type="button" data-metric="pressure" aria-pressed="false" data-i18n="m_pressure">氣壓</button>
+              <button type="button" data-metric="visibility" aria-pressed="false" data-i18n="m_visibility">能見度</button>
+              <button type="button" data-metric="solar" aria-pressed="false" data-i18n="m_solar">太陽輻射</button>
+              <button type="button" data-metric="heat" aria-pressed="false" data-i18n="m_heat">酷熱指數</button>
               <button type="button" data-metric="type" aria-pressed="false" data-i18n="m_type">站類</button>
             </div>
           </div>
@@ -70,10 +81,110 @@
       </div>
     </section>
 
+    <section id="observations" class="section">
+      <div class="section__head">
+        <h2 data-i18n="obs_h">天氣觀測（天文台官方）</h2>
+        <span class="section__tag" id="obs-tag"></span>
+      </div>
+      <p class="sub" data-i18n="obs_intro">紫外線指數、能見度、閃電、分區雨量及氣溫、昨日天氣及輻射水平、香港暑熱指數及濕球黑球溫度，均來自香港天文台官方開放數據。瀏覽器會直接向天文台讀取最新數據；如讀取失敗，則顯示自動更新時儲存的快照。</p>
+      <div class="obs-panels">
+        <div class="panel" id="uv-panel">
+          <div class="panel__h"><h3 data-i18n="uv_h">紫外線指數</h3><span class="t" id="uv-src"></span></div>
+          <div class="panel__b" id="uv-body"></div>
+        </div>
+        <div class="panel" id="vis-panel">
+          <div class="panel__h"><h3 data-i18n="vis_h">最新十分鐘平均能見度</h3><span class="t" id="vis-src"></span></div>
+          <div class="panel__b" id="vis-body"></div>
+        </div>
+        <div class="panel" id="lhl-panel">
+          <div class="panel__h"><h3 data-i18n="lhl_h">閃電</h3><span class="t" id="lhl-src"></span></div>
+          <div class="panel__b" id="lhl-body"></div>
+        </div>
+        <div class="panel panel--wide" id="district-panel">
+          <div class="panel__h"><h3 data-i18n="district_h">分區雨量及氣溫（本港地區天氣報告）</h3><span class="t" id="district-src"></span></div>
+          <div class="panel__b" id="district-body"></div>
+        </div>
+        <div class="panel panel--wide" id="heat-panel">
+          <div class="panel__h"><h3 data-i18n="heat_h">香港暑熱指數及濕球黑球溫度</h3><span class="t" id="heat-src"></span></div>
+          <div class="panel__b" id="heat-body"></div>
+        </div>
+        <div class="panel panel--wide" id="ryes-panel">
+          <div class="panel__h"><h3 data-i18n="ryes_h">昨日天氣及輻射水平</h3><span class="t" id="ryes-src"></span></div>
+          <div class="panel__b" id="ryes-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="warnings" class="section">
+      <div class="section__head">
+        <h2 data-i18n="warn_h">天氣警告及特別天氣提示</h2>
+        <span class="section__tag" id="warn-tag"></span>
+      </div>
+      <div class="obs-panels">
+        <div class="panel">
+          <div class="panel__h"><h3 data-i18n="warnsum_h">天氣警告一覽</h3><span class="t" id="warnsum-src"></span></div>
+          <div class="panel__b" id="warnsum-body"></div>
+        </div>
+        <div class="panel">
+          <div class="panel__h"><h3 data-i18n="warninfo_h">詳細天氣警告資訊</h3><span class="t" id="warninfo-src"></span></div>
+          <div class="panel__b" id="warninfo-body"></div>
+        </div>
+        <div class="panel panel--wide">
+          <div class="panel__h"><h3 data-i18n="swt_h">特別天氣提示</h3><span class="t" id="swt-src"></span></div>
+          <div class="panel__b" id="swt-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="radar" class="section">
+      <div class="section__head">
+        <h2 data-i18n="radar_h">天氣雷達圖像</h2>
+        <span class="section__tag" id="radar-tag"></span>
+      </div>
+      <p class="sub" data-i18n="radar_intro">天文台官方天氣雷達圖像，直接由天文台網站載入。圖像時間為天文台雷達圖像清單所載的香港時間。</p>
+      <figure class="chart">
+        <div class="chart__controls" id="radar-controls">
+          <span data-i18n="radar_range">範圍</span>
+          <div class="seg" id="radar-range" role="group"></div>
+          <label for="radar-frame" data-i18n="radar_frame">圖像時間（香港時間）</label>
+          <select id="radar-frame"></select>
+          <button type="button" class="btn-mini" id="radar-prev" aria-label="Previous frame">◀</button>
+          <button type="button" class="btn-mini" id="radar-play" data-i18n="radar_play">播放</button>
+          <button type="button" class="btn-mini" id="radar-next" aria-label="Next frame">▶</button>
+        </div>
+        <div class="radar-stage"><img id="radar-img" alt="" decoding="async"></div>
+        <p class="note" id="radar-note"></p>
+      </figure>
+    </section>
+
+    <section id="tides" class="section">
+      <div class="section__head">
+        <h2 data-i18n="tides_h">天文潮汐</h2>
+        <span class="section__tag" id="tides-tag"></span>
+      </div>
+      <p class="sub" data-i18n="tides_intro">天文台官方天文潮汐預測（每小時天文潮汐高度，以及天文漲潮和退潮的時間和高度）。這是天文潮汐預測，不一定是實測水位。</p>
+      <figure class="chart">
+        <div class="chart__controls">
+          <label for="tide-station" data-i18n="tide_station">潮汐站</label>
+          <select id="tide-station"></select>
+          <label for="tide-date" data-i18n="tide_date">日期</label>
+          <select id="tide-date"></select>
+          <label><input type="checkbox" id="tide-3day"> <span data-i18n="tide_3day">顯示三日</span></label>
+        </div>
+        <div id="chart-tide" class="chart__plot"></div>
+        <div class="table-wrap tide-table-wrap"><table id="tide-table" class="data"></table></div>
+        <p class="note" id="tide-note"></p>
+      </figure>
+    </section>
+
     <section id="briefing" class="section">
       <div class="section__head">
         <h2 data-i18n="briefing_h">簡報</h2>
         <span class="section__tag" data-i18n="subtitle_short">天文台總部（1884 年起）· 全港</span>
+      </div>
+      <div class="panel local-fc" id="local-forecast">
+        <div class="panel__h"><h3 data-i18n="flw_h">本港地區天氣預報（天文台）</h3><span class="t" id="flw-src"></span></div>
+        <div class="panel__b" id="flw-body"></div>
       </div>
       <div class="brief-grid">
         <div class="panel">
@@ -220,5 +331,6 @@
   <script src="js/charts.js"></script>
   <script src="js/app.js"></script>
   <script src="js/map.js"></script>
+  <script src="js/observations.js"></script>
 </body>
 </html>

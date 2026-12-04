@@ -799,6 +799,18 @@ def build_sources(site):
         "month_forecast": ("Monthly Forecast", "月預報"),
         "season_forecast": ("Seasonal Forecast", "季度預報"),
         "annual_outlook": ("Annual Outlook", "全年展望"),
+        "obs_current_report_rhrread": ("Current Weather Report: UV index, district rainfall, regional temperatures, lightning occurrence (English and Traditional Chinese); loaded live in the browser, snapshot as fallback", "本港地區天氣報告：紫外線指數、分區雨量、各區氣溫、閃電（英文及繁體中文）；瀏覽器直接讀取最新數據，快照作後備"),
+        "obs_local_forecast_flw": ("Local Weather Forecast (English and Traditional Chinese); loaded live in the browser, snapshot as fallback", "本港地區天氣預報（英文及繁體中文）；瀏覽器直接讀取最新數據，快照作後備"),
+        "obs_warning_summary_warnsum": ("Weather Warning Summary (English and Traditional Chinese); loaded live in the browser, snapshot as fallback", "天氣警告一覽（英文及繁體中文）；瀏覽器直接讀取最新數據，快照作後備"),
+        "obs_warning_info": ("Detailed Weather Warning Information (English and Traditional Chinese); loaded live in the browser, snapshot as fallback", "詳細天氣警告資訊（英文及繁體中文）；瀏覽器直接讀取最新數據，快照作後備"),
+        "obs_special_tips_swt": ("Special Weather Tips (English and Traditional Chinese); loaded live in the browser, snapshot as fallback", "特別天氣提示（英文及繁體中文）；瀏覽器直接讀取最新數據，快照作後備"),
+        "obs_visibility_ltmv": ("Latest 10-minute mean visibility (LTMV; English and Traditional Chinese); loaded live in the browser, snapshot as fallback", "最新十分鐘平均能見度（LTMV；英文及繁體中文）；瀏覽器直接讀取最新數據，快照作後備"),
+        "obs_lightning_lhl": ("Cloud-to-ground and cloud-to-cloud lightning counts by region (LHL; English and Traditional Chinese); loaded live in the browser, snapshot as fallback", "各區雲對地及雲間閃電次數（LHL；英文及繁體中文）；瀏覽器直接讀取最新數據，快照作後備"),
+        "obs_yesterday_ryes": ("Yesterday's Weather and Radiation Level Report (RYES), per station, including environmental gamma radiation dose rate (English and Traditional Chinese); loaded live in the browser, snapshot as fallback", "昨日天氣及輻射水平報告（RYES），各氣象站，包括環境伽瑪輻射劑量率（英文及繁體中文）；瀏覽器直接讀取最新數據，快照作後備"),
+        "obs_heat_index_hkhi": ("Hong Kong Heat Index: 10 most recent 10-minute means (CSV, English and Traditional Chinese); snapshot", "香港暑熱指數：最近十個十分鐘平均（CSV，英文及繁體中文）；快照"),
+        "obs_wbgt": ("Wet Bulb Globe Temperature: 10 most recent 60-minute means (CSV, English and Traditional Chinese); snapshot", "濕球黑球溫度：最近十個六十分鐘平均（CSV，英文及繁體中文）；快照"),
+        "obs_tides": ("Hourly heights of astronomical tides (HHOT) and times and heights of astronomical high and low tides (HLT), 14 tide stations, current and next month; loaded live in the browser, snapshot as fallback", "每小時天文潮汐高度（HHOT）及天文漲潮和退潮的時間和高度（HLT），14 個潮汐站，本月及下月；瀏覽器直接讀取最新數據，快照作後備"),
+        "obs_radar": ("HKO radar image list used by the official radar pages (official radar image URLs with HKT frame times; images are hotlinked from HKO, not stored)", "天文台雷達圖像頁面所用的雷達圖像清單（官方雷達圖像網址及香港時間；圖像直接由天文台載入，本站不儲存）"),
     }
     seen = {}
     for key, info in prods.items():
@@ -878,6 +890,35 @@ def main():
                                     ", ".join(sorted(k[len('station_climate_'):] for k in bad)))
     except Exception as e:  # noqa
         status["errors"].append(f"stations: station data update failed: {e}")
+
+    # Official observation products for the Observations / Warnings / Radar / Tides sections
+    # (UV index, visibility, lightning, tides, local forecast, warnings, special tips, regional rainfall and
+    # temperature, yesterday's weather and radiation, Hong Kong Heat Index, WBGT, radar image list).
+    # Snapshot: data/observations.json. Failures keep the previous snapshot for that product.
+    try:
+        import observations_data
+        obs_status, obs_errors, obs = observations_data.update_observations(DATA)
+        for k, v in obs_status.items():
+            status["products"]["obs_" + k] = v
+        status["errors"].extend("observations: " + e for e in obs_errors)
+        # The Local Weather Forecast in the briefing comes from flw; refresh it from the snapshot just taken.
+        flw = (obs.get("products") or {}).get("local_forecast_flw")
+        if flw and not flw.get("snapshot_kept_from_previous") and obs_status.get("local_forecast_flw", {}).get("ok"):
+            cur = dict(site.get("current", {}))
+            for lang, suffix in (("en", "en"), ("tc", "tc")):
+                f = flw.get(lang) or {}
+                if f.get("forecastDesc"):
+                    cur["local_forecast_" + suffix] = f["forecastDesc"]
+                if f.get("outlook"):
+                    cur["outlook_" + suffix] = f["outlook"]
+                if f.get("updateTime"):
+                    cur["local_forecast_issued"] = iso_from_hko(f["updateTime"])
+            site["current"] = cur
+        site["sources"] = build_sources(site)
+        with open(os.path.join(DATA, "history_forecast.json"), "w", encoding="utf-8") as f:
+            json.dump(site, f, ensure_ascii=False, separators=(",", ":"))
+    except Exception as e:  # noqa
+        status["errors"].append(f"observations: observation snapshot failed: {e}")
 
     status["run_finished_hkt"] = hkt_str()
     status["observed_through"] = site["meta"]["observed_through"]

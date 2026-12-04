@@ -32,7 +32,9 @@
   const T = {
     tc: {
       kind: { manned: "有人氣象站", aws: "自動氣象站", buoy: "自動氣象浮標", wind: "自動測風站", rainfall: "自動雨量站", rainfall_hourly: "過去一小時雨量站", visibility: "能見度站" },
-      metric: { temperature: "氣溫 (°C)", rain: "過去一小時雨量 (毫米)", wind: "10 分鐘平均風速 (公里/小時)" },
+      metric: { temperature: "氣溫 (°C)", rain: "過去一小時雨量 (毫米)", wind: "10 分鐘平均風速 (公里/小時)",
+        gust: "陣風 (公里/小時)", humidity: "相對濕度 (%)", pressure: "平均海平面氣壓 (百帕斯卡)", visibility: "10 分鐘平均能見度 (公里)",
+        solar: "太陽總輻射 (瓦/平方米)", heat: "酷熱指數" },
       cur: {
         temperature_c: ["氣溫", "°C"], rh_pct: ["相對濕度", "%"], mslp_hpa: ["平均海平面氣壓", "百帕斯卡"],
         max_temp_since_midnight_c: ["午夜至今最高氣溫", "°C"], min_temp_since_midnight_c: ["午夜至今最低氣溫", "°C"],
@@ -80,7 +82,9 @@
     },
     en: {
       kind: { manned: "Manned weather station", aws: "Automatic weather station", buoy: "Automatic weather buoy", wind: "Automatic wind station", rainfall: "Automatic rainfall station", rainfall_hourly: "Past-hour rainfall station", visibility: "Visibility station" },
-      metric: { temperature: "Temperature (°C)", rain: "Rainfall in the past hour (mm)", wind: "10-minute mean wind speed (km/h)" },
+      metric: { temperature: "Temperature (°C)", rain: "Rainfall in the past hour (mm)", wind: "10-minute mean wind speed (km/h)",
+        gust: "Gust (km/h)", humidity: "Relative humidity (%)", pressure: "Mean sea-level pressure (hPa)", visibility: "10-minute mean visibility (km)",
+        solar: "Global solar radiation (W/m²)", heat: "Heat index" },
       cur: {
         temperature_c: ["Air temperature", "°C"], rh_pct: ["Relative humidity", "%"], mslp_hpa: ["Mean sea-level pressure", "hPa"],
         max_temp_since_midnight_c: ["Max temperature since midnight", "°C"], min_temp_since_midnight_c: ["Min temperature since midnight", "°C"],
@@ -150,18 +154,34 @@
     }
     return stops[stops.length - 1][1];
   }
-  const METRIC_KEY = { temperature: "temperature_c", rain: "rainfall_past_hour_mm", wind: "wind_speed_kmh" };
+  const METRIC_KEY = { temperature: "temperature_c", rain: "rainfall_past_hour_mm", wind: "wind_speed_kmh",
+    gust: "wind_gust_kmh", humidity: "rh_pct", pressure: "mslp_hpa", visibility: "visibility", solar: "solar_global_wm2", heat: "heat_index" };
+  const METRIC_STOPS = {
+    temperature: TEMP_STOPS, rain: RAIN_STOPS, wind: WIND_STOPS,
+    gust: [[0, "#2b3d5c"], [20, "#3d8fb8"], [40, "#5fd39a"], [60, "#e6d35a"], [80, "#f29a45"], [110, "#e8483f"]],
+    humidity: [[30, "#e6d35a"], [50, "#5fd39a"], [70, "#3fb6d9"], [85, "#3d6fb8"], [100, "#3b4fa8"]],
+    pressure: [[1000, "#c792ea"], [1008, "#5b9cf5"], [1014, "#3fb6d9"], [1018, "#5fd39a"], [1024, "#e6d35a"]],
+    visibility: [[0, "#e8483f"], [2, "#f29a45"], [5, "#e6d35a"], [10, "#5fd39a"], [20, "#3fb6d9"], [40, "#3b6fd8"]],
+    solar: [[0, "#2b3d5c"], [200, "#3d6fb8"], [400, "#3fb6d9"], [600, "#e6d35a"], [800, "#f29a45"], [1000, "#e8483f"]],
+    heat: [[15, "#3b6fd8"], [20, "#3fb6d9"], [25, "#5fd39a"], [28, "#e6d35a"], [31, "#f29a45"], [34, "#e8483f"]]
+  };
+  // Official values are numbers, except visibility which HKO publishes as text such as "30 km".
+  function numeric(v) {
+    if (typeof v === "number") return Number.isFinite(v) ? v : null;
+    if (typeof v === "string") { const m = /^\s*(\d+(?:\.\d+)?)\s*(km|公里)?\s*$/.exec(v); return m ? Number(m[1]) : null; }
+    return null;
+  }
   function metricValue(s) {
     const k = METRIC_KEY[metric];
     const c = (s.current || {})[k];
-    if (!c || c.value == null || typeof c.value !== "number") return null;
-    return c.value;
+    if (!c || c.value == null) return null;
+    return numeric(c.value);
   }
   function markerColor(s) {
     if (metric === "type") return TYPE_COLORS[s.kind] || "#8fa1ba";
     const v = metricValue(s);
     if (v == null) return null;
-    return ramp(metric === "temperature" ? TEMP_STOPS : metric === "rain" ? RAIN_STOPS : WIND_STOPS, v);
+    return ramp(METRIC_STOPS[metric] || TEMP_STOPS, v);
   }
   function shapeClass(s) {
     if (s.kind === "manned") return "manned";
@@ -206,7 +226,7 @@
     let val = "";
     if (metric !== "type") {
       const v = metricValue(s);
-      if (v != null && map && map.getZoom() >= 12) val = `<span class="val">${metric === "rain" ? v : Math.round(v)}</span>`;
+      if (v != null && map && map.getZoom() >= 12) val = `<span class="val">${metric === "rain" || metric === "pressure" ? v : Math.round(v)}</span>`;
     }
     return L.divIcon({ className: "stn-marker", iconSize: [22, 22], iconAnchor: [11, 11],
       html: `<span class="${cls.join(" ")}" style="${style}"></span>${val}<span class="lbl">${esc(tc() ? s.name_tc : s.name_en)}</span>` });
@@ -259,7 +279,7 @@
       });
       h += `</div>`;
     } else {
-      const stops = metric === "temperature" ? TEMP_STOPS : metric === "rain" ? RAIN_STOPS : WIND_STOPS;
+      const stops = METRIC_STOPS[metric] || TEMP_STOPS;
       h += `<div class="map-legend__title">${esc(tt("metric")[metric])}</div>`;
       h += `<div class="map-legend__ramp">${stops.map(s => `<span style="background:${s[1]}"></span>`).join("")}</div>`;
       h += `<div class="map-legend__scale">${stops.map(s => `<span>${s[0]}</span>`).join("")}</div>`;
