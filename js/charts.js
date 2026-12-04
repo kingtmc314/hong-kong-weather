@@ -40,9 +40,22 @@
       dividerX: value  (vertical dashed divider between observed and forecast)
     }
   */
+  // Theme colours come from CSS custom properties so the charts follow the page palette.
+  function cssVar(name, fallback) {
+    const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    return v || fallback;
+  }
   function draw(container, spec) {
     container.innerHTML = "";
-    const W = spec.width || 900, H = spec.height || 380;
+    const T = {
+      grid: cssVar("--chart-grid", "#e5e5e5"),
+      axis: cssVar("--chart-axis", "#333"),
+      text: cssVar("--chart-text", "#333"),
+      vline: cssVar("--chart-vline", "#666")
+    };
+    const cw = container.clientWidth;
+    const W = spec.width || (cw > 0 ? Math.max(300, Math.round(cw)) : 900);
+    const H = spec.height || (W < 480 ? Math.round(W * 0.72) : W < 760 ? 360 : 380);
     const m = Object.assign({ top: 16, right: 20, bottom: 48, left: 56 }, spec.margin || {});
     const iw = W - m.left - m.right, ih = H - m.top - m.bottom;
     const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img" });
@@ -61,24 +74,24 @@
     // grid + y ticks
     const yticks = spec.y.ticks || niceTicks(spec.y.min, spec.y.max, 6);
     yticks.forEach(t => {
-      el("line", { x1: m.left, x2: m.left + iw, y1: Y(t), y2: Y(t), stroke: "#e5e5e5" }, svg);
-      const tx = el("text", { x: m.left - 6, y: Y(t) + 4, "text-anchor": "end", "font-size": 12, fill: "#333" }, svg);
+      el("line", { x1: m.left, x2: m.left + iw, y1: Y(t), y2: Y(t), stroke: T.grid }, svg);
+      const tx = el("text", { x: m.left - 6, y: Y(t) + 4, "text-anchor": "end", "font-size": 12, fill: T.text }, svg);
       tx.textContent = spec.y.format ? spec.y.format(t) : t;
     });
     // x ticks
     (spec.x.ticks || []).forEach(t => {
-      const tx = el("text", { x: X(t), y: m.top + ih + 18, "text-anchor": "middle", "font-size": 12, fill: "#333" }, svg);
+      const tx = el("text", { x: X(t), y: m.top + ih + 18, "text-anchor": "middle", "font-size": 12, fill: T.text }, svg);
       tx.textContent = spec.x.format ? spec.x.format(t) : t;
     });
     // axes
-    el("line", { x1: m.left, x2: m.left + iw, y1: m.top + ih, y2: m.top + ih, stroke: "#333" }, svg);
-    el("line", { x1: m.left, x2: m.left, y1: m.top, y2: m.top + ih, stroke: "#333" }, svg);
+    el("line", { x1: m.left, x2: m.left + iw, y1: m.top + ih, y2: m.top + ih, stroke: T.axis }, svg);
+    el("line", { x1: m.left, x2: m.left, y1: m.top, y2: m.top + ih, stroke: T.axis }, svg);
     if (spec.x.label) {
-      const t = el("text", { x: m.left + iw / 2, y: H - 8, "text-anchor": "middle", "font-size": 12, fill: "#333" }, svg);
+      const t = el("text", { x: m.left + iw / 2, y: H - 8, "text-anchor": "middle", "font-size": 12, fill: T.text }, svg);
       t.textContent = spec.x.label;
     }
     if (spec.y.label) {
-      const t = el("text", { transform: `translate(14 ${m.top + ih / 2}) rotate(-90)`, "text-anchor": "middle", "font-size": 12, fill: "#333" }, svg);
+      const t = el("text", { transform: `translate(14 ${m.top + ih / 2}) rotate(-90)`, "text-anchor": "middle", "font-size": 12, fill: T.text }, svg);
       t.textContent = spec.y.label;
     }
 
@@ -135,10 +148,10 @@
           t.textContent = s.label;
         }
       } else if (s.type === "vline") {
-        el("line", { x1: X(s.x), x2: X(s.x), y1: m.top, y2: m.top + ih, stroke: s.color || "#666", "stroke-dasharray": dash[s.dash] || "4 3" }, svg);
+        el("line", { x1: X(s.x), x2: X(s.x), y1: m.top, y2: m.top + ih, stroke: s.color || T.vline, "stroke-dasharray": dash[s.dash] || "4 3" }, svg);
         if (s.label) {
           const right = X(s.x) > m.left + iw * 0.8;
-          const t = el("text", { x: X(s.x) + (right ? -4 : 4), y: m.top + 12, "text-anchor": right ? "end" : "start", "font-size": 11, fill: s.color || "#666" }, svg);
+          const t = el("text", { x: X(s.x) + (right ? -4 : 4), y: m.top + 12, "text-anchor": right ? "end" : "start", "font-size": 11, fill: s.color || T.vline }, svg);
           t.textContent = s.label;
         }
       } else if (s.type === "segment") {
@@ -150,7 +163,7 @@
           c.addEventListener("mouseleave", hideTip);
         }
       } else if (s.type === "text") {
-        const t = el("text", { x: X(s.x), y: Y(s.y), "font-size": s.size || 11, fill: s.color || "#333", "text-anchor": s.anchor || "start" }, svg);
+        const t = el("text", { x: X(s.x), y: Y(s.y), "font-size": s.size || 11, fill: s.color || T.text, "text-anchor": s.anchor || "start" }, svg);
         t.textContent = s.text;
       }
     });
