@@ -1,0 +1,313 @@
+{
+ "meta": {
+  "purpose_tc": "區域分組只是本網站的導覽輔助（先選區域，再選地方），並非香港天文台的官方分區，地圖上不會繪製任何區域界線。",
+  "purpose_en": "The region grouping is only a navigation aid on this site (choose a region, then a place). It is not an official Hong Kong Observatory district scheme, and no region boundaries are drawn on the map.",
+  "method_en": "Each of the 88 mapped stations is assigned to exactly one region by its official HKO station name and its official coordinates in data/stations.json. No coordinates are changed.",
+  "regions_order": [
+   "hki",
+   "kln",
+   "nte",
+   "ntw",
+   "isl",
+   "off"
+  ]
+ },
+ "regions": [
+  {
+   "id": "hki",
+   "name_tc": "香港島",
+   "name_en": "Hong Kong Island",
+   "description_en": "Hong Kong Island and Green Island (Central and Western District).",
+   "stations": [
+    "CP1",
+    "GI",
+    "HKP",
+    "HPV",
+    "H17",
+    "VP1",
+    "NP",
+    "QU1",
+    "SWH",
+    "SKW",
+    "HKS",
+    "STY",
+    "BHD",
+    "HSS",
+    "CDA"
+   ]
+  },
+  {
+   "id": "kln",
+   "name_tc": "九龍",
+   "name_en": "Kowloon",
+   "description_en": "Kowloon peninsula, including the Observatory headquarters at Tsim Sha Tsui.",
+   "stations": [
+    "HKO",
+    "SF",
+    "KP",
+    "SSP",
+    "KLT",
+    "K02",
+    "WTS",
+    "K09",
+    "SE",
+    "SE1",
+    "KTG"
+   ]
+  },
+  {
+   "id": "nte",
+   "name_tc": "新界東",
+   "name_en": "Eastern New Territories",
+   "description_en": "Sha Tin, Tai Po, Sai Kung, Tseung Kwan O and the north-east (Sha Tau Kok, Ta Kwu Ling, Kat O, Ping Chau).",
+   "stations": [
+    "SHA",
+    "KFB",
+    "JKB",
+    "CWB",
+    "R18",
+    "SKG",
+    "KSC",
+    "TYW",
+    "PPC",
+    "TTC",
+    "TAP",
+    "TME",
+    "YCT",
+    "R23",
+    "RF005",
+    "TPK",
+    "PLC",
+    "R31",
+    "R24",
+    "TKL",
+    "KAT",
+    "EPC"
+   ]
+  },
+  {
+   "id": "ntw",
+   "name_tc": "新界西",
+   "name_en": "Western New Territories",
+   "description_en": "Tsuen Wan, Kwai Tsing, Tuen Mun, Yuen Long and the north-west (Sheung Shui, Lok Ma Chau).",
+   "stations": [
+    "TWN",
+    "TW",
+    "CPH",
+    "RF021",
+    "TY1",
+    "HUD",
+    "TU1",
+    "TUN",
+    "TMR",
+    "R21",
+    "YLP",
+    "N12",
+    "R28",
+    "WLP",
+    "LFS",
+    "R22",
+    "SEK",
+    "BR1",
+    "SSH",
+    "TLS",
+    "R29"
+   ]
+  },
+  {
+   "id": "isl",
+   "name_tc": "離島",
+   "name_en": "Islands",
+   "description_en": "Lantau (including Chek Lap Kok and Tung Chung), Peng Chau, Cheung Chau, Lamma and nearby small islands.",
+   "stations": [
+    "HKA",
+    "SLW",
+    "NGP",
+    "R11",
+    "NLS",
+    "YTS",
+    "TO",
+    "R12",
+    "PEN",
+    "CCH",
+    "CCB",
+    "LAM",
+    "SC",
+    "TMT"
+   ]
+  },
+  {
+   "id": "off",
+   "name_tc": "離岸及高山",
+   "name_en": "Offshore and hilltop",
+   "description_en": "Offshore stations (Waglan Island, automatic weather buoys) and high hilltop stations on ridges between districts (Tai Mo Shan, Tate's Cairn).",
+   "stations": [
+    "WGL",
+    "WB2",
+    "WB8",
+    "TMS",
+    "TC"
+   ]
+  }
+ ],
+ "assignment": {
+  "CP1": "hki",
+  "GI": "hki",
+  "HKP": "hki",
+  "HPV": "hki",
+  "H17": "hki",
+  "VP1": "hki",
+  "NP": "hki",
+  "QU1": "hki",
+  "SWH": "hki",
+  "SKW": "hki",
+  "HKS": "hki",
+  "STY": "hki",
+  "BHD": "hki",
+  "HSS": "hki",
+  "CDA": "hki",
+  "HKO": "kln",
+  "SF": "kln",
+  "KP": "kln",
+  "SSP": "kln",
+  "KLT": "kln",
+  "K02": "kln",
+  "WTS": "kln",
+  "K09": "kln",
+  "SE": "kln",
+  "SE1": "kln",
+  "KTG": "kln",
+  "SHA": "nte",
+  "KFB": "nte",
+  "JKB": "nte",
+  "CWB": "nte",
+  "R18": "nte",
+  "SKG": "nte",
+  "KSC": "nte",
+  "TYW": "nte",
+  "PPC": "nte",
+  "TTC": "nte",
+  "TAP": "nte",
+  "TME": "nte",
+  "YCT": "nte",
+  "R23": "nte",
+  "RF005": "nte",
+  "TPK": "nte",
+  "PLC": "nte",
+  "R31": "nte",
+  "R24": "nte",
+  "TKL": "nte",
+  "KAT": "nte",
+  "EPC": "nte",
+  "TWN": "ntw",
+  "TW": "ntw",
+  "CPH": "ntw",
+  "RF021": "ntw",
+  "TY1": "ntw",
+  "HUD": "ntw",
+  "TU1": "ntw",
+  "TUN": "ntw",
+  "TMR": "ntw",
+  "R21": "ntw",
+  "YLP": "ntw",
+  "N12": "ntw",
+  "R28": "ntw",
+  "WLP": "ntw",
+  "LFS": "ntw",
+  "R22": "ntw",
+  "SEK": "ntw",
+  "BR1": "ntw",
+  "SSH": "ntw",
+  "TLS": "ntw",
+  "R29": "ntw",
+  "HKA": "isl",
+  "SLW": "isl",
+  "NGP": "isl",
+  "R11": "isl",
+  "NLS": "isl",
+  "YTS": "isl",
+  "TO": "isl",
+  "R12": "isl",
+  "PEN": "isl",
+  "CCH": "isl",
+  "CCB": "isl",
+  "LAM": "isl",
+  "SC": "isl",
+  "TMT": "isl",
+  "WGL": "off",
+  "WB2": "off",
+  "WB8": "off",
+  "TMS": "off",
+  "TC": "off"
+ },
+ "station_notes": {
+  "TC": {
+   "note_tc": "大老山位於九龍與沙田之間的山脊（海拔 572 米），因此歸入「離岸及高山」。",
+   "note_en": "Tate's Cairn (572 m) stands on the ridge between Kowloon and Sha Tin, so it is grouped under Offshore and hilltop."
+  },
+  "TMS": {
+   "note_tc": "大帽山是香港最高峰（海拔 955 米），位於荃灣、元朗及大埔交界的山脊，因此歸入「離岸及高山」。",
+   "note_en": "Tai Mo Shan (955 m), the highest peak in Hong Kong, stands on the ridge where Tsuen Wan, Yuen Long and Tai Po meet, so it is grouped under Offshore and hilltop."
+  },
+  "KAT": {
+   "note_tc": "吉澳是新界東北面的島嶼，屬北區，歸入「新界東」。",
+   "note_en": "Kat O is an island in the north-east New Territories (North District), grouped under Eastern New Territories."
+  },
+  "EPC": {
+   "note_tc": "平洲是新界東北面的島嶼，屬北區，歸入「新界東」。",
+   "note_en": "Ping Chau is an island in the north-east New Territories (North District), grouped under Eastern New Territories."
+  },
+  "TAP": {
+   "note_tc": "塔門是大鵬灣的島嶼，屬大埔區，歸入「新界東」。",
+   "note_en": "Tap Mun is an island in Mirs Bay (Tai Po District), grouped under Eastern New Territories."
+  },
+  "TME": {
+   "note_tc": "塔門東位於塔門，屬大埔區，歸入「新界東」。",
+   "note_en": "Tap Mun East is on Tap Mun (Tai Po District), grouped under Eastern New Territories."
+  },
+  "KSC": {
+   "note_tc": "滘西洲是西貢的島嶼，歸入「新界東」。",
+   "note_en": "Kau Sai Chau is an island in Sai Kung, grouped under Eastern New Territories."
+  },
+  "PPC": {
+   "note_tc": "破邊洲是西貢的小島，歸入「新界東」。",
+   "note_en": "Po Pin Chau is a small island in Sai Kung, grouped under Eastern New Territories."
+  },
+  "TKL": {
+   "note_tc": "打鼓嶺位於北區東部，歸入「新界東」。",
+   "note_en": "Ta Kwu Ling is in the eastern part of North District, grouped under Eastern New Territories."
+  },
+  "KFB": {
+   "note_tc": "嘉道理農場位於大帽山北坡，屬大埔區，歸入「新界東」。",
+   "note_en": "Kadoorie Farm is on the northern slope of Tai Mo Shan (Tai Po District), grouped under Eastern New Territories."
+  },
+  "TLS": {
+   "note_tc": "大隴位於上水附近，屬北區，歸入「新界西」。",
+   "note_en": "Tai Lung is near Sheung Shui (North District), grouped under Western New Territories."
+  },
+  "GI": {
+   "note_tc": "青洲是香港島西面的小島，屬中西區，歸入「香港島」。",
+   "note_en": "Green Island is a small island west of Hong Kong Island (Central and Western District), grouped under Hong Kong Island."
+  },
+  "HKO": {
+   "note_tc": "天文台總部位於九龍尖沙咀。",
+   "note_en": "The Observatory headquarters is at Tsim Sha Tsui, Kowloon."
+  },
+  "HSS": {
+   "note_tc": "香港航海學校位於香港島赤柱。",
+   "note_en": "Hong Kong Sea School is at Stanley, Hong Kong Island."
+  },
+  "WB2": {
+   "note_tc": "自動氣象浮標位於海上，歸入「離岸及高山」。",
+   "note_en": "The automatic weather buoy is at sea, grouped under Offshore and hilltop."
+  },
+  "WB8": {
+   "note_tc": "自動氣象浮標位於海上，歸入「離岸及高山」。",
+   "note_en": "The automatic weather buoy is at sea, grouped under Offshore and hilltop."
+  },
+  "WGL": {
+   "note_tc": "橫瀾島是香港東南面的離岸島嶼，歸入「離岸及高山」。",
+   "note_en": "Waglan Island is an offshore island south-east of Hong Kong, grouped under Offshore and hilltop."
+  }
+ }
+}
