@@ -411,7 +411,13 @@
   function renderSources() {
     const src = D.sources || [];
     let h = `<thead><tr><th>${t("th_source")}</th><th>${t("th_content")}</th><th>${t("th_retrieved")}</th></tr></thead><tbody>`;
-    src.concat(STATION_SOURCES).forEach(s => {
+    const seen = new Set();
+    src.concat(STATION_SOURCES, window.HKObsSources ? window.HKObsSources() : []).filter(s => {
+      const k = s.url + "\u0000" + (s.content_en || "");
+      if (seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    }).forEach(s => {
       h += `<tr><td><a href="${esc(s.url)}">${esc(s.url)}</a></td><td>${esc(tc() ? s.content_tc : s.content_en)}</td><td class="nowrap">${esc(s.retrieved_hkt)}</td></tr>`;
     });
     $("#sources-table").innerHTML = h + "</tbody>";
