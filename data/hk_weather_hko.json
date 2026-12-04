@@ -1,0 +1,1776 @@
+{
+  "title": "Hong Kong weather: official HKO data snapshot",
+  "snapshot_collected_hkt": "2026-12-04 13:30 HKT",
+  "timezone": "Asia/Hong_Kong (HKT, UTC+8)",
+  "source_policy": "All figures are from Hong Kong Observatory (hko.gov.hk / data.weather.gov.hk) products, except record-confirmation text from HKO's own press weather bulletin on info.gov.hk.",
+  "current_conditions": {
+    "current_weather_report": {
+      "issued_hkt": "2026-12-04 13:02 HKT",
+      "observation_time_hkt": "2026-12-04 13:00 HKT",
+      "hong_kong_observatory_temperature_c": 25,
+      "hong_kong_observatory_relative_humidity_pct": 73,
+      "uv_index_kings_park": {
+        "place": "King's Park",
+        "value": 3,
+        "desc": "moderate"
+      },
+      "district_rainfall_mm": {
+        "Central & Western District": 0,
+        "Eastern District": 0,
+        "Kwai Tsing": 0,
+        "Islands District": 0,
+        "North District": 0,
+        "Sai Kung": 0,
+        "Sha Tin": 0,
+        "Southern District": 0,
+        "Tai Po": 0,
+        "Tsuen Wan": 0,
+        "Tuen Mun": 0,
+        "Wan Chai": 0,
+        "Yuen Long": 0,
+        "Yau Tsim Mong": 0,
+        "Sham Shui Po": 0,
+        "Kowloon City": 0,
+        "Wong Tai Sin": 0,
+        "Kwun Tong": 0
+      },
+      "district_rainfall_window_hkt": [
+        "2026-12-04 11:45 HKT",
+        "2026-12-04 12:45 HKT"
+      ],
+      "station_temperatures_rounded_c": {
+        "King's Park": 25,
+        "Hong Kong Observatory": 25,
+        "Wong Chuk Hang": 26,
+        "Ta Kwu Ling": 25,
+        "Lau Fau Shan": 27,
+        "Tai Po": 25,
+        "Sha Tin": 25,
+        "Tuen Mun": 26,
+        "Tseung Kwan O": 25,
+        "Sai Kung": 25,
+        "Cheung Chau": 25,
+        "Chek Lap Kok": 27,
+        "Tsing Yi": 26,
+        "Shek Kong": 26,
+        "Tsuen Wan Ho Koon": 24,
+        "Tsuen Wan Shing Mun Valley": 25,
+        "Hong Kong Park": 25,
+        "Shau Kei Wan": 23,
+        "Kowloon City": 25,
+        "Happy Valley": 26,
+        "Wong Tai Sin": 26,
+        "Stanley": 24,
+        "Kwun Tong": 24,
+        "Sham Shui Po": 26,
+        "Kai Tak Runway Park": 24,
+        "Yuen Long Park": 27,
+        "Tai Mei Tuk": 23
+      },
+      "icon": [
+        60
+      ]
+    },
+    "automatic_weather_stations": [
+      {
+        "station": "Broadcast Drive",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Central",
+        "visibility_10min_mean": "21 km",
+        "visibility_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Central Pier",
+        "wind_direction": "East",
+        "wind_mean_kmh": 26,
+        "wind_gust_kmh": 40,
+        "wind_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Chek Lap Kok",
+        "temperature_c": 26.5,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "mslp_hpa": 1016.9,
+        "pressure_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 63,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 19,
+        "wind_gust_kmh": 25,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "visibility_10min_mean": "50 km",
+        "visibility_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Cheung Chau",
+        "temperature_c": 24.2,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "mslp_hpa": 1016.6,
+        "pressure_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 79,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 30,
+        "wind_gust_kmh": 39,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Cheung Chau Beach",
+        "wind_direction": "East",
+        "wind_mean_kmh": 28,
+        "wind_gust_kmh": 35,
+        "wind_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Cheung Ching",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Clear Water Bay",
+        "temperature_c": 23.4,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 81,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Green Island",
+        "wind_direction": "East",
+        "wind_mean_kmh": 44,
+        "wind_gust_kmh": 51,
+        "wind_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Happy Valley",
+        "temperature_c": 26.1,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Hong Kong International Airport",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Hong Kong Observatory",
+        "temperature_c": 24.8,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "mslp_hpa": 1017.2,
+        "pressure_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 73,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Hong Kong Park",
+        "temperature_c": 24.7,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 73,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Hong Kong Sea School",
+        "wind_direction": "Northeast",
+        "wind_mean_kmh": 24,
+        "wind_gust_kmh": 41,
+        "wind_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Kai Tak",
+        "wind_direction": "Southeast",
+        "wind_mean_kmh": 16,
+        "wind_gust_kmh": 35,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Kai Tak Runway Park",
+        "temperature_c": 24.3,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 73,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Kau Sai Chau",
+        "temperature_c": 24.1,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 78,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "King's Park",
+        "temperature_c": 24.5,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 75,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 18,
+        "wind_gust_kmh": 30,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Kowloon City",
+        "temperature_c": 24.8,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 73,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Kwun Tong",
+        "temperature_c": 23.8,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Lamma Island",
+        "wind_direction": "East",
+        "wind_mean_kmh": 18,
+        "wind_gust_kmh": 31,
+        "wind_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Lau Fau Shan",
+        "temperature_c": 26.5,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "mslp_hpa": 1017.1,
+        "pressure_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 70,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 17,
+        "wind_gust_kmh": 26,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Magazine Gap",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Ngong Ping",
+        "temperature_c": 20.6,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 34,
+        "wind_gust_kmh": 48,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "North Point",
+        "wind_direction": "East",
+        "wind_mean_kmh": 19,
+        "wind_gust_kmh": 29,
+        "wind_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Pak Tam Chung",
+        "temperature_c": 25.4,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 74,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Peng Chau",
+        "temperature_c": 24.7,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "mslp_hpa": 1017.0,
+        "pressure_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 70,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 32,
+        "wind_gust_kmh": 40,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Sai Kung",
+        "temperature_c": 24.4,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 76,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 13,
+        "wind_gust_kmh": 30,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Sai Wan Ho",
+        "visibility_10min_mean": "29 km",
+        "visibility_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "San Po Kong",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Sha Chau",
+        "wind_direction": "Southeast",
+        "wind_mean_kmh": 12,
+        "wind_gust_kmh": 19,
+        "wind_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Sha Tin",
+        "temperature_c": 24.5,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "mslp_hpa": 1017.5,
+        "pressure_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 75,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 7,
+        "wind_gust_kmh": 12,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Sham Shui Po",
+        "temperature_c": 26.1,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Shau Kei Wan",
+        "temperature_c": 23.4,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 80,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Shek Kong",
+        "temperature_c": 26.2,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "mslp_hpa": 1017.0,
+        "pressure_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 69,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 18,
+        "wind_gust_kmh": 28,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Sheung Shui",
+        "temperature_c": 25.8,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "mslp_hpa": 1016.8,
+        "pressure_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 62,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Shui Pin Wai",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Stanley",
+        "temperature_c": 24.1,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "Northeast",
+        "wind_mean_kmh": 24,
+        "wind_gust_kmh": 42,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Star Ferry",
+        "wind_direction": "East",
+        "wind_mean_kmh": 20,
+        "wind_gust_kmh": 35,
+        "wind_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Ta Kwu Ling",
+        "temperature_c": 25.1,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "mslp_hpa": 1017.4,
+        "pressure_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 74,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 6,
+        "wind_gust_kmh": 14,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Tai Lung",
+        "temperature_c": 25.7,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 68,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Tai Mei Tuk",
+        "temperature_c": 23.4,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 21,
+        "wind_gust_kmh": 28,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Tai Mo Shan",
+        "temperature_c": 16.9,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Tai Po",
+        "temperature_c": 24.8,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "mslp_hpa": 1018.2,
+        "pressure_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 77,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Tai Po Kau",
+        "wind_direction": "East",
+        "wind_mean_kmh": 17,
+        "wind_gust_kmh": 22,
+        "wind_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Tai Po Market",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Tap Mun",
+        "wind_direction": "Southeast",
+        "wind_mean_kmh": 21,
+        "wind_gust_kmh": 25,
+        "wind_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Tate's Cairn",
+        "temperature_c": 18.9,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 37,
+        "wind_gust_kmh": 46,
+        "wind_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "The Peak",
+        "temperature_c": 21.9,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Tseung Kwan O",
+        "temperature_c": 24.3,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 79,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 10,
+        "wind_gust_kmh": 32,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Tsing Yi",
+        "temperature_c": 25.4,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 66,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "Variable",
+        "wind_mean_kmh": 10,
+        "wind_gust_kmh": 19,
+        "wind_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Tsuen Wan Ho Koon",
+        "temperature_c": 24.1,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Tsuen Wan Shing Mun Valley",
+        "temperature_c": 25.1,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Tuen Mun",
+        "temperature_c": 25.9,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 70,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "South",
+        "wind_mean_kmh": 9,
+        "wind_gust_kmh": 20,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Waglan Island",
+        "temperature_c": 23.9,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "mslp_hpa": 1017.1,
+        "pressure_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 82,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 42,
+        "wind_gust_kmh": 46,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "visibility_10min_mean": "25 km",
+        "visibility_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Wetland Park",
+        "temperature_c": 26.1,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "mslp_hpa": 1017.0,
+        "pressure_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 69,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 4,
+        "wind_gust_kmh": 12,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Wong Chuk Hang",
+        "temperature_c": 26.0,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT",
+        "relative_humidity_pct": 71,
+        "humidity_time_hkt": "2026-12-04 13:20 HKT",
+        "wind_direction": "East",
+        "wind_mean_kmh": 21,
+        "wind_gust_kmh": 40,
+        "wind_time_hkt": "2026-12-04 13:20 HKT",
+        "rainfall_past_hour_mm": 0.0,
+        "rainfall_hour_ending_hkt": "2026-12-04 13:15 HKT"
+      },
+      {
+        "station": "Wong Tai Sin",
+        "temperature_c": 25.5,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT"
+      },
+      {
+        "station": "Yuen Long Park",
+        "temperature_c": 26.3,
+        "temperature_time_hkt": "2026-12-04 13:20 HKT"
+      }
+    ],
+    "lightning": {
+      "period": "202612041200-202612041259",
+      "counts": [
+        {
+          "type": "Cloud-to-ground",
+          "region": "New Territories West",
+          "count": 0
+        },
+        {
+          "type": "Cloud-to-ground",
+          "region": "New Territories East",
+          "count": 0
+        },
+        {
+          "type": "Cloud-to-ground",
+          "region": "Hong Kong Island and Kowloon",
+          "count": 0
+        },
+        {
+          "type": "Cloud-to-ground",
+          "region": "Lantau",
+          "count": 0
+        },
+        {
+          "type": "Cloud-to-ground",
+          "region": "Hong Kong territory",
+          "count": 0
+        },
+        {
+          "type": "Cloud-to-cloud",
+          "region": "Hong Kong territory",
+          "count": 0
+        }
+      ]
+    },
+    "sea_temperature": {
+      "place": "North Point",
+      "value": 24,
+      "unit": "C",
+      "recordTime": "2026-12-04T07:00:00+08:00"
+    },
+    "soil_temperature": [
+      {
+        "place": "Hong Kong Observatory",
+        "value": 25.1,
+        "unit": "C",
+        "recordTime": "2026-12-04T07:00:00+08:00",
+        "depth": {
+          "unit": "metre",
+          "value": 0.5
+        }
+      },
+      {
+        "place": "Hong Kong Observatory",
+        "value": 26,
+        "unit": "C",
+        "recordTime": "2026-12-04T07:00:00+08:00",
+        "depth": {
+          "unit": "metre",
+          "value": 1
+        }
+      }
+    ]
+  },
+  "warnings": {
+    "warning_summary": {},
+    "warning_information": {},
+    "special_weather_tips": {
+      "swt": []
+    },
+    "fire_danger_warning_in_local_forecast": "",
+    "tropical_cyclone_info_in_local_forecast": "",
+    "tropical_cyclone_track_list": "NIL",
+    "status": "No weather warnings or signals in force; no tropical cyclone listed on the HKO track list."
+  },
+  "local_forecast": {
+    "issued_hkt": "2026-12-04 12:45 HKT",
+    "general_situation": "A fresh to strong easterly airstream is affecting the coast of Guangdong. Meanwhile, a band of clouds is covering the region.",
+    "forecast_period": "Weather forecast for this afternoon and tonight",
+    "forecast": "Cloudy with one or two light rain patches. Moderate to fresh easterly winds, occasionally strong offshore and on high ground.",
+    "outlook": "One or two rain patches at first tomorrow. Sunny intervals in the afternoon. Humid early next week, hot during the day. Becoming fresh northeasterly winds with a few rain patches in the middle and latter parts of next week, and it will become cool progressively."
+  },
+  "nine_day_forecast": {
+    "issued_hkt": "2026-12-04 11:30 HKT",
+    "general_situation": "The easterly airstream now affecting the coast of Guangdong will be replaced by a humid southerly airstream tomorrow. It will be misty in the morning and at night over the region during the weekend to early next week. It will be hot during the day and there will also be a few showers. A cold front will reach southern China midweek next week. Under the influence of the associated northeast monsoon and a band of rain and clouds, it will be cloudy with rain and the weather will become cool over the region in the latter part of next week.",
+    "days": [
+      {
+        "date": "2026-12-05",
+        "weekday": "Saturday",
+        "min_temp_c": 24,
+        "max_temp_c": 27,
+        "min_rh_pct": 80,
+        "max_rh_pct": 95,
+        "probability_of_significant_rain": "Low",
+        "wind": "East force 4 to 5, occasionally force 6 on high ground at first. Becoming southeast force 3 later.",
+        "weather": "Mainly cloudy. One or two rain patches at first. Sunny intervals in the afternoon. Coastal mist at night."
+      },
+      {
+        "date": "2026-12-06",
+        "weekday": "Sunday",
+        "min_temp_c": 24,
+        "max_temp_c": 28,
+        "min_rh_pct": 75,
+        "max_rh_pct": 95,
+        "probability_of_significant_rain": "Low",
+        "wind": "South to southeast force 2 to 3.",
+        "weather": "Sunny periods. Coastal mist in the morning. Hot during the day."
+      },
+      {
+        "date": "2026-12-07",
+        "weekday": "Monday",
+        "min_temp_c": 25,
+        "max_temp_c": 28,
+        "min_rh_pct": 80,
+        "max_rh_pct": 95,
+        "probability_of_significant_rain": "Low",
+        "wind": "South to southeast force 3.",
+        "weather": "Sunny intervals and one or two showers. Visibility relatively low in some areas in the morning. Hot during the day."
+      },
+      {
+        "date": "2026-12-08",
+        "weekday": "Tuesday",
+        "min_temp_c": 24,
+        "max_temp_c": 28,
+        "min_rh_pct": 80,
+        "max_rh_pct": 95,
+        "probability_of_significant_rain": "Medium Low",
+        "wind": "South to southeast force 3.",
+        "weather": "Mainly cloudy with a few showers. Visibility relatively low in some areas in the morning and at night. Hot with sunny intervals during the day."
+      },
+      {
+        "date": "2026-12-09",
+        "weekday": "Wednesday",
+        "min_temp_c": 21,
+        "max_temp_c": 26,
+        "min_rh_pct": 75,
+        "max_rh_pct": 95,
+        "probability_of_significant_rain": "Medium Low",
+        "wind": "Light winds force 2, becoming northeast force 4 later.",
+        "weather": "Mainly cloudy with a few showers. Visibility relatively low in some areas at first. Temperatures will fall gradually later."
+      },
+      {
+        "date": "2026-12-10",
+        "weekday": "Thursday",
+        "min_temp_c": 18,
+        "max_temp_c": 22,
+        "min_rh_pct": 75,
+        "max_rh_pct": 95,
+        "probability_of_significant_rain": "Medium",
+        "wind": "North to northeast force 4 to 5.",
+        "weather": "Cloudy with a few rain patches. Slightly cooler."
+      },
+      {
+        "date": "2026-12-11",
+        "weekday": "Friday",
+        "min_temp_c": 17,
+        "max_temp_c": 21,
+        "min_rh_pct": 75,
+        "max_rh_pct": 90,
+        "probability_of_significant_rain": "Medium Low",
+        "wind": "North to northeast force 5, occasionally force 6 on high ground.",
+        "weather": "Mainly cloudy with a few rain patches. It will be cool."
+      },
+      {
+        "date": "2026-12-12",
+        "weekday": "Saturday",
+        "min_temp_c": 18,
+        "max_temp_c": 22,
+        "min_rh_pct": 65,
+        "max_rh_pct": 85,
+        "probability_of_significant_rain": "Low",
+        "wind": "Northeast force 4 to 5.",
+        "weather": "Mainly cloudy. Sunny intervals during the day. Slightly cooler in the morning."
+      },
+      {
+        "date": "2026-12-13",
+        "weekday": "Sunday",
+        "min_temp_c": 20,
+        "max_temp_c": 24,
+        "min_rh_pct": 65,
+        "max_rh_pct": 85,
+        "probability_of_significant_rain": "Low",
+        "wind": "East to northeast force 4 to 5, occasionally force 6 offshore.",
+        "weather": "Mainly cloudy."
+      }
+    ]
+  },
+  "yesterday_3_dec": {
+    "bulletin_hkt": "2026-12-04 00:15 HKT (report for 2026-12-03)",
+    "ChekLapKokMaxTemp": "28.7",
+    "ChekLapKokMinTemp": "21.9",
+    "CheungChauMaxTemp": "28.3",
+    "CheungChauMinTemp": "21.0",
+    "HKOReadingsAccumRainfall": "2602.1",
+    "HKOReadingsAvgRainfall": "2403.7",
+    "HKOReadingsMaxRH": "87",
+    "HKOReadingsMaxTemp": "28.9",
+    "HKOReadingsMinGrassTemp": "19.4",
+    "HKOReadingsMinRH": "57",
+    "HKOReadingsMinTemp": "22.6",
+    "HKOReadingsRainfall": "0",
+    "HappyValleyMaxTemp": "30.2",
+    "HappyValleyMinTemp": "21.1",
+    "HongKongParkMaxTemp": "29.3",
+    "HongKongParkMinTemp": "21.5",
+    "KaiTakRunwayParkMaxTemp": "29.7",
+    "KaiTakRunwayParkMinTemp": "22.8",
+    "KingsParkReadingsMaxTemp": "29.4",
+    "KingsParkReadingsMaxUVIndex": "5",
+    "KingsParkReadingsMeanUVIndex": "2",
+    "KingsParkReadingsMinTemp": "21.8",
+    "KingsParkReadingsSunShine": "9.3",
+    "KowloonCityMaxTemp": "30.5",
+    "KowloonCityMinTemp": "21.4",
+    "KwunTongMaxTemp": "30.0",
+    "KwunTongMinTemp": "21.8",
+    "LauFauShanMaxTemp": "29.8",
+    "LauFauShanMinTemp": "20.2",
+    "SaiKungMaxTemp": "27.9",
+    "SaiKungMinTemp": "20.7",
+    "ShaTinMaxTemp": "29.6",
+    "ShaTinMinTemp": "19.4",
+    "ShamShuiPoMaxTemp": "30.3",
+    "ShamShuiPoMinTemp": "21.4",
+    "ShauKeiWanMaxTemp": "28.4",
+    "ShauKeiWanMinTemp": "21.8",
+    "ShekKongMaxTemp": "30.5",
+    "ShekKongMinTemp": "18.9",
+    "StanleyMaxTemp": "28.4",
+    "StanleyMinTemp": "22.1",
+    "TaKwuLingMaxTemp": "31.5",
+    "TaKwuLingMinTemp": "17.9",
+    "TaiMeiTukMaxTemp": "28.5",
+    "TaiMeiTukMinTemp": "20.3",
+    "TaiPoMaxTemp": "29.2",
+    "TaiPoMinTemp": "19.6",
+    "TseungKwanOMaxTemp": "30.4",
+    "TseungKwanOMinTemp": "19.9",
+    "TsingYiMaxTemp": "29.8",
+    "TsingYiMinTemp": "20.6",
+    "TsuenWanHoKoonMaxTemp": "29.1",
+    "TsuenWanHoKoonMinTemp": "19.3",
+    "TsuenWanShingMunValleyMaxTemp": "30.6",
+    "TsuenWanShingMunValleyMinTemp": "19.4",
+    "TuenMunMaxTemp": "29.8",
+    "TuenMunMinTemp": "20.8",
+    "WongChukHangMaxTemp": "29.3",
+    "WongChukHangMinTemp": "21.2",
+    "WongTaiSinMaxTemp": "31.3",
+    "WongTaiSinMinTemp": "20.5",
+    "YuenLongParkMaxTemp": "32.2",
+    "YuenLongParkMinTemp": "19.2"
+  },
+  "recent_daily": {
+    "november_2026": {
+      "days": [
+        {
+          "day": "01",
+          "mean_pressure_hpa": 1017.3,
+          "abs_daily_max_c": 29.5,
+          "daily_mean_c": 27.0,
+          "abs_daily_min_c": 25.9,
+          "mean_dew_point_c": 22.4,
+          "mean_rh_pct": 76.0,
+          "mean_cloud_pct": 66.0,
+          "total_rainfall_mm": 0.1
+        },
+        {
+          "day": "02",
+          "mean_pressure_hpa": 1017.3,
+          "abs_daily_max_c": 31.1,
+          "daily_mean_c": 27.9,
+          "abs_daily_min_c": 25.9,
+          "mean_dew_point_c": 22.8,
+          "mean_rh_pct": 74.0,
+          "mean_cloud_pct": 54.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "03",
+          "mean_pressure_hpa": 1017.7,
+          "abs_daily_max_c": 28.3,
+          "daily_mean_c": 26.9,
+          "abs_daily_min_c": 25.9,
+          "mean_dew_point_c": 22.9,
+          "mean_rh_pct": 79.0,
+          "mean_cloud_pct": 71.0,
+          "total_rainfall_mm": 0.6
+        },
+        {
+          "day": "04",
+          "mean_pressure_hpa": 1016.7,
+          "abs_daily_max_c": 28.7,
+          "daily_mean_c": 26.7,
+          "abs_daily_min_c": 25.4,
+          "mean_dew_point_c": 23.0,
+          "mean_rh_pct": 80.0,
+          "mean_cloud_pct": 84.0,
+          "total_rainfall_mm": 1.6
+        },
+        {
+          "day": "05",
+          "mean_pressure_hpa": 1016.4,
+          "abs_daily_max_c": 30.3,
+          "daily_mean_c": 27.6,
+          "abs_daily_min_c": 26.1,
+          "mean_dew_point_c": 23.3,
+          "mean_rh_pct": 78.0,
+          "mean_cloud_pct": 48.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "06",
+          "mean_pressure_hpa": 1017.4,
+          "abs_daily_max_c": 30.1,
+          "daily_mean_c": 27.6,
+          "abs_daily_min_c": 26.4,
+          "mean_dew_point_c": 23.5,
+          "mean_rh_pct": 79.0,
+          "mean_cloud_pct": 72.0,
+          "total_rainfall_mm": "Trace"
+        },
+        {
+          "day": "07",
+          "mean_pressure_hpa": 1019.2,
+          "abs_daily_max_c": 27.0,
+          "daily_mean_c": 26.1,
+          "abs_daily_min_c": 24.5,
+          "mean_dew_point_c": 21.6,
+          "mean_rh_pct": 76.0,
+          "mean_cloud_pct": 85.0,
+          "total_rainfall_mm": 0.4
+        },
+        {
+          "day": "08",
+          "mean_pressure_hpa": 1021.3,
+          "abs_daily_max_c": 27.4,
+          "daily_mean_c": 25.8,
+          "abs_daily_min_c": 24.2,
+          "mean_dew_point_c": 21.2,
+          "mean_rh_pct": 76.0,
+          "mean_cloud_pct": 86.0,
+          "total_rainfall_mm": 0.4
+        },
+        {
+          "day": "09",
+          "mean_pressure_hpa": 1024.1,
+          "abs_daily_max_c": 26.1,
+          "daily_mean_c": 23.5,
+          "abs_daily_min_c": 19.8,
+          "mean_dew_point_c": 14.0,
+          "mean_rh_pct": 56.0,
+          "mean_cloud_pct": 46.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "10",
+          "mean_pressure_hpa": 1023.8,
+          "abs_daily_max_c": 22.7,
+          "daily_mean_c": 19.6,
+          "abs_daily_min_c": 17.5,
+          "mean_dew_point_c": 6.9,
+          "mean_rh_pct": 44.0,
+          "mean_cloud_pct": 41.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "11",
+          "mean_pressure_hpa": 1021.9,
+          "abs_daily_max_c": 25.4,
+          "daily_mean_c": 21.5,
+          "abs_daily_min_c": 18.0,
+          "mean_dew_point_c": 12.1,
+          "mean_rh_pct": 56.0,
+          "mean_cloud_pct": 46.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "12",
+          "mean_pressure_hpa": 1020.6,
+          "abs_daily_max_c": 27.4,
+          "daily_mean_c": 24.4,
+          "abs_daily_min_c": 21.9,
+          "mean_dew_point_c": 18.0,
+          "mean_rh_pct": 68.0,
+          "mean_cloud_pct": 54.0,
+          "total_rainfall_mm": 0.1
+        },
+        {
+          "day": "13",
+          "mean_pressure_hpa": 1017.2,
+          "abs_daily_max_c": 26.7,
+          "daily_mean_c": 24.9,
+          "abs_daily_min_c": 23.8,
+          "mean_dew_point_c": 20.6,
+          "mean_rh_pct": 77.0,
+          "mean_cloud_pct": 86.0,
+          "total_rainfall_mm": 7.9
+        },
+        {
+          "day": "14",
+          "mean_pressure_hpa": 1013.1,
+          "abs_daily_max_c": 25.5,
+          "daily_mean_c": 24.1,
+          "abs_daily_min_c": 23.1,
+          "mean_dew_point_c": 22.0,
+          "mean_rh_pct": 88.0,
+          "mean_cloud_pct": 80.0,
+          "total_rainfall_mm": 43.3
+        },
+        {
+          "day": "15",
+          "mean_pressure_hpa": 1013.9,
+          "abs_daily_max_c": 25.9,
+          "daily_mean_c": 24.0,
+          "abs_daily_min_c": 22.1,
+          "mean_dew_point_c": 19.9,
+          "mean_rh_pct": 78.0,
+          "mean_cloud_pct": 48.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "16",
+          "mean_pressure_hpa": 1014.7,
+          "abs_daily_max_c": 27.2,
+          "daily_mean_c": 24.8,
+          "abs_daily_min_c": 23.2,
+          "mean_dew_point_c": 20.9,
+          "mean_rh_pct": 79.0,
+          "mean_cloud_pct": 45.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "17",
+          "mean_pressure_hpa": 1016.8,
+          "abs_daily_max_c": 27.4,
+          "daily_mean_c": 25.4,
+          "abs_daily_min_c": 24.4,
+          "mean_dew_point_c": 21.4,
+          "mean_rh_pct": 79.0,
+          "mean_cloud_pct": 71.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "18",
+          "mean_pressure_hpa": 1019.3,
+          "abs_daily_max_c": 27.3,
+          "daily_mean_c": 24.4,
+          "abs_daily_min_c": 21.9,
+          "mean_dew_point_c": 20.4,
+          "mean_rh_pct": 79.0,
+          "mean_cloud_pct": 64.0,
+          "total_rainfall_mm": 0.7
+        },
+        {
+          "day": "19",
+          "mean_pressure_hpa": 1022.0,
+          "abs_daily_max_c": 22.0,
+          "daily_mean_c": 20.5,
+          "abs_daily_min_c": 19.4,
+          "mean_dew_point_c": 14.5,
+          "mean_rh_pct": 68.0,
+          "mean_cloud_pct": 91.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "20",
+          "mean_pressure_hpa": 1024.7,
+          "abs_daily_max_c": 19.9,
+          "daily_mean_c": 15.1,
+          "abs_daily_min_c": 12.7,
+          "mean_dew_point_c": 10.2,
+          "mean_rh_pct": 74.0,
+          "mean_cloud_pct": 91.0,
+          "total_rainfall_mm": 9.5
+        },
+        {
+          "day": "21",
+          "mean_pressure_hpa": 1024.5,
+          "abs_daily_max_c": 21.1,
+          "daily_mean_c": 18.5,
+          "abs_daily_min_c": 15.1,
+          "mean_dew_point_c": 7.7,
+          "mean_rh_pct": 50.0,
+          "mean_cloud_pct": 84.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "22",
+          "mean_pressure_hpa": 1022.9,
+          "abs_daily_max_c": 22.3,
+          "daily_mean_c": 20.9,
+          "abs_daily_min_c": 20.0,
+          "mean_dew_point_c": 15.1,
+          "mean_rh_pct": 70.0,
+          "mean_cloud_pct": 88.0,
+          "total_rainfall_mm": "Trace"
+        },
+        {
+          "day": "23",
+          "mean_pressure_hpa": 1020.0,
+          "abs_daily_max_c": 23.8,
+          "daily_mean_c": 22.5,
+          "abs_daily_min_c": 21.3,
+          "mean_dew_point_c": 19.9,
+          "mean_rh_pct": 86.0,
+          "mean_cloud_pct": 89.0,
+          "total_rainfall_mm": 0.6
+        },
+        {
+          "day": "24",
+          "mean_pressure_hpa": 1020.9,
+          "abs_daily_max_c": 23.1,
+          "daily_mean_c": 21.0,
+          "abs_daily_min_c": 18.6,
+          "mean_dew_point_c": 16.3,
+          "mean_rh_pct": 75.0,
+          "mean_cloud_pct": 84.0,
+          "total_rainfall_mm": 3.9
+        },
+        {
+          "day": "25",
+          "mean_pressure_hpa": 1021.4,
+          "abs_daily_max_c": 20.5,
+          "daily_mean_c": 18.9,
+          "abs_daily_min_c": 17.9,
+          "mean_dew_point_c": 10.8,
+          "mean_rh_pct": 60.0,
+          "mean_cloud_pct": 86.0,
+          "total_rainfall_mm": "Trace"
+        },
+        {
+          "day": "26",
+          "mean_pressure_hpa": 1019.2,
+          "abs_daily_max_c": 21.5,
+          "daily_mean_c": 19.6,
+          "abs_daily_min_c": 17.3,
+          "mean_dew_point_c": 14.9,
+          "mean_rh_pct": 74.0,
+          "mean_cloud_pct": 82.0,
+          "total_rainfall_mm": 0.1
+        },
+        {
+          "day": "27",
+          "mean_pressure_hpa": 1019.3,
+          "abs_daily_max_c": 25.4,
+          "daily_mean_c": 22.6,
+          "abs_daily_min_c": 20.0,
+          "mean_dew_point_c": 17.2,
+          "mean_rh_pct": 72.0,
+          "mean_cloud_pct": 83.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "28",
+          "mean_pressure_hpa": 1022.1,
+          "abs_daily_max_c": 26.0,
+          "daily_mean_c": 23.3,
+          "abs_daily_min_c": 21.4,
+          "mean_dew_point_c": 10.4,
+          "mean_rh_pct": 46.0,
+          "mean_cloud_pct": 74.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "29",
+          "mean_pressure_hpa": 1024.6,
+          "abs_daily_max_c": 22.9,
+          "daily_mean_c": 21.5,
+          "abs_daily_min_c": 19.3,
+          "mean_dew_point_c": 12.6,
+          "mean_rh_pct": 57.0,
+          "mean_cloud_pct": 69.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "30",
+          "mean_pressure_hpa": 1022.7,
+          "abs_daily_max_c": 25.2,
+          "daily_mean_c": 22.6,
+          "abs_daily_min_c": 20.8,
+          "mean_dew_point_c": 16.6,
+          "mean_rh_pct": 69.0,
+          "mean_cloud_pct": 74.0,
+          "total_rainfall_mm": "Trace"
+        }
+      ],
+      "mean_total": {
+        "day": "Mean/Total",
+        "mean_pressure_hpa": 1019.8,
+        "abs_daily_max_c": 25.6,
+        "daily_mean_c": 23.3,
+        "abs_daily_min_c": 21.5,
+        "mean_dew_point_c": 17.4,
+        "mean_rh_pct": 71.0,
+        "mean_cloud_pct": 71.0,
+        "total_rainfall_mm": 69.2
+      },
+      "normal": {
+        "day": "Normal",
+        "mean_pressure_hpa": 1017.3,
+        "abs_daily_max_c": 24.5,
+        "daily_mean_c": 22.2,
+        "abs_daily_min_c": 20.3,
+        "mean_dew_point_c": 16.7,
+        "mean_rh_pct": 72.0,
+        "mean_cloud_pct": 58.0,
+        "total_rainfall_mm": 39.3
+      }
+    },
+    "december_2026": {
+      "days": [
+        {
+          "day": "01",
+          "mean_pressure_hpa": 1022.0,
+          "abs_daily_max_c": 25.4,
+          "daily_mean_c": 23.0,
+          "abs_daily_min_c": 21.7,
+          "mean_dew_point_c": 18.7,
+          "mean_rh_pct": 77.0,
+          "mean_cloud_pct": 70.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "02",
+          "mean_pressure_hpa": 1020.9,
+          "abs_daily_max_c": 27.4,
+          "daily_mean_c": 24.2,
+          "abs_daily_min_c": 21.7,
+          "mean_dew_point_c": 19.2,
+          "mean_rh_pct": 74.0,
+          "mean_cloud_pct": 59.0,
+          "total_rainfall_mm": 0.0
+        },
+        {
+          "day": "03",
+          "mean_pressure_hpa": 1019.7,
+          "abs_daily_max_c": 28.9,
+          "daily_mean_c": 25.1,
+          "abs_daily_min_c": 22.6,
+          "mean_dew_point_c": 20.2,
+          "mean_rh_pct": 75.0,
+          "mean_cloud_pct": 54.0,
+          "total_rainfall_mm": 0.0
+        }
+      ],
+      "mean_total": {
+        "day": "Mean/Total",
+        "mean_pressure_hpa": 1020.9,
+        "abs_daily_max_c": 27.2,
+        "daily_mean_c": 24.1,
+        "abs_daily_min_c": 22.0,
+        "mean_dew_point_c": 19.4,
+        "mean_rh_pct": 75.0,
+        "mean_cloud_pct": 61.0,
+        "total_rainfall_mm": 0.0
+      },
+      "normal": {
+        "day": "Normal",
+        "mean_pressure_hpa": 1020.1,
+        "abs_daily_max_c": 20.4,
+        "daily_mean_c": 18.2,
+        "abs_daily_min_c": 16.2,
+        "mean_dew_point_c": 12.4,
+        "mean_rh_pct": 70.0,
+        "mean_cloud_pct": 57.0,
+        "total_rainfall_mm": 28.8
+      }
+    },
+    "december_columns_note": "Columns of HKO Daily Extract: Day, Mean Pressure, Absolute Daily Max, Mean, Absolute Daily Min, Mean Dew Point, Mean RH, Mean Cloud, Total Rainfall."
+  },
+  "monthly_2026_vs_normals": {
+    "normals_period": "1991-2020",
+    "months": [
+      {
+        "month": "Jan",
+        "mean_pressure_hpa": 1020.5,
+        "absolute_max_c": 24.8,
+        "mean_daily_max_c": 20.3,
+        "monthly_mean_c": 17.5,
+        "mean_daily_min_c": 15.4,
+        "normal_mean_daily_max_c": 18.7,
+        "normal_monthly_mean_c": 16.5,
+        "normal_mean_daily_min_c": 14.6,
+        "rainfall_mm": 3.2,
+        "normal_rainfall_mm": 33.2,
+        "mean_anomaly_c": 1.0
+      },
+      {
+        "month": "Feb",
+        "mean_pressure_hpa": 1017.8,
+        "absolute_max_c": 27.9,
+        "mean_daily_max_c": 22.9,
+        "monthly_mean_c": 20.1,
+        "mean_daily_min_c": 18.1,
+        "normal_mean_daily_max_c": 19.4,
+        "normal_monthly_mean_c": 17.1,
+        "normal_mean_daily_min_c": 15.3,
+        "rainfall_mm": 41.6,
+        "normal_rainfall_mm": 38.9,
+        "mean_anomaly_c": 3.0
+      },
+      {
+        "month": "Mar",
+        "mean_pressure_hpa": 1016.1,
+        "absolute_max_c": 30.0,
+        "mean_daily_max_c": 24.5,
+        "monthly_mean_c": 21.5,
+        "mean_daily_min_c": 19.6,
+        "normal_mean_daily_max_c": 21.9,
+        "normal_monthly_mean_c": 19.5,
+        "normal_mean_daily_min_c": 17.6,
+        "rainfall_mm": 154.4,
+        "normal_rainfall_mm": 75.3,
+        "mean_anomaly_c": 2.0
+      },
+      {
+        "month": "Apr",
+        "mean_pressure_hpa": 1010.8,
+        "absolute_max_c": 30.2,
+        "mean_daily_max_c": 27.9,
+        "monthly_mean_c": 25.5,
+        "mean_daily_min_c": 23.8,
+        "normal_mean_daily_max_c": 25.6,
+        "normal_monthly_mean_c": 23.0,
+        "normal_mean_daily_min_c": 21.1,
+        "rainfall_mm": 160.4,
+        "normal_rainfall_mm": 153.0,
+        "mean_anomaly_c": 2.5
+      },
+      {
+        "month": "May",
+        "mean_pressure_hpa": 1010.3,
+        "absolute_max_c": 34.1,
+        "mean_daily_max_c": 29.2,
+        "monthly_mean_c": 26.8,
+        "mean_daily_min_c": 25.2,
+        "normal_mean_daily_max_c": 28.8,
+        "normal_monthly_mean_c": 26.3,
+        "normal_mean_daily_min_c": 24.5,
+        "rainfall_mm": 227.2,
+        "normal_rainfall_mm": 290.6,
+        "mean_anomaly_c": 0.5
+      },
+      {
+        "month": "Jun",
+        "mean_pressure_hpa": 1006.7,
+        "absolute_max_c": 34.6,
+        "mean_daily_max_c": 31.2,
+        "monthly_mean_c": 28.6,
+        "mean_daily_min_c": 26.8,
+        "normal_mean_daily_max_c": 30.7,
+        "normal_monthly_mean_c": 28.3,
+        "normal_mean_daily_min_c": 26.5,
+        "rainfall_mm": 600.5,
+        "normal_rainfall_mm": 491.5,
+        "mean_anomaly_c": 0.3
+      },
+      {
+        "month": "Jul",
+        "mean_pressure_hpa": 1006.1,
+        "absolute_max_c": 34.5,
+        "mean_daily_max_c": 31.1,
+        "monthly_mean_c": 28.7,
+        "mean_daily_min_c": 26.6,
+        "normal_mean_daily_max_c": 31.6,
+        "normal_monthly_mean_c": 28.9,
+        "normal_mean_daily_min_c": 26.9,
+        "rainfall_mm": 790.3,
+        "normal_rainfall_mm": 385.8,
+        "mean_anomaly_c": -0.2
+      },
+      {
+        "month": "Aug",
+        "mean_pressure_hpa": 1002.1,
+        "absolute_max_c": 36.9,
+        "mean_daily_max_c": 32.1,
+        "monthly_mean_c": 29.5,
+        "mean_daily_min_c": 27.6,
+        "normal_mean_daily_max_c": 31.3,
+        "normal_monthly_mean_c": 28.7,
+        "normal_mean_daily_min_c": 26.7,
+        "rainfall_mm": 380.0,
+        "normal_rainfall_mm": 453.2,
+        "mean_anomaly_c": 0.8
+      },
+      {
+        "month": "Sep",
+        "mean_pressure_hpa": 1010.5,
+        "absolute_max_c": 34.2,
+        "mean_daily_max_c": 31.8,
+        "monthly_mean_c": 28.8,
+        "mean_daily_min_c": 27.1,
+        "normal_mean_daily_max_c": 30.5,
+        "normal_monthly_mean_c": 27.9,
+        "normal_mean_daily_min_c": 26.1,
+        "rainfall_mm": 94.3,
+        "normal_rainfall_mm": 321.4,
+        "mean_anomaly_c": 0.9
+      },
+      {
+        "month": "Oct",
+        "mean_pressure_hpa": 1015.3,
+        "absolute_max_c": 33.6,
+        "mean_daily_max_c": 30.5,
+        "monthly_mean_c": 27.6,
+        "mean_daily_min_c": 25.8,
+        "normal_mean_daily_max_c": 28.1,
+        "normal_monthly_mean_c": 25.7,
+        "normal_mean_daily_min_c": 23.9,
+        "rainfall_mm": 81.0,
+        "normal_rainfall_mm": 120.3,
+        "mean_anomaly_c": 1.9
+      },
+      {
+        "month": "Nov",
+        "mean_pressure_hpa": 1019.8,
+        "absolute_max_c": 31.1,
+        "mean_daily_max_c": 25.6,
+        "monthly_mean_c": 23.3,
+        "mean_daily_min_c": 21.5,
+        "normal_mean_daily_max_c": 24.5,
+        "normal_monthly_mean_c": 22.2,
+        "normal_mean_daily_min_c": 20.3,
+        "rainfall_mm": 69.2,
+        "normal_rainfall_mm": 39.3,
+        "mean_anomaly_c": 1.1
+      }
+    ]
+  },
+  "december_records": {
+    "previous_december_max_c": 28.7,
+    "previous_december_max_dates": [
+      "1953-12-01",
+      "2023-12-12"
+    ],
+    "new_december_max_c": 28.9,
+    "new_december_max_date": "2026-12-03",
+    "hko_confirmation": "HKO press weather bulletin (18:45 HKT, 3 Dec 2026): the maximum temperature recorded at the Observatory was 28.9 degrees, the highest so far on record since 1884 for December.",
+    "highest_december_daily_mean_in_hko_daily_series_through_2025": {
+      "value_c": 24.8,
+      "date": "2018-12-04"
+    },
+    "daily_mean_3_dec_2026_c": 25.1
+  },
+  "tides_quarry_bay": {
+    "note": "Astronomical (predicted) tides; chart datum.",
+    "days": [
+      {
+        "date": "2026-12-04",
+        "extrema": [
+          {
+            "time_hkt": "06:07",
+            "height_m": 1.76
+          },
+          {
+            "time_hkt": "11:22",
+            "height_m": 1.16
+          },
+          {
+            "time_hkt": "18:39",
+            "height_m": 2.12
+          }
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "extrema": [
+          {
+            "time_hkt": "00:55",
+            "height_m": 1.2
+          },
+          {
+            "time_hkt": "07:22",
+            "height_m": 1.66
+          },
+          {
+            "time_hkt": "12:01",
+            "height_m": 1.25
+          },
+          {
+            "time_hkt": "19:08",
+            "height_m": 2.24
+          }
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "extrema": [
+          {
+            "time_hkt": "01:48",
+            "height_m": 1.01
+          },
+          {
+            "time_hkt": "08:35",
+            "height_m": 1.61
+          },
+          {
+            "time_hkt": "12:35",
+            "height_m": 1.32
+          },
+          {
+            "time_hkt": "19:34",
+            "height_m": 2.34
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "extrema": [
+          {
+            "time_hkt": "02:35",
+            "height_m": 0.85
+          },
+          {
+            "time_hkt": "09:34",
+            "height_m": 1.58
+          },
+          {
+            "time_hkt": "13:07",
+            "height_m": 1.36
+          },
+          {
+            "time_hkt": "20:00",
+            "height_m": 2.43
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "extrema": [
+          {
+            "time_hkt": "03:17",
+            "height_m": 0.72
+          },
+          {
+            "time_hkt": "10:21",
+            "height_m": 1.56
+          },
+          {
+            "time_hkt": "13:36",
+            "height_m": 1.39
+          },
+          {
+            "time_hkt": "20:22",
+            "height_m": 2.49
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "extrema": [
+          {
+            "time_hkt": "03:58",
+            "height_m": 0.64
+          },
+          {
+            "time_hkt": "11:02",
+            "height_m": 1.55
+          },
+          {
+            "time_hkt": "14:00",
+            "height_m": 1.41
+          },
+          {
+            "time_hkt": "20:48",
+            "height_m": 2.52
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "extrema": [
+          {
+            "time_hkt": "04:36",
+            "height_m": 0.6
+          },
+          {
+            "time_hkt": "11:41",
+            "height_m": 1.54
+          },
+          {
+            "time_hkt": "14:20",
+            "height_m": 1.42
+          },
+          {
+            "time_hkt": "21:14",
+            "height_m": 2.52
+          }
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "extrema": [
+          {
+            "time_hkt": "05:12",
+            "height_m": 0.61
+          },
+          {
+            "time_hkt": "12:21",
+            "height_m": 1.52
+          },
+          {
+            "time_hkt": "14:41",
+            "height_m": 1.42
+          },
+          {
+            "time_hkt": "21:34",
+            "height_m": 2.49
+          }
+        ]
+      },
+      {
+        "date": "2026-12-12",
+        "extrema": [
+          {
+            "time_hkt": "05:46",
+            "height_m": 0.63
+          },
+          {
+            "time_hkt": "13:03",
+            "height_m": 1.51
+          },
+          {
+            "time_hkt": "15:09",
+            "height_m": 1.43
+          },
+          {
+            "time_hkt": "21:55",
+            "height_m": 2.44
+          }
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "extrema": [
+          {
+            "time_hkt": "06:20",
+            "height_m": 0.68
+          },
+          {
+            "time_hkt": "13:48",
+            "height_m": 1.5
+          },
+          {
+            "time_hkt": "15:41",
+            "height_m": 1.45
+          },
+          {
+            "time_hkt": "22:29",
+            "height_m": 2.37
+          }
+        ]
+      }
+    ]
+  },
+  "seasonal_forecast_winter_2026_27": {
+    "assessed": "2026-11-27",
+    "temperature": "normal to above-normal",
+    "rainfall": "normal to above-normal",
+    "cold_days_expected": "about 6 to 14 (normal range 9-17; cold day = 12°C or below)",
+    "context": "HKO says the very strong El Niño event has developed into the strongest since 1950 and is expected to peak in early winter and persist at least until spring next year."
+  },
+  "sources": [
+    {
+      "name": "HKO Current Weather Report (rhrread)",
+      "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=en"
+    },
+    {
+      "name": "HKO Local Weather Forecast (flw)",
+      "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=flw&lang=en"
+    },
+    {
+      "name": "HKO 9-day Weather Forecast (fnd)",
+      "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en"
+    },
+    {
+      "name": "HKO Weather Warning Summary (warnsum)",
+      "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=en"
+    },
+    {
+      "name": "HKO Weather Warning Information (warningInfo)",
+      "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warningInfo&lang=en"
+    },
+    {
+      "name": "HKO Special Weather Tips (swt)",
+      "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=swt&lang=en"
+    },
+    {
+      "name": "HKO Rainfall in the past hour from automatic weather stations",
+      "url": "https://data.weather.gov.hk/weatherAPI/opendata/hourlyRainfall.php?lang=en"
+    },
+    {
+      "name": "HKO Regional weather: 1-minute temperature",
+      "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_1min_temperature.csv"
+    },
+    {
+      "name": "HKO Regional weather: 1-minute mean sea-level pressure",
+      "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_1min_pressure.csv"
+    },
+    {
+      "name": "HKO Regional weather: 1-minute relative humidity",
+      "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_1min_humidity.csv"
+    },
+    {
+      "name": "HKO Regional weather: 10-minute mean wind",
+      "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind.csv"
+    },
+    {
+      "name": "HKO Latest 10-minute mean visibility (LTMV)",
+      "url": "https://data.weather.gov.hk/weatherAPI/opendata/opendata.php?dataType=LTMV&rformat=csv&lang=en"
+    },
+    {
+      "name": "HKO Lightning count (LHL)",
+      "url": "https://data.weather.gov.hk/weatherAPI/opendata/opendata.php?dataType=LHL&rformat=csv&lang=en"
+    },
+    {
+      "name": "HKO Yesterday's Weather and Radiation Level Report (RYES)",
+      "url": "https://data.weather.gov.hk/weatherAPI/opendata/opendata.php?dataType=RYES&date=20261203&lang=en"
+    },
+    {
+      "name": "HKO Astronomical tides, Quarry Bay (HLT)",
+      "url": "https://data.weather.gov.hk/weatherAPI/opendata/opendata.php?dataType=HLT&station=QUB&year=2026&rformat=csv&lang=en"
+    },
+    {
+      "name": "HKO Daily Extract, November 2026",
+      "url": "https://www.hko.gov.hk/cis/dailyExtract/dailyExtract_202611.xml"
+    },
+    {
+      "name": "HKO Daily Extract, December 2026",
+      "url": "https://www.hko.gov.hk/cis/dailyExtract/dailyExtract_202612.xml"
+    },
+    {
+      "name": "HKO Monthly Extract (monthly means since 1884)",
+      "url": "https://www.hko.gov.hk/cis/monthlyExtract/monthlyExtract.xml"
+    },
+    {
+      "name": "HKO Daily maximum temperature series, HKO station",
+      "url": "https://data.weather.gov.hk/weatherAPI/opendata/opendata.php?dataType=CLMMAXT&rformat=csv&station=HKO"
+    },
+    {
+      "name": "HKO Daily mean temperature series, HKO station",
+      "url": "https://data.weather.gov.hk/weatherAPI/opendata/opendata.php?dataType=CLMTEMP&rformat=csv&station=HKO"
+    },
+    {
+      "name": "HKO Monthly/Yearly Extremes (1884-1939, 1947-2025)",
+      "url": "https://www.hko.gov.hk/cis/extreme/mon_extreme_e.json"
+    },
+    {
+      "name": "HKO Monthly Meteorological Normals 1991-2020",
+      "url": "https://www.hko.gov.hk/en/cis/normal/1991_2020/normals.htm"
+    },
+    {
+      "name": "HKO Seasonal Forecast for Winter 2026/27",
+      "url": "https://www.hko.gov.hk/en/wxinfo/season/season.htm"
+    },
+    {
+      "name": "HKO Tropical Cyclone Track list",
+      "url": "https://www.hko.gov.hk/wxinfo/currwx/tc_gis_list.xml"
+    },
+    {
+      "name": "HKO Press Weather No. 133, dispatched 18:45 HKT 3 Dec 2026",
+      "url": "https://www.info.gov.hk/gia/wr/202612/03/P2026120300643.htm"
+    },
+    {
+      "name": "HKO Press Weather No. 008, dispatched 00:45 HKT 4 Dec 2026",
+      "url": "https://www.info.gov.hk/gia/wr/202612/04/P2026120400031.htm"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+date,weekday,min_temp_c,max_temp_c,min_rh_pct,max_rh_pct,probability_of_significant_rain,wind,weather,forecast_issued_hkt
+2026-12-05,Saturday,24,27,80,95,Low,"East force 4 to 5, occasionally force 6 on high ground at first. Becoming southeast force 3 later.",Mainly cloudy. One or two rain patches at first. Sunny intervals in the afternoon. Coastal mist at night.,2026-12-04 11:30 HKT
+2026-12-06,Sunday,24,28,75,95,Low,South to southeast force 2 to 3.,Sunny periods. Coastal mist in the morning. Hot during the day.,2026-12-04 11:30 HKT
+2026-12-07,Monday,25,28,80,95,Low,South to southeast force 3.,Sunny intervals and one or two showers. Visibility relatively low in some areas in the morning. Hot during the day.,2026-12-04 11:30 HKT
+2026-12-08,Tuesday,24,28,80,95,Medium Low,South to southeast force 3.,Mainly cloudy with a few showers. Visibility relatively low in some areas in the morning and at night. Hot with sunny intervals during the day.,2026-12-04 11:30 HKT
+2026-12-09,Wednesday,21,26,75,95,Medium Low,"Light winds force 2, becoming northeast force 4 later.",Mainly cloudy with a few showers. Visibility relatively low in some areas at first. Temperatures will fall gradually later.,2026-12-04 11:30 HKT
+2026-12-10,Thursday,18,22,75,95,Medium,North to northeast force 4 to 5.,Cloudy with a few rain patches. Slightly cooler.,2026-12-04 11:30 HKT
+2026-12-11,Friday,17,21,75,90,Medium Low,"North to northeast force 5, occasionally force 6 on high ground.",Mainly cloudy with a few rain patches. It will be cool.,2026-12-04 11:30 HKT
+2026-12-12,Saturday,18,22,65,85,Low,Northeast force 4 to 5.,Mainly cloudy. Sunny intervals during the day. Slightly cooler in the morning.,2026-12-04 11:30 HKT
+2026-12-13,Sunday,20,24,65,85,Low,"East to northeast force 4 to 5, occasionally force 6 offshore.",Mainly cloudy.,2026-12-04 11:30 HKT
