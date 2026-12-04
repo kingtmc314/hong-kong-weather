@@ -14,6 +14,10 @@
   let tab = null;           // daily | monthly | yearly
   let varChoice = {};       // per tab selected variable
   let searchText = "";
+  let REG = null;           // data/regions.json (navigation aid only)
+  let region = "all";       // selected region id or "all"
+  const selectListeners = [];
+  const regionListeners = [];
 
   // highlight the nav link of the section in view
   function setupNavSpy() {
@@ -78,7 +82,17 @@
       loading: "載入中…", load_err: "未能載入氣象站數據。",
       elements: { wind: "風", temp: "氣溫", wet_bulb: "濕球溫度", dew_point: "露點", rh: "相對濕度", pressure: "氣壓", rainfall: "雨量", cloud: "雲量", visibility: "能見度", sunshine: "日照", solar: "太陽輻射", heat_index: "酷熱指數" },
       rain_id: "雨量站編號",
-      hq_name_suffix: "（總部）"
+      hq_name_suffix: "（總部）",
+      region_all: "全部",
+      region_aria: "區域（導覽輔助）",
+      region_note: "區域分組只作導覽輔助，並非天文台官方分區；地圖不繪製區域界線。",
+      region_note_sel: "已選區域：{r}（{n} 個氣象站）。區域分組只作導覽輔助，並非天文台官方分區。",
+      search_all_note: "搜尋範圍為全部區域的氣象站。",
+      list_region_h: "{r}的氣象站",
+      open_analysis: "查看地方分析 ↓",
+      add_cmp: "加入比較",
+      in_cmp: "已在比較中",
+      meta_region: "區域（導覽）"
     },
     en: {
       kind: { manned: "Manned weather station", aws: "Automatic weather station", buoy: "Automatic weather buoy", wind: "Automatic wind station", rainfall: "Automatic rainfall station", rainfall_hourly: "Past-hour rainfall station", visibility: "Visibility station" },
@@ -128,13 +142,58 @@
       loading: "Loading…", load_err: "Could not load station data.",
       elements: { wind: "wind", temp: "temperature", wet_bulb: "wet bulb", dew_point: "dew point", rh: "relative humidity", pressure: "pressure", rainfall: "rainfall", cloud: "cloud", visibility: "visibility", sunshine: "sunshine", solar: "solar radiation", heat_index: "heat index" },
       rain_id: "Rainfall station ID",
-      hq_name_suffix: " (headquarters)"
+      hq_name_suffix: " (headquarters)",
+      region_all: "All",
+      region_aria: "Region (navigation aid)",
+      region_note: "The region grouping is a navigation aid only, not an official HKO district scheme; no region boundaries are drawn on the map.",
+      region_note_sel: "Selected region: {r} ({n} stations). The region grouping is a navigation aid only, not an official HKO district scheme.",
+      search_all_note: "Search covers stations in all regions.",
+      list_region_h: "Stations in {r}",
+      open_analysis: "Open place analysis ↓",
+      add_cmp: "Add to comparison",
+      in_cmp: "In comparison",
+      meta_region: "Region (navigation)"
     }
   };
   const tt = k => T[LANG][k];
   const tc = () => LANG === "tc";
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const name = s => (tc() ? s.name_tc : s.name_en) + (s.is_hq ? tt("hq_name_suffix") : "");
+
+  // ---------- regions (navigation aid, from data/regions.json) ----------
+  function regionOf(code) { return REG && REG.assignment ? REG.assignment[code] || null : null; }
+  function regionObj(id) { return REG ? (REG.regions || []).find(r => r.id === id) : null; }
+  function regionName(id) {
+    if (id === "all") return tt("region_all");
+    const r = regionObj(id);
+    return r ? (tc() ? r.name_tc : r.name_en) : "";
+  }
+  function inRegion(s) { return region === "all" || regionOf(s.code) === region; }
+  function renderRegionChips() {
+    const box = $("#region-chips");
+    if (!box || !REG) return;
+    const ids = ["all"].concat((REG.regions || []).map(r => r.id));
+    box.setAttribute("aria-label", tt("region_aria"));
+    box.innerHTML = ids.map(id => {
+      const n = id === "all" ? ST.stations.length : ST.stations.filter(s => regionOf(s.code) === id).length;
+      return `<button type="button" data-region="${esc(id)}" aria-pressed="${region === id}">${esc(regionName(id))} <span class="cnt">${n}</span></button>`;
+    }).join("");
+    box.querySelectorAll("button[data-region]").forEach(b => b.addEventListener("click", () => setRegion(b.dataset.region)));
+    const note = $("#region-note");
+    if (note) {
+      if (region === "all") note.textContent = tt("region_note");
+      else note.textContent = tt("region_note_sel").split("{r}").join(regionName(region))
+        .split("{n}").join(String(ST.stations.filter(s => regionOf(s.code) === region).length));
+    }
+  }
+  function setRegion(id) {
+    region = id || "all";
+    renderRegionChips();
+    refreshMarkers();
+    renderPicker();
+    if (!selected) renderList();
+    regionListeners.forEach(f => { try { f(region); } catch (e) { console.error(e); } });
+  }
 
   // ---------- colours ----------
   const TEMP_STOPS = [[10, "#3b6fd8"], [16, "#3fb6d9"], [21, "#5fd39a"], [25, "#e6d35a"], [29, "#f29a45"], [33, "#e8483f"]];
@@ -222,6 +281,7 @@
     if (col == null) cls.push("nodata");
     if (s.is_hq) cls.push("hq");
     if (selected === s.code) cls.push("sel");
+    if (!inRegion(s) && selected !== s.code) cls.push("dim");
     const style = col ? `background:${col}` : "";
     let val = "";
     if (metric !== "type") {
@@ -229,7 +289,7 @@
       if (v != null && map && map.getZoom() >= 12) val = `<span class="val">${metric === "rain" || metric === "pressure" ? v : Math.round(v)}</span>`;
     }
     return L.divIcon({ className: "stn-marker", iconSize: [22, 22], iconAnchor: [11, 11],
-      html: `<span class="${cls.join(" ")}" style="${style}"></span>${val}<span class="lbl">${esc(tc() ? s.name_tc : s.name_en)}</span>` });
+      html: `<span class="${cls.join(" ")}" style="${style}"></span>${val}<span class="lbl${(!inRegion(s) && selected !== s.code) ? " dim" : ""}">${esc(tc() ? s.name_tc : s.name_en)}</span>` });
   }
   // Fit the HKO station extent (outer islands to the northern New Territories) and never zoom out past it.
   const HK_BOUNDS = [[22.13, 113.80], [22.57, 114.45]];
@@ -299,9 +359,11 @@
   function timeShort(s) { return (s || "").replace(" HKT", ""); }
 
   // ---------- station list ----------
+  // Search looks across all regions; without a search, the list follows the selected region.
   function filteredStations() {
     const q = searchText.trim().toLowerCase();
-    return ST.stations.filter(s => !q || [s.code, s.name_en, s.name_tc].some(x => (x || "").toLowerCase().includes(q)));
+    if (q) return ST.stations.filter(s => [s.code, s.name_en, s.name_tc].some(x => (x || "").toLowerCase().includes(q)));
+    return ST.stations.filter(inRegion);
   }
   function renderPicker() {
     const sel = $("#stn-pick");
@@ -311,7 +373,11 @@
   }
   function renderList() {
     const list = filteredStations();
-    let h = `<div class="panel-empty"><h3>${esc(tt("list_h"))} (${list.length})</h3><p>${esc(tt("list_hint"))}</p></div>`;
+    const q = searchText.trim();
+    const title = (!q && region !== "all") ? tt("list_region_h").split("{r}").join(regionName(region)) : tt("list_h");
+    let h = `<div class="panel-empty"><h3>${esc(title)} (${list.length})</h3><p>${esc(tt("list_hint"))}</p>`;
+    if (q && region !== "all") h += `<p>${esc(tt("search_all_note"))}</p>`;
+    h += `</div>`;
     if (!list.length) h += `<div class="panel-empty">${esc(tt("no_match"))}</div>`;
     h += `<ul class="stn-list">` + list.map(s => {
       const c = s.current || {};
@@ -319,7 +385,9 @@
       if (c.temperature_c && c.temperature_c.value != null) rd = fmtVal(c.temperature_c.value) + " °C";
       else if (c.rainfall_past_hour_mm && c.rainfall_past_hour_mm.value != null) rd = fmtVal(c.rainfall_past_hour_mm.value) + (tc() ? " 毫米" : " mm");
       else if (c.wind_speed_kmh && c.wind_speed_kmh.value != null) rd = fmtVal(c.wind_speed_kmh.value) + (tc() ? " 公里/小時" : " km/h");
-      return `<li><button type="button" data-code="${esc(s.code)}"><span class="code">${esc(s.code)}</span><span>${esc(name(s))}<br><span class="kind">${esc(tt("kind")[s.kind] || s.kind)}</span></span><span class="rd">${esc(rd)}</span></button></li>`;
+      const rg = regionOf(s.code);
+      const rgTxt = rg ? ` · ${regionName(rg)}` : "";
+      return `<li><button type="button" data-code="${esc(s.code)}"><span class="code">${esc(s.code)}</span><span>${esc(name(s))}<br><span class="kind">${esc(tt("kind")[s.kind] || s.kind)}${esc(rgTxt)}</span></span><span class="rd">${esc(rd)}</span></button></li>`;
     }).join("") + `</ul>`;
     $("#panel-body").innerHTML = h;
     $("#panel-body").querySelectorAll("button[data-code]").forEach(b => b.addEventListener("click", () => selectStation(b.dataset.code, { pan: true })));
@@ -329,20 +397,45 @@
   function selectStation(code, opts) {
     selected = code;
     tab = null;
+    const s = ST.stations.find(x => x.code === code);
+    if (!s) { refreshMarkers(); renderPicker(); return; }
+    // jumping to a place (e.g. from a search across all regions) moves the region filter to its region
+    const rg = regionOf(code);
+    if (region !== "all" && rg && rg !== region) { region = rg; regionListeners.forEach(f => { try { f(region); } catch (e) {} }); }
+    renderRegionChips();
     refreshMarkers();
     renderPicker();
-    const s = ST.stations.find(x => x.code === code);
-    if (!s) return;
     if (opts && opts.pan && map) map.panTo([s.lat, s.lon]);
     renderDetail();
-    try { history.replaceState(null, "", "#station=" + encodeURIComponent(code)); } catch (e) {}
+    writeHash({ station: code });
+    selectListeners.forEach(f => { try { f(code); } catch (e) { console.error(e); } });
   }
   function clearSelection() {
     selected = null;
     refreshMarkers();
     renderPicker();
     renderList();
-    try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+    writeHash({ station: null });
+    selectListeners.forEach(f => { try { f(null); } catch (e) { console.error(e); } });
+  }
+
+  // Hash state: #station=CODE plus optional comparison keys (cmp, cel, csc) kept by places.js.
+  function readHash() {
+    const out = {};
+    location.hash.replace(/^#/, "").split("&").forEach(kv => {
+      if (!kv) return;
+      const i = kv.indexOf("=");
+      if (i < 0) return;
+      try { out[decodeURIComponent(kv.slice(0, i))] = decodeURIComponent(kv.slice(i + 1)); } catch (e) {}
+    });
+    return out;
+  }
+  function writeHash(upd) {
+    const h = readHash();
+    for (const k in upd) { if (upd[k] == null || upd[k] === "") delete h[k]; else h[k] = upd[k]; }
+    const keys = Object.keys(h);
+    const str = keys.map(k => encodeURIComponent(k) + "=" + encodeURIComponent(h[k])).join("&");
+    try { history.replaceState(null, "", location.pathname + location.search + (str ? "#" + str : "")); } catch (e) {}
   }
 
   function loadClimate(s) {
@@ -385,7 +478,12 @@
         <div><dt>${esc(tt("meta_coord"))}</dt><dd>${s.lat_dms ? esc(s.lat_dms) + " " + esc(s.lon_dms) : (s.lat != null ? s.lat.toFixed(4) + "°N " + s.lon.toFixed(4) + "°E" : "—")}</dd></div>
         <div><dt>${esc(tt("meta_elev"))}</dt><dd>${esc(s.elevation_m || "—")}</dd></div>
         <div><dt>${esc(tt("meta_op"))}</dt><dd>${esc(s.operation || "—")}</dd></div>
+        ${regionOf(s.code) ? `<div><dt>${esc(tt("meta_region"))}</dt><dd class="sans">${esc(regionName(regionOf(s.code)))}</dd></div>` : ""}
       </dl>
+      <div class="stn-actions">
+        <button type="button" class="btn-mini" id="stn-open-analysis">${esc(tt("open_analysis"))}</button>
+        <button type="button" class="btn-mini" id="stn-add-cmp">${esc(tt("add_cmp"))}</button>
+      </div>
       ${(s.elements_measured || []).length ? `<div class="stn-kind" style="margin-top:6px">${esc(tt("meta_elements"))}: ${esc((s.elements_measured || []).map(e => tt("elements")[e] || e).join(tc() ? "、" : ", "))}</div>` : ""}
       ${(tc() ? s.remark_tc : s.remark_en) ? `<div class="callout callout--warn">${esc(tt("remark"))}: ${esc(tc() ? s.remark_tc : s.remark_en)}</div>` : ""}
     </div>`;
@@ -413,6 +511,14 @@
     h += `<div class="panel-sec"><div class="callout">${esc(tt("fc_note"))} <a href="#forecast">${esc(tt("fc_link"))}</a></div></div>`;
     body.innerHTML = h;
     $("#back-list").addEventListener("click", clearSelection);
+    const oa = $("#stn-open-analysis");
+    if (oa) oa.addEventListener("click", () => { const el = document.getElementById("place"); if (el) el.scrollIntoView({ block: "start" }); });
+    const ac = $("#stn-add-cmp");
+    if (ac) ac.addEventListener("click", () => {
+      if (window.HKPlaces && window.HKPlaces.addToComparison) window.HKPlaces.addToComparison(s.code);
+      const el = document.getElementById("compare");
+      if (el) el.scrollIntoView({ block: "start" });
+    });
 
     if (s.is_hq) {
       renderHqHistory();
@@ -627,6 +733,7 @@
       if (l === LANG) return;
       LANG = l;
       if (!ST) return;
+      renderRegionChips();
       refreshMarkers();
       rerenderPanel();
       renderStatus();
@@ -645,18 +752,37 @@
 
     Promise.all([
       fetch("data/stations.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
-      fetch("data/history_forecast.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null)
-    ]).then(([st, hq]) => {
-      ST = st; HQ = hq;
+      fetch("data/history_forecast.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch("data/regions.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null)
+    ]).then(([st, hq, rg]) => {
+      ST = st; HQ = hq; REG = rg;
       LANG = document.documentElement.lang === "en" ? "en" : "tc";
       initMap();
+      renderRegionChips();
       renderLegend();
       renderStatus();
-      const m = /station=([^&]+)/.exec(location.hash);
-      if (m) selectStation(decodeURIComponent(m[1]), { pan: true }); else renderList();
+      const h = readHash();
+      if (h.station && ST.stations.some(x => x.code === h.station)) selectStation(h.station, { pan: true }); else renderList();
       renderPicker();
+      document.dispatchEvent(new CustomEvent("hk-map-ready"));
     }).catch(() => { $("#panel-body").innerHTML = `<div class="panel-empty">${esc(tt("load_err"))}</div>`; });
   });
 
-  window.HKMap = { select: c => selectStation(c, { pan: true }) };
+  window.HKMap = {
+    select: c => selectStation(c, { pan: true }),
+    selected: () => selected,
+    stations: () => (ST ? ST.stations : []),
+    hq: () => HQ,
+    regions: () => REG,
+    region: () => region,
+    regionOf,
+    regionName,
+    setRegion,
+    loadClimate,
+    readHash,
+    writeHash,
+    ready: () => !!ST,
+    onSelect: f => selectListeners.push(f),
+    onRegion: f => regionListeners.push(f)
+  };
 })();

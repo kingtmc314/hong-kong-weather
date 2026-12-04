@@ -19,6 +19,7 @@ python3 -m http.server 8765
 - `index.html`, `css/style.css`, `js/app.js`, `js/charts.js`, `js/i18n.js`, `js/map.js`, `js/observations.js`: the site (`js/map.js` = map and station panel; `js/observations.js` = Observations, Warnings, Radar, Tides and Local Weather Forecast sections).
 - `data/observations.json`: snapshot of the official observation products used by the new sections (see below).
 - `vendor/leaflet/`: Leaflet 1.9.4 (BSD 2-Clause). Basemap: Esri World Dark Gray Canvas (base + reference labels), attribution shown on the map.
+- `data/regions.json`: region grouping used as a navigation aid (region, then place). Static; not touched by the updater.
 - `data/stations.json`: station catalogue (bilingual names, official coordinates, station type), latest station readings, and a summary of the climate series available per station.
 - `data/stations/climate/<CODE>.json`: yearly, monthly and recent daily climate series for one station (columnar format).
 - `data/stations/manifest.json`: station-data sources, retrieval times (HKT) and failures.
@@ -104,3 +105,17 @@ Notes
 - Map marker colour: besides temperature, past-hour rainfall, wind and station type, the toolbar now offers gust, humidity, pressure (MSLP), visibility, solar radiation and heat index from `data/stations.json`. Visibility is published as text such as "30 km"; the number is read for the colour only.
 - Failure handling: if an observation product cannot be downloaded or parsed, its previous snapshot in `data/observations.json` is kept, the failure is recorded in `data/update_status.json` (product `obs_<name>`), and `scripts/update_data.py` exits with code 2.
 - The Local Weather Forecast (`flw`) is now refreshed by the job and written into the briefing data (`current.local_forecast_*`, `current.outlook_*`).
+
+## Region picker, place analysis and combined chart
+
+**Region, then place.** The station panel starts with region chips: 全部 / All, 香港島 / Hong Kong Island, 九龍 / Kowloon, 新界東 / Eastern New Territories, 新界西 / Western New Territories, 離島 / Islands, 離岸及高山 / Offshore and hilltop. Choosing a region filters the station list and dims the other markers on the map. The grouping is defined in `data/regions.json` (`regions[].stations` and `assignment` code → region, bilingual names, notes for stations whose grouping is not obvious). It is a navigation aid only: it is not an official HKO district scheme and no boundaries are drawn on the map. Every one of the 88 mapped stations is in exactly one region (Hong Kong Island 15, Kowloon 11, Eastern New Territories 22, Western New Territories 21, Islands 14, Offshore and hilltop 5). Search still looks across all regions; choosing a search result opens that place and moves the region filter to its region (unless "All" is selected). The station detail shows its region and has "Open place analysis" and "Add to comparison" buttons.
+
+**Place analysis (`#place`).** Selecting a place (map marker, co-located chooser, list, picker, search or `#station=CODE`) fills the Place analysis section:
+- latest official readings for that station;
+- charts of the station's official climate series (daily / monthly / yearly tabs, selectable variable) with the data-coverage table;
+- a short analysis: coverage and source type, the latest year with a complete value, the average over that station's own complete years, the latest 10 complete years against the earlier complete years (when there are at least 15 complete years), the highest and lowest yearly values, and a summary table for annual mean temperature, annual rainfall and annual mean wind speed where available. Averages are computed by this site from the station's own HKO values and labelled as computed; values flagged incomplete and clearly implausible values (HKA 1997 yearly extract) are excluded from these averages but plotted as published with a note.
+- The Observatory headquarters uses the territory-wide 1884–present record and is compared with the official 1991–2020 normals; other stations are compared only with their own record.
+- Stations without a climate file (hourly-rainfall-only stations, Sai Wan Ho, Hong Kong Sea School) show their latest readings and state that no long-term official climate series is available.
+- The 9-day forecast and outlooks are territory-wide; the section links to them with that note.
+
+**Combined chart.** Below the place analysis, up to 4 places can be overlaid on one chart for the same official element: mean temperature, mean daily maximum / minimum temperature, total rainfall, mean wind speed, mean relative humidity, mean pressure, at yearly, monthly or daily scale. Places are added from the region/place selectors or from "Add to comparison" buttons and removed with ✕ on the chip. A place without that element is shown as a dashed chip with a note and is not drawn. Lines are drawn only where a station has official data, and gaps inside a record (e.g. headquarters 1940–1946) break the line. Incomplete values are marked with amber dots. The comparison is stored in the hash (`#station=SHA&cmp=KP,HKO&cel=tmean&csc=yearly`), and the top-nav links keep this state.

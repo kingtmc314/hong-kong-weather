@@ -14,6 +14,7 @@
       <a class="topnav__brand" href="#map-section" data-i18n="brand">香港天氣分析</a>
       <nav class="topnav__links" aria-label="Sections" data-i18n-aria="nav_aria">
         <a href="#map-section" data-i18n="nav_map">地圖</a>
+        <a href="#place" data-i18n="nav_place">地方分析</a>
         <a href="#observations" data-i18n="nav_obs">觀測</a>
         <a href="#warnings" data-i18n="nav_warnings">警告</a>
         <a href="#radar" data-i18n="nav_radar">雷達</a>
@@ -72,12 +73,54 @@
           <div class="map-legend" id="map-legend"></div>
         </div>
         <aside class="desk__panel" id="station-panel" aria-live="polite">
+          <div class="region-pick" id="region-pick">
+            <div class="region-pick__label"><span data-i18n="region_step">區域</span></div>
+            <div class="seg seg--wrap region-chips" id="region-chips" role="group" aria-label="Region"></div>
+            <p class="region-pick__note" id="region-note"></p>
+          </div>
           <div class="panel-search">
             <input type="search" id="stn-search" data-i18n-placeholder="stn_search_ph" placeholder="搜尋氣象站（名稱或代碼）">
             <select id="stn-pick" aria-label="Station list"></select>
           </div>
           <div class="panel-body" id="panel-body"></div>
         </aside>
+      </div>
+    </section>
+
+
+    <section id="place" class="section">
+      <div class="section__head">
+        <h2 data-i18n="place_h">地方分析</h2>
+        <span class="section__tag" id="place-tag"></span>
+      </div>
+      <p class="sub" data-i18n="place_intro">在上方地圖先選區域，再選地方；此部分會顯示該地方的最新官方讀數、歷年官方氣候數據圖表及簡短分析。下方「合併圖表」可把最多四個地方的同一項官方數據疊在同一張圖上比較。</p>
+      <div class="place-view" id="place-view" aria-live="polite"></div>
+
+      <div class="compare" id="compare">
+        <div class="compare__head">
+          <h3 data-i18n="cmp_h">合併圖表：比較不同地方</h3>
+          <span class="section__tag" data-i18n="cmp_tag">同一項官方數據 · 最多 4 個地方</span>
+        </div>
+        <div class="compare__controls">
+          <div class="cmp-series" id="cmp-series" aria-live="polite"></div>
+          <div class="ctl-row cmp-add">
+            <label for="cmp-region" data-i18n="cmp_region">區域</label>
+            <select id="cmp-region"></select>
+            <label for="cmp-station" data-i18n="cmp_place">地方</label>
+            <select id="cmp-station"></select>
+            <button type="button" class="btn-mini" id="cmp-add" data-i18n="cmp_add">加入比較</button>
+            <span class="note cmp-msg" id="cmp-msg" role="status" hidden></span>
+          </div>
+          <div class="ctl-row">
+            <label for="cmp-el" data-i18n="variable">變量</label>
+            <select id="cmp-el"></select>
+            <span data-i18n="cmp_scale">時間尺度</span>
+            <div class="seg" id="cmp-scale" role="group"></div>
+          </div>
+        </div>
+        <div id="chart-compare" class="chart__plot"></div>
+        <div class="legend" id="cmp-legend"></div>
+        <div class="compare__notes" id="cmp-notes"></div>
       </div>
     </section>
 
@@ -331,6 +374,7 @@
   <script src="js/charts.js"></script>
   <script src="js/app.js"></script>
   <script src="js/map.js"></script>
+  <script src="js/places.js"></script>
   <script src="js/observations.js"></script>
 </body>
 </html>
