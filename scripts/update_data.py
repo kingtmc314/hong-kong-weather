@@ -850,6 +850,35 @@ def main():
     prev_outlooks = json.load(open(os.path.join(DATA, "history_forecast.json"), encoding="utf-8")).get("outlooks", {})
     outlooks = update_outlooks(prev_outlooks)
     site = rebuild_site_json(fc, current, outlooks)
+    # Station-level data for the map: latest station observations and station climate series.
+    # Failures keep the previous station data (handled inside station_data) and are reported here.
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import station_data
+        station_data.update_station_data()
+        for k, v in station_data.status["products"].items():
+            if k.startswith("station_climate_"):
+                continue  # summarised below
+            status["products"]["stations_" + k] = v
+        clim = {k: v for k, v in station_data.status["products"].items() if k.startswith("station_climate_")}
+        if clim:
+            bad = sorted(k[len("station_climate_"):] for k, v in clim.items() if not v["ok"])
+            status["products"]["stations_climate_series"] = {
+                "ok": not bad,
+                "url": station_data.URL["individual_day"].format(s="<STN>", y="<YYYY>"),
+                "retrieved_hkt": hkt_str(),
+                "detail": f"{len(clim)} station climate files" + (f"; failed (previous data kept): {', '.join(bad)}" if bad else ""),
+            }
+        for e in station_data.status["errors"]:
+            if not e.startswith("station_climate_"):
+                status["errors"].append("stations: " + e)
+        bad = [k for k, v in clim.items() if not v["ok"]]
+        if bad:
+            status["errors"].append(f"stations: climate series failed for {len(bad)} station(s): " +
+                                    ", ".join(sorted(k[len('station_climate_'):] for k in bad)))
+    except Exception as e:  # noqa
+        status["errors"].append(f"stations: station data update failed: {e}")
+
     status["run_finished_hkt"] = hkt_str()
     status["observed_through"] = site["meta"]["observed_through"]
     with open(os.path.join(DATA, "update_status.json"), "w", encoding="utf-8") as f:

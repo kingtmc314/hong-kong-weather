@@ -1,6 +1,46 @@
 (function () {
   let LANG = "tc";
   let D = null;
+  let STATION_SOURCES = [];
+  const STN_LABELS = {
+    station_information: ["HKO Information of Weather Station (station coordinates, bilingual names, elements measured)", "天文台氣象站資料（氣象站座標、中英文名稱、量度元素）"],
+    aws_climate_station_list: ["HKO Automatic Weather Observations: station list and data coverage", "天文台自動氣象觀測：氣象站清單及數據涵蓋期間"],
+    rainfall_station_locations_spatial: ["Spatial data for the HKO 'Rainfall in the past hour' dataset (HKO dataset on the CSDI geoportal), used for coordinates of rainfall-only stations", "天文台「過去一小時雨量」數據集的空間數據（空間數據共享平台上的天文台數據集），用作只有雨量的氣象站座標"],
+    regional_portal_station_config: ["HKO regional weather portal station configuration (Sai Wan Ho, Hong Kong Sea School)", "天文台分區天氣網頁氣象站設定（西灣河、香港航海學校）"],
+    regional_temperature: ["Regional weather: latest 1-minute mean air temperature", "分區天氣：最新一分鐘平均氣溫"],
+    regional_humidity: ["Regional weather: latest 1-minute mean relative humidity", "分區天氣：最新一分鐘平均相對濕度"],
+    regional_wind_10min: ["Regional weather: latest 10-minute mean wind", "分區天氣：最新十分鐘平均風"],
+    regional_pressure: ["Regional weather: latest 1-minute mean sea-level pressure", "分區天氣：最新一分鐘平均海平面氣壓"],
+    regional_max_min_since_midnight: ["Regional weather: maximum and minimum temperature since midnight", "分區天氣：午夜至今最高及最低氣溫"],
+    regional_visibility: ["Regional weather: latest 10-minute mean visibility", "分區天氣：最新十分鐘平均能見度"],
+    regional_solar_radiation: ["Regional weather: latest 1-minute mean global solar radiation", "分區天氣：最新一分鐘平均太陽總輻射"],
+    aws_latest_readings: ["Latest readings of automatic weather stations", "自動氣象站最新讀數"],
+    rainfall_past_hour_stations: ["Rainfall in the past hour from automatic weather stations (English and Traditional Chinese)", "自動氣象站過去一小時雨量（英文及繁體中文）"]
+  };
+  function loadStationSources() {
+    return fetch("data/stations/manifest.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null).then(m => {
+      if (!m) return;
+      const rows = [];
+      let climOk = 0, climBad = 0, climTime = "";
+      for (const k in m.products) {
+        const p = m.products[k];
+        if (k.startsWith("station_climate_")) { if (p.ok) climOk++; else climBad++; climTime = p.retrieved_hkt; continue; }
+        const lab = STN_LABELS[k] || [k, k];
+        const fail_en = p.ok ? "" : " [update failed, previous data kept]";
+        const fail_tc = p.ok ? "" : "［更新失敗，保留先前數據］";
+        rows.push({ url: p.url, content_en: lab[0] + fail_en, content_tc: lab[1] + fail_tc, retrieved_hkt: p.retrieved_hkt });
+      }
+      if (climOk + climBad) {
+        rows.push({
+          url: "https://www.hko.gov.hk/cis/aws/awsDailyExtract.htm",
+          content_en: `HKO Automatic Weather Observations: yearly, monthly and daily extracts and daily data for single element, per station (${climOk} station files${climBad ? `, ${climBad} failed, previous data kept` : ""})`,
+          content_tc: `天文台自動氣象觀測：各氣象站的每年、每月、每日數據摘錄及單一氣象元素的每日數據（${climOk} 個氣象站檔案${climBad ? `，${climBad} 個更新失敗，保留先前數據` : ""}）`,
+          retrieved_hkt: climTime
+        });
+      }
+      STATION_SOURCES = rows;
+    }).catch(() => {});
+  }
 
   const $ = s => document.querySelector(s);
   const t = k => { const a = window.I18N[LANG] || {}; if (a[k] != null) return a[k]; const b = window.I18N.en || {}; return b[k] != null ? b[k] : k; };
@@ -32,7 +72,8 @@
   }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 
-  const C = { max: "#b23a2a", mean: "#1f4e79", min: "#2e7d8c", fc: "#d2691e", band: "rgba(210,105,30,0.15)", normal: "#777", trend: "#6a3d9a", trend2: "#2e8b57", hl: "#c00000", bar: "#7a9cc6" };
+  const C = { max: "#ff7b5c", mean: "#4fd1e0", min: "#6aa8ff", fc: "#f2b544", band: "rgba(242,181,68,0.16)", normal: "#8d9bb0", trend: "#c792ea", trend2: "#7ee0a3", hl: "#ff4d6d", bar: "#3f7fb5",
+              anomPos: "#ff7b5c", anomNeg: "#5b9cf5", decHist: "#5f7fa6", zero: "#9fb0c6", vline: "#9fb0c6" };
 
   // ---------- language ----------
   function detectLang() {
@@ -52,6 +93,7 @@
   }
   function applyStatic() {
     const vars = textVars();
+    document.querySelectorAll("[data-i18n-placeholder]").forEach(n => { n.setAttribute("placeholder", t(n.dataset.i18nPlaceholder)); });
     document.querySelectorAll("[data-i18n]").forEach(n => {
       let s = t(n.dataset.i18n);
       for (const k in vars) s = s.split("{" + k + "}").join(vars[k]);
@@ -84,7 +126,16 @@
     const ul = $("#brief-list");
     const items = (D.briefing && D.briefing[LANG]) || [];
     ul.innerHTML = items.map(s => `<li>${esc(s)}</li>`).join("");
-    $("#briefing .briefing-h-date");
+    const kv = $("#now-kv");
+    if (kv && D.current) {
+      const c = D.current;
+      const rows = [
+        [t("now_warnings"), tc() ? c.warnings_tc : c.warnings_en, c.report_issued],
+        [t("now_local"), tc() ? c.local_forecast_tc : c.local_forecast_en, c.local_forecast_issued],
+        [t("now_outlook"), tc() ? c.outlook_tc : c.outlook_en, ""]
+      ];
+      kv.innerHTML = rows.filter(r => r[1]).map(r => `<dt>${esc(r[0])}</dt><dd>${esc(r[1])}${r[2] ? ` <span class="note">(${esc(r[2])})</span>` : ""}</dd>`).join("");
+    }
   }
 
   // ---------- chart 1: annual mean temperature ----------
@@ -171,7 +222,7 @@
     for (let m = 1; m <= 12; m++) {
       const r = rows.find(x => x[1] === m);
       const v = r && r[2] != null && norm[m] ? Math.round((r[2] - norm[m][2]) * 10) / 10 : null;
-      data.push([m, v, v == null ? null : v >= 0 ? "#c0504d" : "#4f81bd"]);
+      data.push([m, v, v == null ? null : v >= 0 ? C.anomPos : C.anomNeg]);
       tips.push(`${monthName(m)} ${year}: ${r && r[2] != null ? r[2].toFixed(1) : "—"} °C, ${tc() ? "正常值" : "normal"} ${norm[m] ? norm[m][2].toFixed(1) : "—"} °C, ${tc() ? "相差" : "difference"} ${v == null ? "—" : signed(v, 1)} °C`);
     }
     const vals = data.map(p => p[1]).filter(v => v != null);
@@ -179,12 +230,12 @@
     Charts.draw($("#chart-monthly-anom"), {
       x: { type: "linear", min: 0.4, max: 12.6, ticks: [1,2,3,4,5,6,7,8,9,10,11,12], format: monthShort },
       y: { min: ymin, max: ymax, label: t("anomaly_axis") },
-      series: [{ type: "hline", y: 0, color: "#333" }, { type: "bars", data, barWidth: 34, tips }],
+      series: [{ type: "hline", y: 0, color: C.zero }, { type: "bars", data, barWidth: 34, tips }],
       ariaLabel: t("c3_title")
     });
     Charts.legend(legendFor("chart-monthly-anom"), [
-      { label: tc() ? "高於正常值" : "Above normal", color: "#c0504d", kind: "box" },
-      { label: tc() ? "低於正常值" : "Below normal", color: "#4f81bd", kind: "box" }
+      { label: tc() ? "高於正常值" : "Above normal", color: C.anomPos, kind: "box" },
+      { label: tc() ? "低於正常值" : "Below normal", color: C.anomNeg, kind: "box" }
     ]);
   }
   function monthName(m) { return tc() ? `${m} 月` : ["January","February","March","April","May","June","July","August","September","October","November","December"][m - 1]; }
@@ -231,7 +282,7 @@
     series.push({ type: "line", data: loData, color: C.fc, dash: "dashed", width: 2, tips: loTips });
     // divider at end of observed
     const divX = midpoint(lastObs, addDays(lastObs, 1));
-    series.push({ type: "vline", x: divX, color: "#444", dash: "dashed", label: t("legend_forecast_divider") });
+    series.push({ type: "vline", x: divX, color: C.vline, dash: "dashed", label: t("legend_forecast_divider") });
 
     const all = obs.flatMap(r => [r[1], r[3]]).concat(fc.flatMap(r => [r[1], r[2]])).filter(v => v != null);
     const ymin = Math.floor(Math.min(...all) - 1), ymax = Math.ceil(Math.max(...all) + 1);
@@ -298,13 +349,13 @@
       x: { type: "linear", min: 0, max: 32, ticks: [1, 5, 10, 15, 20, 25, 31], label: t("dec_day_axis") },
       y: { min: Math.floor(Math.min(...vals) - 1), max: Math.ceil(Math.max(...vals) + 1), label: t("temp_axis") },
       series: [
-        { type: "points", data: hist, color: "#9bb3cc", r: 2, opacity: 0.55, tips: htips },
-        { type: "points", data: cur, color: C.hl, r: 5, opacity: 1, stroke: "#600", tips: ctips }
+        { type: "points", data: hist, color: C.decHist, r: 2, opacity: 0.7, tips: htips },
+        { type: "points", data: cur, color: C.hl, r: 5, opacity: 1, stroke: "#ffffff", tips: ctips }
       ],
       ariaLabel: t("c6_title")
     });
     Charts.legend(legendFor("chart-dec-daily"), [
-      { label: t("legend_dec_hist"), color: "#9bb3cc", kind: "dot" },
+      { label: t("legend_dec_hist"), color: C.decHist, kind: "dot" },
       { label: t("legend_dec_2026"), color: C.hl, kind: "dot" }
     ]);
   }
@@ -360,8 +411,8 @@
   function renderSources() {
     const src = D.sources || [];
     let h = `<thead><tr><th>${t("th_source")}</th><th>${t("th_content")}</th><th>${t("th_retrieved")}</th></tr></thead><tbody>`;
-    src.forEach(s => {
-      h += `<tr><td><a href="${esc(s.url)}">${esc(s.url)}</a></td><td>${esc(tc() ? s.content_tc : s.content_en)}</td><td>${esc(s.retrieved_hkt)}</td></tr>`;
+    src.concat(STATION_SOURCES).forEach(s => {
+      h += `<tr><td><a href="${esc(s.url)}">${esc(s.url)}</a></td><td>${esc(tc() ? s.content_tc : s.content_en)}</td><td class="nowrap">${esc(s.retrieved_hkt)}</td></tr>`;
     });
     $("#sources-table").innerHTML = h + "</tbody>";
   }
@@ -425,6 +476,7 @@
     $("#c6-var").addEventListener("change", renderDecDaily);
     let rt;
     window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(renderAll, 150); });
+    loadStationSources().then(() => {
     fetch("data/history_forecast.json", { cache: "no-cache" })
       .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(j => {
@@ -437,5 +489,6 @@
         renderAll();
       })
       .catch(() => { $("#brief-list").innerHTML = `<li>${t("loading_error")}</li>`; });
+    });
   });
 })();

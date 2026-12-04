@@ -1,0 +1,6587 @@
+{
+ "meta": {
+  "generated_hkt": "2026-12-04 16:18 HKT",
+  "description": "HKO automatic weather stations and other stations shown on the map, with latest readings and climate-series availability.",
+  "unmatched_current_station_names": []
+ },
+ "stations": [
+  {
+   "code": "HKO",
+   "kind": "manned",
+   "name_en": "Hong Kong Observatory",
+   "name_tc": "天文台",
+   "operation": "01/01/1884",
+   "lat_dms": "22°18'07\"",
+   "lon_dms": "114°10'27\"",
+   "lat": 22.301944,
+   "lon": 114.174167,
+   "elevation_m": "32",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "wet_bulb",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall",
+    "cloud",
+    "visibility"
+   ],
+   "info_code": "HKO",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "current": {
+    "temperature_c": {
+     "value": 24.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 78,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "mslp_hpa": {
+     "value": 1015.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 24.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "heat_index": {
+     "value": 20.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF023",
+    "rainfall_name_tc": "香港天文台"
+   },
+   "climate": {},
+   "is_hq": true
+  },
+  {
+   "code": "HKA",
+   "kind": "manned",
+   "name_en": "Hong Kong International Airport",
+   "name_tc": "香港國際機場",
+   "operation": "01/06/1997",
+   "lat_dms": "22°18'34\"",
+   "lon_dms": "113°55'19\"",
+   "lat": 22.309444,
+   "lon": 113.921944,
+   "elevation_m": "6",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "wet_bulb",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall",
+    "cloud",
+    "visibility"
+   ],
+   "info_code": "HKA",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1997-06 to 2026-10",
+   "climate_start_year": 1997,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 25.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 69,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 24,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 32,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "mslp_hpa": {
+     "value": 1015.4,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 27.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 24.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "visibility": {
+     "value": "30 km",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 101,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "heat_index": {
+     "value": 22.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF014",
+    "rainfall_name_tc": "香港國際機場"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1997–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "cloud_pct",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1997-06–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "cloud_pct",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "cloud_pct",
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/HKA.json",
+   "is_hq": false
+  },
+  {
+   "code": "BR1",
+   "kind": "aws",
+   "name_en": "Beas River",
+   "name_tc": "上水雙魚河",
+   "operation": "06/12/2012",
+   "lat_dms": "22°29'36\"",
+   "lon_dms": "114°06'18\"",
+   "lat": 22.493333,
+   "lon": 114.105,
+   "elevation_m": "11",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh",
+    "rainfall",
+    "heat_index"
+   ],
+   "info_code": "BR1",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2012-12 to 2026-10",
+   "climate_start_year": 2012,
+   "climate_end": "2026-10",
+   "current": {
+    "heat_index": {
+     "value": 22.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2012–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2012-12–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/BR1.json",
+   "is_hq": false
+  },
+  {
+   "code": "BHD",
+   "kind": "aws",
+   "name_en": "Bluff Head",
+   "name_tc": "黃麻角",
+   "operation": "01/01/1995",
+   "lat_dms": "22°11'51\"",
+   "lon_dms": "114°12'43\"",
+   "lat": 22.1975,
+   "lon": 114.211944,
+   "elevation_m": "94",
+   "elements_measured": [
+    "wind",
+    "temp"
+   ],
+   "info_code": "BHD",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1995-01 to 2026-10",
+   "climate_start_year": 1995,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1996–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1995-02–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/BHD.json",
+   "is_hq": false
+  },
+  {
+   "code": "CP1",
+   "kind": "aws",
+   "name_en": "Central Pier",
+   "name_tc": "中環碼頭",
+   "operation": "20/12/2005",
+   "lat_dms": "22°17'20\"",
+   "lon_dms": "114°09'21\"",
+   "lat": 22.288889,
+   "lon": 114.155833,
+   "elevation_m": "19",
+   "elements_measured": [
+    "wind"
+   ],
+   "info_code": "CP1",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2005-12 to 2026-10",
+   "climate_start_year": 2005,
+   "climate_end": "2026-10",
+   "current": {
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 19,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 30,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "visibility": {
+     "value": "18 km",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 110,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2006–2025",
+     "variables": [
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2005-12–2026-10",
+     "variables": [
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/CP1.json",
+   "is_hq": false
+  },
+  {
+   "code": "CCH",
+   "kind": "aws",
+   "name_en": "Cheung Chau",
+   "name_tc": "長洲",
+   "operation": "30/03/1992",
+   "lat_dms": "22°12'04\"",
+   "lon_dms": "114°01'36\"",
+   "lat": 22.201111,
+   "lon": 114.026667,
+   "elevation_m": "72",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall"
+   ],
+   "info_code": "CCH",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1992-03 to 2026-10",
+   "climate_start_year": 1992,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 81,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 26,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 37,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "mslp_hpa": {
+     "value": 1015.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 25.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 86,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -1.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF011",
+    "rainfall_name_tc": "長洲"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1992–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1992-04–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/CCH.json",
+   "is_hq": false
+  },
+  {
+   "code": "CPH",
+   "kind": "aws",
+   "name_en": "Ching Pak House(Tsing Yi)",
+   "name_tc": "青衣(青柏樓)",
+   "operation": "01/07/1987",
+   "lat_dms": "22°20'53\"",
+   "lon_dms": "114°06'33\"",
+   "lat": 22.348056,
+   "lon": 114.109167,
+   "elevation_m": "122",
+   "elements_measured": [
+    "rainfall"
+   ],
+   "info_code": "CPH",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1987-07 to 2026-10",
+   "climate_start_year": 1987,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1987–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1987-07–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/CPH.json",
+   "is_hq": false
+  },
+  {
+   "code": "CWB",
+   "kind": "aws",
+   "name_en": "Clear Water Bay",
+   "name_tc": "清水灣",
+   "operation": "20/12/2018",
+   "lat_dms": "22°15'48\"",
+   "lon_dms": "114°17'59\"",
+   "lat": 22.263333,
+   "lon": 114.299722,
+   "elevation_m": "66",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh",
+    "rainfall"
+   ],
+   "info_code": "CWB",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2018-12 to 2026-10",
+   "climate_start_year": 2018,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 83,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 23.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.4,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -1.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF009",
+    "rainfall_name_tc": "清水灣"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2019–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2018-12–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/CWB.json",
+   "is_hq": false
+  },
+  {
+   "code": "GI",
+   "kind": "aws",
+   "name_en": "Green Island",
+   "name_tc": "青洲",
+   "operation": "11/09/1989",
+   "lat_dms": "22°17'06\"",
+   "lon_dms": "114°06'46\"",
+   "lat": 22.285,
+   "lon": 114.112778,
+   "elevation_m": "88",
+   "elements_measured": [
+    "wind",
+    "rainfall"
+   ],
+   "info_code": "GI",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1989-09 to 2026-10",
+   "climate_start_year": 1989,
+   "climate_end": "2026-10",
+   "current": {
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 42,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 57,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 73,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1990–2025",
+     "variables": [
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1989-11–2026-10",
+     "variables": [
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/GI.json",
+   "is_hq": false
+  },
+  {
+   "code": "HPV",
+   "kind": "aws",
+   "name_en": "Happy Valley",
+   "name_tc": "跑馬地",
+   "operation": "01/12/2008",
+   "lat_dms": "22°16'14\"",
+   "lon_dms": "114°11'01\"",
+   "lat": 22.270556,
+   "lon": 114.183611,
+   "elevation_m": "5",
+   "elements_measured": [
+    "temp",
+    "rainfall"
+   ],
+   "info_code": "HPV",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2008-12 to 2026-10",
+   "climate_start_year": 2008,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 24.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 26.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "heat_index": {
+     "value": 22.4,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF027",
+    "rainfall_name_tc": "跑馬地"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2009–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2008-12–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/HPV.json",
+   "is_hq": false
+  },
+  {
+   "code": "HKP",
+   "kind": "aws",
+   "name_en": "Hong Kong Park",
+   "name_tc": "香港公園",
+   "operation": "04/09/2007",
+   "lat_dms": "22°16'42\"",
+   "lon_dms": "114°09'44\"",
+   "lat": 22.278333,
+   "lon": 114.162222,
+   "elevation_m": "26",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh"
+   ],
+   "info_code": "HKP",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2007-09 to 2026-10",
+   "climate_start_year": 2007,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 79,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 25.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2008–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2007-10–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/HKP.json",
+   "is_hq": false
+  },
+  {
+   "code": "SE",
+   "kind": "aws",
+   "name_en": "Kai Tak",
+   "name_tc": "啟德",
+   "operation": "04/09/1998",
+   "lat_dms": "22°18'35\"",
+   "lon_dms": "114°12'48\"",
+   "lat": 22.309722,
+   "lon": 114.213333,
+   "elevation_m": "3",
+   "elements_measured": [
+    "wind",
+    "rainfall"
+   ],
+   "info_code": "SE",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1998-09 to 2026-10",
+   "climate_start_year": 1998,
+   "climate_end": "2026-10",
+   "current": {
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 17,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 36,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 104,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF025",
+    "rainfall_name_tc": "啟德"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1999–2025",
+     "variables": [
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1998-11–2026-10",
+     "variables": [
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/SE.json",
+   "is_hq": false
+  },
+  {
+   "code": "SE1",
+   "kind": "aws",
+   "name_en": "Kai Tak Runway Park",
+   "name_tc": "啟德跑道公園",
+   "operation": "17/12/2014",
+   "lat_dms": "22°18'18\"",
+   "lon_dms": "114°13'1\"",
+   "lat": 22.305,
+   "lon": 114.216944,
+   "elevation_m": "4",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh"
+   ],
+   "info_code": "SE1",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2014-12 to 2026-10",
+   "climate_start_year": 2014,
+   "climate_end": "2026-10",
+   "remark_en": "Owing to operational needs, Kai Tak Runway Park automatic weather station was slightly relocated within the same site on 22 April 2022.",
+   "remark_tc": "啟德跑道公園自動氣象站因應業務運作需要於2022年4月22日在原址稍微移動至鄰近位置。",
+   "current": {
+    "temperature_c": {
+     "value": 24.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 75,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 24.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -1.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2015–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2014-12–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/SE1.json",
+   "is_hq": false
+  },
+  {
+   "code": "KFB",
+   "kind": "aws",
+   "name_en": "Kadoorie Farm and Botanic Garden",
+   "name_tc": "嘉道理農場暨植物園",
+   "operation": "01/12/2010",
+   "lat_dms": "22°25'58\"",
+   "lon_dms": "114°07'15\"",
+   "lat": 22.432778,
+   "lon": 114.120833,
+   "elevation_m": "307",
+   "elements_measured": [
+    "temp",
+    "rainfall"
+   ],
+   "info_code": "KFB",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2010-12 to 2026-10",
+   "climate_start_year": 2010,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2011–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2010-12–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/KFB.json",
+   "is_hq": false
+  },
+  {
+   "code": "KAT",
+   "kind": "aws",
+   "name_en": "Kat O",
+   "name_tc": "吉澳",
+   "operation": "01/01/1993",
+   "lat_dms": "22°32'11\"",
+   "lon_dms": "114°18'07\"",
+   "lat": 22.536389,
+   "lon": 114.301944,
+   "elevation_m": "10",
+   "elements_measured": [
+    "temp",
+    "rainfall"
+   ],
+   "info_code": "KAT",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1993-01 to 2026-10",
+   "climate_start_year": 1993,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1993–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1993-01–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/KAT.json",
+   "is_hq": false
+  },
+  {
+   "code": "KSC",
+   "kind": "aws",
+   "name_en": "Kau Sai Chau",
+   "name_tc": "滘西洲",
+   "operation": "03/07/2008",
+   "lat_dms": "22°22'13\"",
+   "lon_dms": "114°18'45\"",
+   "lat": 22.370278,
+   "lon": 114.3125,
+   "elevation_m": "39",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh",
+    "rainfall",
+    "solar"
+   ],
+   "info_code": "KSC",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2008-07 to 2026-10",
+   "climate_start_year": 2008,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 84,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 24.4,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "solar_global_wm2": {
+     "value": 53.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "heat_index": {
+     "value": 21.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF007",
+    "rainfall_name_tc": "滘西洲"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2009–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2008-08–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/KSC.json",
+   "is_hq": false
+  },
+  {
+   "code": "KP",
+   "kind": "aws",
+   "name_en": "King's Park",
+   "name_tc": "京士柏",
+   "operation": "01/07/1992",
+   "lat_dms": "22°18'43\"",
+   "lon_dms": "114°10'22\"",
+   "lat": 22.311944,
+   "lon": 114.172778,
+   "elevation_m": "65",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "wet_bulb",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall",
+    "sunshine",
+    "solar",
+    "heat_index"
+   ],
+   "info_code": "KP",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1992-07 to 2026-10",
+   "climate_start_year": 1992,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 81,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 16,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 37,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 24.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.8,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "solar_global_wm2": {
+     "value": 51.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 101,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "grass_temp_c": {
+     "value": 22.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "grass_min_temp_c": {
+     "value": 20.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "heat_index": {
+     "value": 21.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "mslp_hpa": {
+     "value": 1015.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF024",
+    "rainfall_name_tc": "京士柏"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1992–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "sunshine_hours",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1992-07–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "sunshine_hours",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "sunshine_hours",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/KP.json",
+   "is_hq": false
+  },
+  {
+   "code": "KLT",
+   "kind": "aws",
+   "name_en": "Kowloon City",
+   "name_tc": "九龍城",
+   "operation": "04/09/1998",
+   "lat_dms": "22°20'06\"",
+   "lon_dms": "114°11'05\"",
+   "lat": 22.335,
+   "lon": 114.184722,
+   "elevation_m": "92",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh"
+   ],
+   "info_code": "KLT",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1998-09 to 2026-10",
+   "climate_start_year": 1998,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 77,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 25.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -4.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1999–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1998-11–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/KLT.json",
+   "is_hq": false
+  },
+  {
+   "code": "KTG",
+   "kind": "aws",
+   "name_en": "Kwun Tong",
+   "name_tc": "觀塘",
+   "operation": "21/10/2009",
+   "lat_dms": "22°19'07\"",
+   "lon_dms": "114°13'29\"",
+   "lat": 22.318611,
+   "lon": 114.224722,
+   "elevation_m": "90",
+   "elements_measured": [
+    "temp"
+   ],
+   "info_code": "KTG",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2009-10 to 2026-10",
+   "climate_start_year": 2009,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 24.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.8,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "K03",
+    "rainfall_name_tc": "觀塘"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2010–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2009-11–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/KTG.json",
+   "is_hq": false
+  },
+  {
+   "code": "LAM",
+   "kind": "aws",
+   "name_en": "Lamma Island",
+   "name_tc": "南丫島",
+   "operation": "25/07/2011",
+   "lat_dms": "22°13'34\"",
+   "lon_dms": "114°06'31\"",
+   "lat": 22.226111,
+   "lon": 114.108611,
+   "elevation_m": "7",
+   "elements_measured": [
+    "wind",
+    "rainfall"
+   ],
+   "info_code": "LAM",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2011-07 to 2026-10",
+   "climate_start_year": 2011,
+   "climate_end": "2026-10",
+   "current": {
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 17,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 28,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 106,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2012–2025",
+     "variables": [
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2011-08–2026-10",
+     "variables": [
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/LAM.json",
+   "is_hq": false
+  },
+  {
+   "code": "LFS",
+   "kind": "aws",
+   "name_en": "Lau Fau Shan",
+   "name_tc": "流浮山",
+   "operation": "16/09/1985",
+   "lat_dms": "22°28'08\"",
+   "lon_dms": "113°59'01\"",
+   "lat": 22.468889,
+   "lon": 113.983611,
+   "elevation_m": "31",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall"
+   ],
+   "info_code": "LFS",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1985-09 to 2026-10",
+   "climate_start_year": 1985,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 24.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 78,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 14,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 21,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "mslp_hpa": {
+     "value": 1015.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 27.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 80,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF001",
+    "rainfall_name_tc": "流浮山"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1986–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1985-10–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/LFS.json",
+   "is_hq": false
+  },
+  {
+   "code": "NLS",
+   "kind": "aws",
+   "name_en": "Nei Lak Shan",
+   "name_tc": "彌勒山",
+   "operation": "12/02/1998",
+   "lat_dms": "22°15'48\"",
+   "lon_dms": "113°54'40\"",
+   "lat": 22.263333,
+   "lon": 113.911111,
+   "elevation_m": "747",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "wet_bulb",
+    "dew_point",
+    "rh",
+    "pressure"
+   ],
+   "info_code": "NLS",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1998-02 to 2026-10",
+   "climate_start_year": 1998,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1999–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1998-04–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/NLS.json",
+   "is_hq": false
+  },
+  {
+   "code": "TY1",
+   "kind": "aws",
+   "name_en": "New Tsing Yi Station",
+   "name_tc": "新青衣站",
+   "operation": "23/08/2010",
+   "lat_dms": "22°20'39\"",
+   "lon_dms": "114°06'36\"",
+   "lat": 22.344167,
+   "lon": 114.11,
+   "elevation_m": "8",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh"
+   ],
+   "info_code": "TY1",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2010-08 to 2026-10",
+   "climate_start_year": 2010,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 24.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 72,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "Southeast",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 12,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 28,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 26.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 114,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2011–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2010-09–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TY1.json",
+   "is_hq": false
+  },
+  {
+   "code": "NGP",
+   "kind": "aws",
+   "name_en": "Ngong Ping",
+   "name_tc": "昂坪",
+   "operation": "01/01/2002",
+   "lat_dms": "22°15'31\"",
+   "lon_dms": "113°54'46\"",
+   "lat": 22.258611,
+   "lon": 113.912778,
+   "elevation_m": "593",
+   "elements_measured": [
+    "wind",
+    "temp"
+   ],
+   "info_code": "NGP",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2002-01 to 2026-10",
+   "climate_start_year": 2002,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 19.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 42,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 54,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 22.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 18.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 88,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -6.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF013",
+    "rainfall_name_tc": "昂坪"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2002–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2002-02–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/NGP.json",
+   "is_hq": false
+  },
+  {
+   "code": "TYW",
+   "kind": "aws",
+   "name_en": "Pak Tam Chung (Tsak Yue Wu)",
+   "name_tc": "北潭涌(鯽魚湖)",
+   "operation": "01/10/1995",
+   "lat_dms": "22°24'10\"",
+   "lon_dms": "114°19'23\"",
+   "lat": 22.402778,
+   "lon": 114.323056,
+   "elevation_m": "5",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh",
+    "rainfall"
+   ],
+   "info_code": "TYW",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1995-10 to 2026-10",
+   "climate_start_year": 1995,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 24.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 82,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 25.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 20.8,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF006",
+    "rainfall_name_tc": "北潭涌"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1996–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1995-10–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TYW.json",
+   "is_hq": false
+  },
+  {
+   "code": "PEN",
+   "kind": "aws",
+   "name_en": "Peng Chau",
+   "name_tc": "坪洲",
+   "operation": "01/06/2004",
+   "lat_dms": "22°17'28\"",
+   "lon_dms": "114°02'36\"",
+   "lat": 22.291111,
+   "lon": 114.043333,
+   "elevation_m": "34",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall"
+   ],
+   "info_code": "PEN",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2004-06 to 2026-10",
+   "climate_start_year": 2004,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 24.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 75,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 33,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 39,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "mslp_hpa": {
+     "value": 1015.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 25.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 91,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF012",
+    "rainfall_name_tc": "坪洲"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2004–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2004-06–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/PEN.json",
+   "is_hq": false
+  },
+  {
+   "code": "EPC",
+   "kind": "aws",
+   "name_en": "Ping Chau",
+   "name_tc": "平洲",
+   "operation": "01/01/1993",
+   "lat_dms": "22°32'48\"",
+   "lon_dms": "114°25'42\"",
+   "lat": 22.546667,
+   "lon": 114.428333,
+   "elevation_m": "29",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "rainfall"
+   ],
+   "info_code": "EPC",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1993-01 to 2026-10",
+   "climate_start_year": 1993,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1993–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1993-01–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-22",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/EPC.json",
+   "is_hq": false
+  },
+  {
+   "code": "SKG",
+   "kind": "aws",
+   "name_en": "Sai Kung",
+   "name_tc": "西貢",
+   "operation": "03/03/1993",
+   "lat_dms": "22°22'32\"",
+   "lon_dms": "114°16'28\"",
+   "lat": 22.375556,
+   "lon": 114.274444,
+   "elevation_m": "4",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "dew_point",
+    "rh"
+   ],
+   "info_code": "SKG",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1993-03 to 2026-10",
+   "climate_start_year": 1993,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.8,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 82,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 15,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 24.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 103,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -1.8,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "N15",
+    "rainfall_name_tc": "西貢"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1993–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1993-04–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/SKG.json",
+   "is_hq": false
+  },
+  {
+   "code": "SLW",
+   "kind": "aws",
+   "name_en": "Sha Lo Wan",
+   "name_tc": "沙螺灣",
+   "operation": "25/02/1993",
+   "lat_dms": "22°17'28\"",
+   "lon_dms": "113°54'25\"",
+   "lat": 22.291111,
+   "lon": 113.906944,
+   "elevation_m": "61",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "wet_bulb",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall"
+   ],
+   "info_code": "SLW",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1993-02 to 2026-10",
+   "climate_start_year": 1993,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1993–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1993-03–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/SLW.json",
+   "is_hq": false
+  },
+  {
+   "code": "SHA",
+   "kind": "aws",
+   "name_en": "Sha Tin",
+   "name_tc": "沙田",
+   "operation": "01/10/1984",
+   "lat_dms": "22°24'09\"",
+   "lon_dms": "114°12'36\"",
+   "lat": 22.4025,
+   "lon": 114.21,
+   "elevation_m": "6",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall"
+   ],
+   "info_code": "SHA",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1984-10 to 2026-10",
+   "climate_start_year": 1984,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 84,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "Variable",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "mslp_hpa": {
+     "value": 1016.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 25.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 9999,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "heat_index": {
+     "value": 22.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -4.4,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF020",
+    "rainfall_name_tc": "沙田"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1985–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1984-10–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/SHA.json",
+   "is_hq": false
+  },
+  {
+   "code": "SSP",
+   "kind": "aws",
+   "name_en": "Sham Shui Po",
+   "name_tc": "深水埗",
+   "operation": "09/03/2010",
+   "lat_dms": "22°20'09\"",
+   "lon_dms": "114°08'13\"",
+   "lat": 22.335833,
+   "lon": 114.136944,
+   "elevation_m": "11",
+   "elements_measured": [
+    "temp",
+    "rainfall"
+   ],
+   "info_code": "SSP",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2010-03 to 2026-10",
+   "climate_start_year": 2010,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 24.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 26.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -3.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF022",
+    "rainfall_name_tc": "深水埗"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2010–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2010-04–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/SSP.json",
+   "is_hq": false
+  },
+  {
+   "code": "SKW",
+   "kind": "aws",
+   "name_en": "Shau Kei Wan",
+   "name_tc": "筲箕灣",
+   "operation": "17/09/2007",
+   "lat_dms": "22°16'54\"",
+   "lon_dms": "114°14'10\"",
+   "lat": 22.281667,
+   "lon": 114.236111,
+   "elevation_m": "53",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh",
+    "rainfall"
+   ],
+   "info_code": "SKW",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2007-09 to 2026-10",
+   "climate_start_year": 2007,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.4,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 80,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 23.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -1.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF026",
+    "rainfall_name_tc": "筲箕灣"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2008–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2007-10–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/SKW.json",
+   "is_hq": false
+  },
+  {
+   "code": "SEK",
+   "kind": "aws",
+   "name_en": "Shek Kong",
+   "name_tc": "石崗",
+   "operation": "04/11/1996",
+   "lat_dms": "22°26'10\"",
+   "lon_dms": "114°05'05\"",
+   "lat": 22.436111,
+   "lon": 114.084722,
+   "elevation_m": "16",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall"
+   ],
+   "info_code": "SEK",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1996-11 to 2026-10",
+   "climate_start_year": 1996,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 24.8,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 76,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 22,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 36,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "mslp_hpa": {
+     "value": 1015.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 26.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 69,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -4.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF003",
+    "rainfall_name_tc": "石崗"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1997–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1996-12–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/SEK.json",
+   "is_hq": false
+  },
+  {
+   "code": "SSH",
+   "kind": "aws",
+   "name_en": "Sheung Shui",
+   "name_tc": "上水",
+   "operation": "09/07/2004",
+   "lat_dms": "22°30'07\"",
+   "lon_dms": "114°06'40\"",
+   "lat": 22.501944,
+   "lon": 114.111111,
+   "elevation_m": "10",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall"
+   ],
+   "info_code": "SSH",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2004-07 to 2026-10",
+   "climate_start_year": 2004,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 24.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 69,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "mslp_hpa": {
+     "value": 1015.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 26.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -5.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF016",
+    "rainfall_name_tc": "上水"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2005–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2004-08–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/SSH.json",
+   "is_hq": false
+  },
+  {
+   "code": "STY",
+   "kind": "aws",
+   "name_en": "Stanley",
+   "name_tc": "赤柱",
+   "operation": "12/06/2009",
+   "lat_dms": "22°12'51\"",
+   "lon_dms": "114°13'07\"",
+   "lat": 22.214167,
+   "lon": 114.218611,
+   "elevation_m": "31",
+   "elements_measured": [
+    "temp"
+   ],
+   "info_code": "STY",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2009-06 to 2026-10",
+   "climate_start_year": 2009,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 23,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 36,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 24.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.8,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 71,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -1.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "H15",
+    "rainfall_name_tc": "赤柱"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2009–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2009-07–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/STY.json",
+   "is_hq": false
+  },
+  {
+   "code": "TKL",
+   "kind": "aws",
+   "name_en": "Ta Kwu Ling",
+   "name_tc": "打鼓嶺",
+   "operation": "14/10/1985",
+   "lat_dms": "22°31'43\"",
+   "lon_dms": "114°09'24\"",
+   "lat": 22.528611,
+   "lon": 114.156667,
+   "elevation_m": "15",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall"
+   ],
+   "info_code": "TKL",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1985-10 to 2026-10",
+   "climate_start_year": 1985,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 24.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 76,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "Southeast",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 12,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 23,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "mslp_hpa": {
+     "value": 1015.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 26.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 114,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "grass_temp_c": {
+     "value": 22.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "grass_min_temp_c": {
+     "value": 20.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -3.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF015",
+    "rainfall_name_tc": "打鼓嶺"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1986–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1985-11–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TKL.json",
+   "is_hq": false
+  },
+  {
+   "code": "TLS",
+   "kind": "aws",
+   "name_en": "Tai Lung",
+   "name_tc": "大隴",
+   "operation": "14/02/2020",
+   "lat_dms": "22°29'05\"",
+   "lon_dms": "114°07'03\"",
+   "lat": 22.484722,
+   "lon": 114.1175,
+   "elevation_m": "21",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh",
+    "rainfall"
+   ],
+   "info_code": "TLS",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2020-02 to 2026-10",
+   "climate_start_year": 2020,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 24.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 75,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 26.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.8,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -4.4,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF017",
+    "rainfall_name_tc": "大隴"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2021–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2020-02–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TLS.json",
+   "is_hq": false
+  },
+  {
+   "code": "PLC",
+   "kind": "aws",
+   "name_en": "Tai Mei Tuk",
+   "name_tc": "大美督",
+   "operation": "01/01/1993",
+   "lat_dms": "22°28'31\"",
+   "lon_dms": "114°14'15\"",
+   "lat": 22.475278,
+   "lon": 114.2375,
+   "elevation_m": "51",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "rainfall"
+   ],
+   "info_code": "PLC",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1993-01 to 2026-10",
+   "climate_start_year": 1993,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "Southeast",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 14,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 21,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 24.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 118,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.4,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF004",
+    "rainfall_name_tc": "大美督"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1993–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1993-01–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/PLC.json",
+   "is_hq": false
+  },
+  {
+   "code": "TMS",
+   "kind": "aws",
+   "name_en": "Tai Mo Shan",
+   "name_tc": "大帽山",
+   "operation": "20/12/1996",
+   "lat_dms": "22°24'38\"",
+   "lon_dms": "114°07'28\"",
+   "lat": 22.410556,
+   "lon": 114.124444,
+   "elevation_m": "955",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "wet_bulb",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall"
+   ],
+   "info_code": "TMS",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1996-12 to 2026-10",
+   "climate_start_year": 1996,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 16.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 18.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 15.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "grass_temp_c": {
+     "value": 17.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "grass_min_temp_c": {
+     "value": 15.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -3.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1996–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1996-12–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TMS.json",
+   "is_hq": false
+  },
+  {
+   "code": "YCT",
+   "kind": "aws",
+   "name_en": "Tai Po(Yuen Chau Tsai Park)",
+   "name_tc": "大埔(元洲仔公園)",
+   "operation": "01/04/2022",
+   "lat_dms": "22°26'54\"",
+   "lon_dms": "114°10'38\"",
+   "lat": 22.448333,
+   "lon": 114.177222,
+   "elevation_m": "6",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh",
+    "pressure"
+   ],
+   "info_code": "YCT",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2022-04 to 2026-10",
+   "climate_start_year": 2022,
+   "climate_end": "2026-10",
+   "remark_en": "The Tai Po AWS was relocated from Tai Po Conservation Studies Centre to Tai Po Yuen Chau Tsai Park on 1 April 2022. On the same day, the AWS name “Tai Po” was renamed to “Tai Po (Yuen Chau Tsai Park)” and the past data of “Tai Po” AWS can be found at the “Tai Po (Conservation Studies Centre)” in the table “Terminated Weather/Tide Station”.",
+   "remark_tc": "大埔自動氣象站於2022年4月1日由大埔自然環境保護研究中心遷往大埔元洲仔公園。同日，「大埔」自動氣象站改名為「大埔 (元洲仔公園)」，而「大埔」自動氣象站過往的數據可於「已停用的氣象站/潮汐測量站」表格內的「大埔 (自然環境保護研究中心)」查閱。",
+   "current": {
+    "temperature_c": {
+     "value": 24.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 83,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "mslp_hpa": {
+     "value": 1016.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 25.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -3.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2022–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rh_pct"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2022-04–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rh_pct"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/YCT.json",
+   "is_hq": false
+  },
+  {
+   "code": "TAP",
+   "kind": "aws",
+   "name_en": "Tap Mun",
+   "name_tc": "塔門",
+   "operation": "15/09/1993",
+   "lat_dms": "22°28'17\"",
+   "lon_dms": "114°21'38\"",
+   "lat": 22.471389,
+   "lon": 114.360556,
+   "elevation_m": "15",
+   "elements_measured": [
+    "temp",
+    "rainfall"
+   ],
+   "info_code": "TAP",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1993-09 to 2026-10",
+   "climate_start_year": 1993,
+   "climate_end": "2026-10",
+   "remark_en": "The automatic wind station at Tap Mun East started operation on 6 July 2017, and replaced the automatic wind station at Tap Mun on the same day.",
+   "remark_tc": "塔門東自動測風站於2017年7月6日開始運作，並於同日起取代塔門自動測風站。",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1994–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1993-10–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TAP.json",
+   "is_hq": false
+  },
+  {
+   "code": "TC",
+   "kind": "aws",
+   "name_en": "Tate's Cairn",
+   "name_tc": "大老山",
+   "operation": "18/12/1997",
+   "lat_dms": "22°21'28\"",
+   "lon_dms": "114°13'04\"",
+   "lat": 22.357778,
+   "lon": 114.217778,
+   "elevation_m": "572",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "wet_bulb",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall"
+   ],
+   "info_code": "TC",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1997-12 to 2026-10",
+   "climate_start_year": 1997,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 18.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 36,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 48,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 19.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 17.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 104,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1997–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1997-12–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TC.json",
+   "is_hq": false
+  },
+  {
+   "code": "VP1",
+   "kind": "aws",
+   "name_en": "The Peak",
+   "name_tc": "山頂",
+   "operation": "17/02/2003",
+   "lat_dms": "22°15'51\"",
+   "lon_dms": "114°09'18\"",
+   "lat": 22.264167,
+   "lon": 114.155,
+   "elevation_m": "406",
+   "elements_measured": [
+    "temp",
+    "rainfall"
+   ],
+   "info_code": "VP1",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2003-02 to 2026-10",
+   "climate_start_year": 2003,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": null,
+     "time_hkt": "2026-12-04 16:00 HKT",
+     "flag": "unavailable"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 22.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": "19.8*",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": null,
+     "time_hkt": "2026-12-04 16:00 HKT",
+     "flag": "unavailable"
+    },
+    "rainfall_station_id": "RF028",
+    "rainfall_name_tc": "山頂"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2003–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2003-03–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/VP1.json",
+   "is_hq": false
+  },
+  {
+   "code": "JKB",
+   "kind": "aws",
+   "name_en": "Tseung Kwan O",
+   "name_tc": "將軍澳",
+   "operation": "01/12/1991",
+   "lat_dms": "22°18'57\"",
+   "lon_dms": "114°15'20\"",
+   "lat": 22.315833,
+   "lon": 114.255556,
+   "elevation_m": "38",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "dew_point",
+    "rh",
+    "rainfall"
+   ],
+   "info_code": "JKB",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1991-12 to 2026-10",
+   "climate_start_year": 1991,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 83,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "Variable",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 23,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 25.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 9999,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF008",
+    "rainfall_name_tc": "將軍澳"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1992–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1991-12–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/JKB.json",
+   "is_hq": false
+  },
+  {
+   "code": "TWN",
+   "kind": "aws",
+   "name_en": "Tsuen Wan",
+   "name_tc": "荃灣",
+   "operation": "25/04/2006",
+   "lat_dms": "22°23'01\"",
+   "lon_dms": "114°06'28\"",
+   "lat": 22.383611,
+   "lon": 114.107778,
+   "elevation_m": "142",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh",
+    "rainfall"
+   ],
+   "info_code": "TWN",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2006-04 to 2026-10",
+   "climate_start_year": 2006,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 24.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 21.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -3.7,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 80,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF018",
+    "rainfall_name_tc": "荃灣可觀"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2006–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2006-05–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TWN.json",
+   "is_hq": false
+  },
+  {
+   "code": "TW",
+   "kind": "aws",
+   "name_en": "Tsuen Wan Shing Mun Valley",
+   "name_tc": "荃灣城門谷",
+   "operation": "07/12/2010",
+   "lat_dms": "22°22'32\"",
+   "lon_dms": "114°07'36\"",
+   "lat": 22.375556,
+   "lon": 114.126667,
+   "elevation_m": "35",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh"
+   ],
+   "info_code": "TW",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2010-12 to 2026-10",
+   "climate_start_year": 2010,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 24.4,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 25.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -4.6,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 77,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2011–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2010-12–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TW.json",
+   "is_hq": false
+  },
+  {
+   "code": "TU1",
+   "kind": "aws",
+   "name_en": "Tuen Mun Children and Juvenile Home",
+   "name_tc": "屯門兒童及青少年院",
+   "operation": "01/01/2007",
+   "lat_dms": "22°23'09\"",
+   "lon_dms": "113°57'51\"",
+   "lat": 22.385833,
+   "lon": 113.964167,
+   "elevation_m": "28",
+   "elements_measured": [
+    "temp",
+    "dew_point",
+    "rh",
+    "rainfall"
+   ],
+   "info_code": "TU1",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2007-01 to 2026-10",
+   "climate_start_year": 2007,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 25.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 74,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "North",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 27.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 16,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF019",
+    "rainfall_name_tc": "屯門"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2007–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2007-01–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rainfall_mm",
+      "rh_pct"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TU1.json",
+   "is_hq": false
+  },
+  {
+   "code": "WGL",
+   "kind": "aws",
+   "name_en": "Waglan Island",
+   "name_tc": "橫瀾島",
+   "operation": "22/08/1989",
+   "lat_dms": "22°10'56\"",
+   "lon_dms": "114°18'12\"",
+   "lat": 22.182222,
+   "lon": 114.303333,
+   "elevation_m": "56",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall"
+   ],
+   "info_code": "WGL",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1989-08 to 2026-10",
+   "climate_start_year": 1989,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 23.4,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 88,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 35,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 41,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "mslp_hpa": {
+     "value": 1015.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 24.4,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.8,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "visibility": {
+     "value": "19 km",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 77,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -1.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF010",
+    "rainfall_name_tc": "橫瀾島"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1989–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1989-08–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/WGL.json",
+   "is_hq": false
+  },
+  {
+   "code": "WLP",
+   "kind": "aws",
+   "name_en": "Wetland Park",
+   "name_tc": "濕地公園",
+   "operation": "10/11/2005",
+   "lat_dms": "22°28'00\"",
+   "lon_dms": "114°00'32\"",
+   "lat": 22.466667,
+   "lon": 114.008889,
+   "elevation_m": "4",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "dew_point",
+    "rh",
+    "pressure",
+    "rainfall"
+   ],
+   "info_code": "WLP",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2005-11 to 2026-10",
+   "climate_start_year": 2005,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 24.8,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 75,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "Northeast",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 4,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 10,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "mslp_hpa": {
+     "value": 1015.5,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 26.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 66,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "heat_index": {
+     "value": 22.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -4.8,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF002",
+    "rainfall_name_tc": "濕地公園"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2006–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2005-12–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/WLP.json",
+   "is_hq": false
+  },
+  {
+   "code": "HKS",
+   "kind": "aws",
+   "name_en": "Wong Chuk Hang",
+   "name_tc": "黃竹坑",
+   "operation": "01/08/1989",
+   "lat_dms": "22°14'52\"",
+   "lon_dms": "114°10'25\"",
+   "lat": 22.247778,
+   "lon": 114.173611,
+   "elevation_m": "5",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "dew_point",
+    "rh"
+   ],
+   "info_code": "HKS",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1989-08 to 2026-10",
+   "climate_start_year": 1989,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 25.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rh_pct": {
+     "value": 73,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 19,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 39,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 26.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.8,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 74,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "heat_index": {
+     "value": 22.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -2.4,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "H24",
+    "rainfall_name_tc": "黃竹坑"
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "1990–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "1989-08–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/HKS.json",
+   "is_hq": false
+  },
+  {
+   "code": "WTS",
+   "kind": "aws",
+   "name_en": "Wong Tai Sin",
+   "name_tc": "黃大仙",
+   "operation": "27/03/2009",
+   "lat_dms": "22°20'22\"",
+   "lon_dms": "114°12'19\"",
+   "lat": 22.339444,
+   "lon": 114.205278,
+   "elevation_m": "21",
+   "elements_measured": [
+    "temp"
+   ],
+   "info_code": "WTS",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2009-03 to 2026-10",
+   "climate_start_year": 2009,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 24.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 26.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 22.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -3.3,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2009–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2009-04–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/WTS.json",
+   "is_hq": false
+  },
+  {
+   "code": "YLP",
+   "kind": "aws",
+   "name_en": "Yuen Long Park",
+   "name_tc": "元朗公園",
+   "operation": "20/03/2015",
+   "lat_dms": "22°26'27\"",
+   "lon_dms": "114°01'06\"",
+   "lat": 22.440833,
+   "lon": 114.018333,
+   "elevation_m": "8",
+   "elements_measured": [
+    "temp"
+   ],
+   "info_code": "YLP",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2015-03 to 2026-10",
+   "climate_start_year": 2015,
+   "climate_end": "2026-10",
+   "current": {
+    "temperature_c": {
+     "value": 25.2,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "max_temp_since_midnight_c": {
+     "value": 27.9,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 23.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": -3.1,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2015–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2015-03–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/YLP.json",
+   "is_hq": false
+  },
+  {
+   "code": "WB2",
+   "kind": "buoy",
+   "name_en": "Automatic Weather Buoy No.2 (Hong Kong International Airport, West)",
+   "name_tc": "自動氣象浮標2號(香港國際機場西面)",
+   "operation": "16/08/2002",
+   "lat_dms": "22°17'28\"",
+   "lon_dms": "113°52'56\"",
+   "lat": 22.291111,
+   "lon": 113.882222,
+   "elevation_m": "9",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "dew_point",
+    "rh",
+    "pressure"
+   ],
+   "info_code": "WB2",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2002-08 to 2026-10",
+   "climate_start_year": 2002,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2003–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rainfall_mm",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2002-09–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/WB2.json",
+   "is_hq": false
+  },
+  {
+   "code": "WB8",
+   "kind": "buoy",
+   "name_en": "Automatic Weather Buoy No.8 (Hong Kong International Airport, East)",
+   "name_tc": "自動氣象浮標8號(香港國際機場東面)",
+   "operation": "01/01/2012",
+   "lat_dms": "22°18'21\"",
+   "lon_dms": "113°57'14\"",
+   "lat": 22.305833,
+   "lon": 113.953889,
+   "elevation_m": "9",
+   "elements_measured": [
+    "wind",
+    "temp",
+    "dew_point",
+    "rh",
+    "pressure"
+   ],
+   "info_code": "WB8",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2012-01 to 2026-10",
+   "climate_start_year": 2012,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "official_yearly_extract",
+     "span": "2012–2025",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "official_monthly_extract",
+     "span": "2012-01–2026-10",
+     "variables": [
+      "abs_daily_max_temp_c",
+      "abs_daily_min_temp_c",
+      "dew_point_c",
+      "mean_daily_max_temp_c",
+      "mean_daily_min_temp_c",
+      "mean_temp_c",
+      "pressure_hpa",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "daily_max_temp_c",
+      "daily_mean_temp_c",
+      "daily_min_temp_c",
+      "dew_point_c",
+      "pressure_hpa",
+      "rh_pct",
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/WB8.json",
+   "is_hq": false
+  },
+  {
+   "code": "CCB",
+   "kind": "wind",
+   "name_en": "Cheung Chau Beach",
+   "name_tc": "長洲泳灘",
+   "operation": "14/09/2009",
+   "lat_dms": "22°12'39\"",
+   "lon_dms": "114°01'45\"",
+   "lat": 22.210833,
+   "lon": 114.029167,
+   "elevation_m": "27",
+   "elements_measured": [],
+   "info_code": "CCB",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2009-09 to 2026-10",
+   "climate_start_year": 2009,
+   "climate_end": "2026-10",
+   "current": {
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 30,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 37,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 70,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2011–2024",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "2009-10–2026-10",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/CCB.json",
+   "is_hq": false
+  },
+  {
+   "code": "NP",
+   "kind": "wind",
+   "name_en": "North Point",
+   "name_tc": "北角",
+   "operation": "04/09/1998",
+   "lat_dms": "22°17'40\"",
+   "lon_dms": "114°11'59\"",
+   "lat": 22.294444,
+   "lon": 114.199722,
+   "elevation_m": "26",
+   "elements_measured": [],
+   "info_code": "NP",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1998-09 to 2026-10",
+   "climate_start_year": 1998,
+   "climate_end": "2026-10",
+   "current": {
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 19,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 27,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 90,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "1999–2025",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1998-10–2026-10",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/NP.json",
+   "is_hq": false
+  },
+  {
+   "code": "SC",
+   "kind": "wind",
+   "name_en": "Sha Chau",
+   "name_tc": "沙洲",
+   "operation": "22/11/1997",
+   "lat_dms": "22°20'45\"",
+   "lon_dms": "113°53'28\"",
+   "lat": 22.345833,
+   "lon": 113.891111,
+   "elevation_m": "31",
+   "elements_measured": [],
+   "info_code": "SC",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1997-11 to 2026-10",
+   "climate_start_year": 1997,
+   "climate_end": "2026-10",
+   "current": {
+    "wind_dir_compass": {
+     "value": "Southeast",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 19,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 27,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 118,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "1999–2025",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1997-12–2026-10",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/SC.json",
+   "is_hq": false
+  },
+  {
+   "code": "HUD",
+   "kind": "wind",
+   "name_en": "Shell Oil Depot",
+   "name_tc": "青衣蜆殼油庫",
+   "operation": "01/12/1992",
+   "lat_dms": "22°20'48\"",
+   "lon_dms": "114°05'11\"",
+   "lat": 22.346667,
+   "lon": 114.086389,
+   "elevation_m": "43",
+   "elements_measured": [],
+   "info_code": "SHL",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1992-12 to 2026-10",
+   "climate_start_year": 1992,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2001–2025",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1992-12–2026-10",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/HUD.json",
+   "is_hq": false
+  },
+  {
+   "code": "SF",
+   "kind": "wind",
+   "name_en": "Star Ferry(Kowloon)",
+   "name_tc": "九龍天星碼頭",
+   "operation": "15/12/1987",
+   "lat_dms": "22°17'35\"",
+   "lon_dms": "114°10'07\"",
+   "lat": 22.293056,
+   "lon": 114.168611,
+   "elevation_m": "18",
+   "elements_measured": [],
+   "info_code": "SF",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1987-12 to 2026-10",
+   "climate_start_year": 1987,
+   "climate_end": "2026-10",
+   "current": {
+    "wind_dir_compass": {
+     "value": "East",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 22,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 33,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 98,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "1993–2025",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1988-01–2026-10",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/SF.json",
+   "is_hq": false
+  },
+  {
+   "code": "TMT",
+   "kind": "wind",
+   "name_en": "Tai Mo To",
+   "name_tc": "大磨刀",
+   "operation": "17/10/1997",
+   "lat_dms": "22°19'47\"",
+   "lon_dms": "113°58'00\"",
+   "lat": 22.329722,
+   "lon": 113.966667,
+   "elevation_m": "15",
+   "elements_measured": [],
+   "info_code": "TMT",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1997-10 to 2026-10",
+   "climate_start_year": 1997,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "1999–2025",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1998-02–2026-10",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TMT.json",
+   "is_hq": false
+  },
+  {
+   "code": "TO",
+   "kind": "wind",
+   "name_en": "Tai O",
+   "name_tc": "大澳",
+   "operation": "24/05/2004",
+   "lat_dms": "22°15'22\"",
+   "lon_dms": "113°51'17\"",
+   "lat": 22.256111,
+   "lon": 113.854722,
+   "elevation_m": "105",
+   "elements_measured": [],
+   "info_code": "TO",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2004-05 to 2026-10",
+   "climate_start_year": 2004,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2005–2025",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "2004-06–2026-10",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TO.json",
+   "is_hq": false
+  },
+  {
+   "code": "TPK",
+   "kind": "wind",
+   "name_en": "Tai Po Kau",
+   "name_tc": "大埔滘",
+   "operation": "01/12/2010",
+   "lat_dms": "22°26'33\"",
+   "lon_dms": "114°11'02\"",
+   "lat": 22.4425,
+   "lon": 114.183889,
+   "elevation_m": "12",
+   "elements_measured": [],
+   "info_code": "TPK",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2010-12 to 2026-10",
+   "climate_start_year": 2010,
+   "climate_end": "2026-10",
+   "current": {
+    "wind_dir_compass": {
+     "value": "Southeast",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 18,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 28,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 125,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2011–2025",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "2010-12–2026-10",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TPK.json",
+   "is_hq": false
+  },
+  {
+   "code": "TUN",
+   "kind": "wind",
+   "name_en": "Tuen Mun Government Offices",
+   "name_tc": "屯門政府合署",
+   "operation": "23/10/1987",
+   "lat_dms": "22°23'26\"",
+   "lon_dms": "113°58'36\"",
+   "lat": 22.390556,
+   "lon": 113.976667,
+   "elevation_m": "69",
+   "elements_measured": [],
+   "info_code": "TUN",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1987-10 to 2026-10",
+   "climate_start_year": 1987,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "1989–2024",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1987-11–2026-10",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TUN.json",
+   "is_hq": false
+  },
+  {
+   "code": "YTS",
+   "kind": "wind",
+   "name_en": "Yi Tung Shan",
+   "name_tc": "二東山",
+   "operation": "30/10/1997",
+   "lat_dms": "22°15'33\"",
+   "lon_dms": "113°57'51\"",
+   "lat": 22.259167,
+   "lon": 113.964167,
+   "elevation_m": "752",
+   "elements_measured": [],
+   "info_code": "YTS",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1997-10 to 2026-10",
+   "climate_start_year": 1997,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2001–2025",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1998-07–2026-10",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/YTS.json",
+   "is_hq": false
+  },
+  {
+   "code": "TME",
+   "kind": "wind",
+   "name_en": "Tap Mun East",
+   "name_tc": "塔門東",
+   "operation": "06/07/2017",
+   "lat_dms": "22°28'06\"",
+   "lon_dms": "114°21'47\"",
+   "lat": 22.468333,
+   "lon": 114.363056,
+   "elevation_m": "48",
+   "elements_measured": [],
+   "info_code": "TME",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2017-07 to 2026-10",
+   "climate_start_year": 2017,
+   "climate_end": "2026-10",
+   "remark_en": "The automatic wind station at Tap Mun East started operation on 6 July 2017, and replaced the automatic wind station at Tap Mun on the same day.",
+   "remark_tc": "塔門東自動測風站於2017年7月6日開始運作，並於同日起取代塔門自動測風站。",
+   "current": {
+    "wind_dir_compass": {
+     "value": "Southeast",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 27,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 31,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 128,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2020–2024",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "2017-08–2026-10",
+     "variables": [
+      "wind_speed_kmh"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "wind_dir_deg",
+      "wind_speed_kmh"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TME.json",
+   "is_hq": false
+  },
+  {
+   "code": "R28",
+   "kind": "rainfall",
+   "name_en": "Au Tau",
+   "name_tc": "凹頭",
+   "operation": "30/06/1985",
+   "lat_dms": "22°27'00\"",
+   "lon_dms": "114°03'11\"",
+   "lat": 22.45,
+   "lon": 114.053056,
+   "elevation_m": "3",
+   "elements_measured": [],
+   "info_code": "R28",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1985-06 to 2026-10",
+   "climate_start_year": 1985,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "1994–2024",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1985-10–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/R28.json",
+   "is_hq": false
+  },
+  {
+   "code": "CDA",
+   "kind": "rainfall",
+   "name_en": "Cape D'Aguilar",
+   "name_tc": "鶴咀",
+   "operation": "29/07/2016",
+   "lat_dms": "22°12'34\"",
+   "lon_dms": "114°15'17\"",
+   "lat": 22.209444,
+   "lon": 114.254722,
+   "elevation_m": "45",
+   "elements_measured": [],
+   "info_code": "CDA",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2023-03 to 2026-10",
+   "climate_start_year": 2023,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2024–2025",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "2023-04–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/CDA.json",
+   "is_hq": false
+  },
+  {
+   "code": "R12",
+   "kind": "rainfall",
+   "name_en": "Discovery Bay",
+   "name_tc": "愉景灣",
+   "operation": "30/12/1984",
+   "lat_dms": "22°17'29\"",
+   "lon_dms": "114°00'33\"",
+   "lat": 22.291389,
+   "lon": 114.009167,
+   "elevation_m": "106",
+   "elements_measured": [],
+   "info_code": "R12",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1984-12 to 2026-10",
+   "climate_start_year": 1984,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2001–2025",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1985-01–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/R12.json",
+   "is_hq": false
+  },
+  {
+   "code": "PPC",
+   "kind": "rainfall",
+   "name_en": "Po Pin Chau",
+   "name_tc": "破邊洲",
+   "operation": "06/06/2014",
+   "lat_dms": "22°21'42\"",
+   "lon_dms": "114°22'17\"",
+   "lat": 22.361667,
+   "lon": 114.371389,
+   "elevation_m": "68",
+   "elements_measured": [],
+   "info_code": "PPC",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2014-04 to 2026-10",
+   "climate_start_year": 2014,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2016–2024",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "2014-04–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/PPC.json",
+   "is_hq": false
+  },
+  {
+   "code": "R29",
+   "kind": "rainfall",
+   "name_en": "Lok Ma Chau",
+   "name_tc": "落馬洲",
+   "operation": "30/09/1985",
+   "lat_dms": "22°30'42\"",
+   "lon_dms": "114°04'49\"",
+   "lat": 22.511667,
+   "lon": 114.080278,
+   "elevation_m": "67",
+   "elements_measured": [],
+   "info_code": "R29",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1985-06 to 2026-10",
+   "climate_start_year": 1985,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "1993–2023",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1985-10–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/R29.json",
+   "is_hq": false
+  },
+  {
+   "code": "R11",
+   "kind": "rainfall",
+   "name_en": "Ngong Ping Fresh Water Reservoir",
+   "name_tc": "昂坪食水配水庫",
+   "operation": "01/09/2006",
+   "lat_dms": "22°15'20\"",
+   "lon_dms": "113°54'41\"",
+   "lat": 22.255556,
+   "lon": 113.911389,
+   "elevation_m": "479",
+   "elements_measured": [],
+   "info_code": "R11",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2006-09 to 2026-10",
+   "climate_start_year": 2006,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2008–2025",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "2006-09–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/R11.json",
+   "is_hq": false
+  },
+  {
+   "code": "QU1",
+   "kind": "rainfall",
+   "name_en": "Quarry Bay",
+   "name_tc": "鰂魚涌",
+   "operation": "13/06/2006",
+   "lat_dms": "22°17'28\"",
+   "lon_dms": "114°12'48\"",
+   "lat": 22.291111,
+   "lon": 114.213333,
+   "elevation_m": "7",
+   "elements_measured": [],
+   "info_code": "QU1",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2006-06 to 2026-10",
+   "climate_start_year": 2006,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2007–2025",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "2006-07–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/QU1.json",
+   "is_hq": false
+  },
+  {
+   "code": "R18",
+   "kind": "rainfall",
+   "name_en": "Hong Kong Adventist College(Sai Kung)",
+   "name_tc": "西貢(香港三育書院)",
+   "operation": "30/06/1985",
+   "lat_dms": "22°18'27\"",
+   "lon_dms": "114°17'13\"",
+   "lat": 22.3075,
+   "lon": 114.286944,
+   "elevation_m": "122",
+   "elements_measured": [],
+   "info_code": "R18",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1985-06 to 2026-10",
+   "climate_start_year": 1985,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2004–2025",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1985-10–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/R18.json",
+   "is_hq": false
+  },
+  {
+   "code": "R24",
+   "kind": "rainfall",
+   "name_en": "Sha Tau Kok",
+   "name_tc": "沙頭角",
+   "operation": "30/12/1984",
+   "lat_dms": "22°32'15\"",
+   "lon_dms": "114°12'40\"",
+   "lat": 22.5375,
+   "lon": 114.211111,
+   "elevation_m": "39",
+   "elements_measured": [],
+   "info_code": "R24",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1984-12 to 2026-10",
+   "climate_start_year": 1984,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "1989–2025",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1985-01–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/R24.json",
+   "is_hq": false
+  },
+  {
+   "code": "R31",
+   "kind": "rainfall",
+   "name_en": "Tai Mei Tuk Pumping Station",
+   "name_tc": "大美督抽水站",
+   "operation": "30/06/1985",
+   "lat_dms": "22°28'42\"",
+   "lon_dms": "114°14'20\"",
+   "lat": 22.478333,
+   "lon": 114.238889,
+   "elevation_m": "24",
+   "elements_measured": [],
+   "info_code": "R31",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1985-06 to 2026-10",
+   "climate_start_year": 1985,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "1989–2025",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1985-07–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/R31.json",
+   "is_hq": false
+  },
+  {
+   "code": "R23",
+   "kind": "rainfall",
+   "name_en": "Tai Po Wong Shiu Chi Secondary School",
+   "name_tc": "大埔王肇枝中學",
+   "operation": "30/12/1984",
+   "lat_dms": "22°26'44\"",
+   "lon_dms": "114°10'18\"",
+   "lat": 22.445556,
+   "lon": 114.171667,
+   "elevation_m": "23",
+   "elements_measured": [],
+   "info_code": "R23",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1984-12 to 2026-10",
+   "climate_start_year": 1984,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "1989–2019",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1985-01–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/R23.json",
+   "is_hq": false
+  },
+  {
+   "code": "R21",
+   "kind": "rainfall",
+   "name_en": "Tap Shek Kok",
+   "name_tc": "踏石角",
+   "operation": "30/12/1984",
+   "lat_dms": "22°22'45\"",
+   "lon_dms": "113°55'12\"",
+   "lat": 22.379167,
+   "lon": 113.92,
+   "elevation_m": "28",
+   "elements_measured": [],
+   "info_code": "R21",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1984-12 to 2026-10",
+   "climate_start_year": 1984,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "1989–2025",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1985-01–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/R21.json",
+   "is_hq": false
+  },
+  {
+   "code": "R22",
+   "kind": "rainfall",
+   "name_en": "Tsim Bei Tsui",
+   "name_tc": "尖鼻咀",
+   "operation": "30/12/1984",
+   "lat_dms": "22°29'11\"",
+   "lon_dms": "114°00'42\"",
+   "lat": 22.486389,
+   "lon": 114.011667,
+   "elevation_m": "8",
+   "elements_measured": [],
+   "info_code": "R22",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "1984-12 to 2026-10",
+   "climate_start_year": 1984,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2001–2025",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "1985-01–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/R22.json",
+   "is_hq": false
+  },
+  {
+   "code": "TMR",
+   "kind": "rainfall",
+   "name_en": "Tuen Mun Reservior",
+   "name_tc": "屯門水庫",
+   "operation": "01/01/2016",
+   "lat_dms": "22°24'27\"",
+   "lon_dms": "113°59'14\"",
+   "lat": 22.4075,
+   "lon": 113.987222,
+   "elevation_m": "98",
+   "elements_measured": [],
+   "info_code": "TMR",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2016-01 to 2026-10",
+   "climate_start_year": 2016,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2016–2024",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "2016-01–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TMR.json",
+   "is_hq": false
+  },
+  {
+   "code": "TTC",
+   "kind": "rainfall",
+   "name_en": "Tai Tan Camp",
+   "name_tc": "大灘訓練營",
+   "operation": "01/04/2017",
+   "lat_dms": "22°26'07\"",
+   "lon_dms": "114°20'03\"",
+   "lat": 22.435278,
+   "lon": 114.334167,
+   "elevation_m": "19",
+   "elements_measured": [],
+   "info_code": "TTC",
+   "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
+   "climate_coverage": "2017-04 to 2026-10",
+   "climate_start_year": 2017,
+   "climate_end": "2026-10",
+   "current": {},
+   "climate": {
+    "yearly": {
+     "kind": "computed_from_daily",
+     "span": "2022–2025",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "monthly": {
+     "kind": "computed_from_daily",
+     "span": "2017-04–2026-10",
+     "variables": [
+      "rainfall_mm"
+     ]
+    },
+    "daily": {
+     "kind": "official_daily",
+     "span": "2025-01-01–2026-10-31",
+     "variables": [
+      "rainfall_mm"
+     ]
+    }
+   },
+   "climate_file": "data/stations/climate/TTC.json",
+   "is_hq": false
+  },
+  {
+   "code": "N12",
+   "kind": "rainfall_hourly",
+   "name_en": "Shui Pin Wai",
+   "name_tc": "水邊圍",
+   "operation": "",
+   "elevation_m": "",
+   "elements_measured": [
+    "rainfall"
+   ],
+   "lat": 22.446146,
+   "lon": 114.020963,
+   "coord_source": "https://portal.csdi.gov.hk/server/services/common/hko_rcd_1666097185091_14408/MapServer/WFSServer?service=wfs&request=GetFeature&typenames=csdi:hourlyRainfall&outputFormat=geojson",
+   "current": {
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "N12",
+    "rainfall_name_tc": "水邊圍"
+   },
+   "climate": {},
+   "is_hq": false
+  },
+  {
+   "code": "RF005",
+   "kind": "rainfall_hourly",
+   "name_en": "Tai Po Market",
+   "name_tc": "大埔墟",
+   "operation": "",
+   "elevation_m": "",
+   "elements_measured": [
+    "rainfall"
+   ],
+   "lat": 22.445556,
+   "lon": 114.171667,
+   "coord_source": "https://portal.csdi.gov.hk/server/services/common/hko_rcd_1666097185091_14408/MapServer/WFSServer?service=wfs&request=GetFeature&typenames=csdi:hourlyRainfall&outputFormat=geojson",
+   "current": {
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF005",
+    "rainfall_name_tc": "大埔墟"
+   },
+   "climate": {},
+   "is_hq": false
+  },
+  {
+   "code": "RF021",
+   "kind": "rainfall_hourly",
+   "name_en": "Cheung Ching",
+   "name_tc": "長青",
+   "operation": "",
+   "elevation_m": "",
+   "elements_measured": [
+    "rainfall"
+   ],
+   "lat": 22.348056,
+   "lon": 114.109167,
+   "coord_source": "https://portal.csdi.gov.hk/server/services/common/hko_rcd_1666097185091_14408/MapServer/WFSServer?service=wfs&request=GetFeature&typenames=csdi:hourlyRainfall&outputFormat=geojson",
+   "current": {
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "RF021",
+    "rainfall_name_tc": "長青"
+   },
+   "climate": {},
+   "is_hq": false
+  },
+  {
+   "code": "K02",
+   "kind": "rainfall_hourly",
+   "name_en": "Broadcast Drive",
+   "name_tc": "廣播道",
+   "operation": "",
+   "elevation_m": "",
+   "elements_measured": [
+    "rainfall"
+   ],
+   "lat": 22.34299,
+   "lon": 114.178922,
+   "coord_source": "https://portal.csdi.gov.hk/server/services/common/hko_rcd_1666097185091_14408/MapServer/WFSServer?service=wfs&request=GetFeature&typenames=csdi:hourlyRainfall&outputFormat=geojson",
+   "current": {
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "K02",
+    "rainfall_name_tc": "廣播道"
+   },
+   "climate": {},
+   "is_hq": false
+  },
+  {
+   "code": "K09",
+   "kind": "rainfall_hourly",
+   "name_en": "San Po Kong",
+   "name_tc": "新蒲崗",
+   "operation": "",
+   "elevation_m": "",
+   "elements_measured": [
+    "rainfall"
+   ],
+   "lat": 22.332578,
+   "lon": 114.195705,
+   "coord_source": "https://portal.csdi.gov.hk/server/services/common/hko_rcd_1666097185091_14408/MapServer/WFSServer?service=wfs&request=GetFeature&typenames=csdi:hourlyRainfall&outputFormat=geojson",
+   "current": {
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "K09",
+    "rainfall_name_tc": "新蒲崗"
+   },
+   "climate": {},
+   "is_hq": false
+  },
+  {
+   "code": "H17",
+   "kind": "rainfall_hourly",
+   "name_en": "Magazine Gap",
+   "name_tc": "馬己仙峽",
+   "operation": "",
+   "elevation_m": "",
+   "elements_measured": [
+    "rainfall"
+   ],
+   "lat": 22.27173,
+   "lon": 114.164079,
+   "coord_source": "https://portal.csdi.gov.hk/server/services/common/hko_rcd_1666097185091_14408/MapServer/WFSServer?service=wfs&request=GetFeature&typenames=csdi:hourlyRainfall&outputFormat=geojson",
+   "current": {
+    "rainfall_past_hour_mm": {
+     "value": 0,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "rainfall_station_id": "H17",
+    "rainfall_name_tc": "馬己仙峽"
+   },
+   "climate": {},
+   "is_hq": false
+  },
+  {
+   "code": "SWH",
+   "kind": "visibility",
+   "name_en": "Sai Wan Ho",
+   "name_tc": "西灣河",
+   "operation": "",
+   "elevation_m": "",
+   "elements_measured": [
+    "visibility"
+   ],
+   "coord_source": "https://www.hko.gov.hk/en/wxinfo/awsgis/files/irwip-station-config-aws.js",
+   "lat": 22.285555,
+   "lon": 114.225833,
+   "current": {
+    "visibility": {
+     "value": "27 km",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {},
+   "is_hq": false
+  },
+  {
+   "code": "HSS",
+   "kind": "wind",
+   "name_en": "Hong Kong Sea School",
+   "name_tc": "香港航海學校",
+   "operation": "",
+   "elevation_m": "",
+   "elements_measured": [
+    "wind"
+   ],
+   "coord_source": "https://www.hko.gov.hk/en/wxinfo/awsgis/files/irwip-station-config-aws.js",
+   "operator_note_en": "Community Weather Information Network (Co-WIN)",
+   "lat": 22.2183,
+   "lon": 114.21429,
+   "current": {
+    "wind_dir_compass": {
+     "value": "Northeast",
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_speed_kmh": {
+     "value": 24,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_gust_kmh": {
+     "value": 45,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    },
+    "wind_dir_deg": {
+     "value": 67,
+     "time_hkt": "2026-12-04 16:00 HKT"
+    }
+   },
+   "climate": {},
+   "is_hq": false
+  }
+ ]
+}
