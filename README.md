@@ -3,7 +3,10 @@
 A static briefing of an official Hong Kong Observatory snapshot.
 
 **Collected:** 13:30 HKT, Friday 4 December 2026  
+**Repository:** https://github.com/kingtmc314/hong-kong-weather  
 **Site:** https://kingtmc314.github.io/hong-kong-weather/
+
+Publishing uses GitHub Pages from the `main` branch, folder `/` (root). The site files are already on `main`. Turning Pages on is a repository administration setting.
 
 The page loads the files in `data/` in the browser. It does not update, and it is not affiliated with the Hong Kong Observatory. For a warning issued after this snapshot, use [hko.gov.hk](https://www.hko.gov.hk/en/index.html).
 
