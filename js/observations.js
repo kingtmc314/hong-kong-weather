@@ -686,14 +686,17 @@
     const x0 = `${days[0]} 00:00`, x1 = `${addDays(days[days.length - 1], 1)} 00:00`;
     const ticks = [];
     days.forEach(d => { for (let h = 0; h < 24; h += days.length > 1 ? 6 : 3) ticks.push(`${d} ${String(h).padStart(2, "0")}:00`); });
+    const cs = getComputedStyle(document.documentElement);
+    const cv = (k, fb) => cs.getPropertyValue(k).trim() || fb;
+    const colLine = cv("--accent", "#0284c7"), colHi = cv("--warn", "#d97706"), colLo = cv("--cold", "#2563eb"), colNow = cv("--alert", "#dc2626"), colBg = cv("--surface", "#ffffff");
     const series = [
-      { type: "line", data: hourly, color: "#4fd1e0", width: 2, tips: hourly.map(p => `${p[0]} HKT: ${p[1] == null ? "—" : p[1].toFixed(2)} m`) }
+      { type: "line", data: hourly, color: colLine, width: 2, tips: hourly.map(p => `${p[0]} HKT: ${p[1] == null ? "—" : p[1].toFixed(2)} m`) }
     ];
     const highs = hl.filter(p => p.kind === "high"), lows = hl.filter(p => p.kind === "low");
-    series.push({ type: "points", data: highs.map(p => [p.x, p.h]), color: "#f2b544", r: 5, stroke: "#0a0f17", tips: highs.map(p => `${p.x} HKT · ${tt("tide_high")}: ${p.h.toFixed(2)} m`) });
-    series.push({ type: "points", data: lows.map(p => [p.x, p.h]), color: "#6aa8ff", r: 5, stroke: "#0a0f17", tips: lows.map(p => `${p.x} HKT · ${tt("tide_low")}: ${p.h.toFixed(2)} m`) });
+    series.push({ type: "points", data: highs.map(p => [p.x, p.h]), color: colHi, r: 5, stroke: colBg, tips: highs.map(p => `${p.x} HKT · ${tt("tide_high")}: ${p.h.toFixed(2)} m`) });
+    series.push({ type: "points", data: lows.map(p => [p.x, p.h]), color: colLo, r: 5, stroke: colBg, tips: lows.map(p => `${p.x} HKT · ${tt("tide_low")}: ${p.h.toFixed(2)} m`) });
     const now = hktNow();
-    if (now >= x0 && now <= x1) series.push({ type: "vline", x: now, color: "#ff4d6d", dash: "dashed", label: tt("tide_now") });
+    if (now >= x0 && now <= x1) series.push({ type: "vline", x: now, color: colNow, dash: "dashed", label: tt("tide_now") });
     Charts.draw(plot, {
       x: { type: "time", min: x0, max: x1, ticks, format: s => { const t = String(s).slice(11, 16); return days.length > 1 && t === "00:00" ? String(s).slice(5, 10) : t; }, label: tc() ? "香港時間" : "HKT" },
       y: { min: ymin, max: ymax, label: tt("tide_axis") },
@@ -701,9 +704,9 @@
     });
     const lg = legendFor(plot);
     Charts.legend(lg, [
-      { label: tt("tide_hourly"), color: "#4fd1e0" },
-      { label: tt("tide_high"), color: "#f2b544", kind: "dot" },
-      { label: tt("tide_low"), color: "#6aa8ff", kind: "dot" }
+      { label: tt("tide_hourly"), color: colLine },
+      { label: tt("tide_high"), color: colHi, kind: "dot" },
+      { label: tt("tide_low"), color: colLo, kind: "dot" }
     ]);
     // table
     let h = `<thead><tr><th>${esc(tt("th_date"))}</th><th>${esc(tt("th_tide_time"))}</th><th>${esc(tt("th_tide_height"))}</th><th>${esc(tt("th_tide_kind"))}</th></tr></thead><tbody>`;
@@ -832,6 +835,7 @@
     $("#tide-3day").addEventListener("change", e => { tideSel.three = e.target.checked; renderTides(); });
     let rt;
     window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { renderTides(); }, 200); });
+    window.addEventListener("hk-theme-change", () => { renderTides(); });
 
     fetch("data/observations.json", { cache: "no-cache" })
       .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
