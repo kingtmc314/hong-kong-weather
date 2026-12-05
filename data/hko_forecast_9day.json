@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-05T11:30:00+08:00",
- "generalSituation_en": "A humid southerly airstream will affect the coast of Guangdong in the next couple of days. Visibility will be relatively low in the morning and at night over the region. It will be hot during the day. There will also be a few showers. A cold front is expected to reach southern China on Wednesday. Under the influence of the associated northeast monsoon and a band of rain and clouds, it will be cloudy with rain and the weather will become cool and windy over the region in the latter part of next week.",
+ "updateTime": "2026-12-05T16:30:00+08:00",
+ "generalSituation_en": "A humid southerly airstream will affect the coast of Guangdong in the next couple of days. Visibility will be relatively low in the morning and at night over the region. It will be hot during the day. There will also be a few showers. A cold front is expected to reach southern China on Wednesday. Under the influence of the associated northeast monsoon and a band of rain and clouds, it will be cloudy with rain and the weather will become cool and windier over the region in the latter part of next week.",
  "generalSituation_tc": "一股潮濕的偏南氣流會在未來兩三日影響廣東沿岸，該區早晚能見度較低，日間炎熱，亦有幾陣驟雨。預料一道冷鋒會在星期三抵達華南，受隨後的東北季候風及雲雨帶影響，下週後期該區多雲有雨，天氣轉涼，風勢較大。",
- "retrieved_hkt": "2026-12-05 12:26 HKT",
+ "retrieved_hkt": "2026-12-05 22:27 HKT",
  "days": [
   {
    "forecast_date": "2026-12-06",
