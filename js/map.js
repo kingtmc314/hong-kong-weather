@@ -248,72 +248,21 @@
     return "other";
   }
 
-  // ---------- basemaps (default: Esri World_Street_Map, no API key required) ----------
-  const BASEMAP_KEY = "hk-weather-basemap";
-  const ESRI_ATTR = 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, and the GIS user community';
-  const BASEMAPS = {
-    street: [
-      { url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", opts: { attribution: ESRI_ATTR, maxNativeZoom: 16 } }
-    ],
-    topo: [
-      { url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", opts: { attribution: ESRI_ATTR, maxNativeZoom: 16 } }
-    ],
-    satellite: [
-      { url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", opts: { attribution: ESRI_ATTR, maxNativeZoom: 16 } },
-      { url: "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}", opts: { maxNativeZoom: 16, pane: "overlayPane" } }
-    ],
-    light: [
-      { url: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", opts: { attribution: ESRI_ATTR, maxNativeZoom: 16 } },
-      { url: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}", opts: { maxNativeZoom: 16, pane: "overlayPane" } }
-    ],
-    dark: [
-      { url: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}", opts: { attribution: ESRI_ATTR, maxNativeZoom: 16 } },
-      { url: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}", opts: { maxNativeZoom: 16, pane: "overlayPane" } }
-    ]
-  };
-  let basemapId = "street";
-  let basemapLayers = [];
-  let pickMode = false;
-  let userLocMarker = null;
-
-  function loadBasemapId() {
-    try { const s = localStorage.getItem(BASEMAP_KEY); if (BASEMAPS[s]) return s; } catch (e) {}
-    return "street";
-  }
-  function setBasemap(id) {
-    if (!BASEMAPS[id]) return;
-    basemapId = id;
-    try { localStorage.setItem(BASEMAP_KEY, id); } catch (e) {}
-    if (map) {
-      basemapLayers.forEach(l => map.removeLayer(l));
-      basemapLayers = BASEMAPS[id].map(spec => L.tileLayer(spec.url, spec.opts).addTo(map));
-    }
-    const bar = $("#map-basemap");
-    if (bar) bar.querySelectorAll("button[data-basemap]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.basemap === id)));
-  }
-
   // ---------- map ----------
   function initMap() {
     map = L.map("map", { zoomControl: true, minZoom: 9, maxZoom: 16, scrollWheelZoom: false });
-    basemapId = loadBasemapId();
-    setBasemap(basemapId);
+    const attr = 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, and the GIS user community';
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}", { attribution: attr, maxNativeZoom: 16 }).addTo(map);
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}", { maxNativeZoom: 16, pane: "overlayPane" }).addTo(map);
     fitHK();
-    map.on("click", e => {
-      if (!pickMode) return;
-      handleMapPick(e.latlng.lat, e.latlng.lng);
-    });
+    map.on("click", () => {});
     // enable wheel zoom only after the map is clicked, so page scrolling is not trapped
     map.on("focus", () => map.scrollWheelZoom.enable());
     map.on("blur", () => map.scrollWheelZoom.disable());
     ST.stations.forEach(s => {
       if (s.lat == null || s.lon == null) return;
       const m = L.marker([s.lat, s.lon], { icon: icon(s), keyboard: true, title: name(s), riseOnHover: true });
-      m.on("click", e => {
-        if (pickMode) {
-          L.DomEvent.stopPropagation(e);
-          handleMapPick(s.lat, s.lon);
-          return;
-        }
+      m.on("click", () => {
         const near = coLocated(s);
         if (near.length > 1) showChooser(near, m.getLatLng());
         else selectStation(s.code, { pan: false });
@@ -643,16 +592,14 @@
       const f = d[2].flags && d[2].flags[v] ? ` (${flagText(d[2].flags[v])})` : "";
       return `${d[0]}: ${d[1] == null ? "—" : d[1]}${unitOf(v) ? " " + unitOf(v) : ""}${f}`;
     });
-    const cs = getComputedStyle(document.documentElement);
-    const cv = (k, fb) => cs.getPropertyValue(k).trim() || fb;
     const series = [];
     // incomplete markers
-    if (isRain(v)) series.push({ type: "bars", data: data.map(d => [d[0], d[1]]), color: cv("--rain", "#2563eb"), tips });
+    if (isRain(v)) series.push({ type: "bars", data: data.map(d => [d[0], d[1]]), color: "#3f7fb5", tips });
     else {
-      series.push({ type: "line", data: data.map(d => [d[0], d[1]]), color: /min/.test(v) ? cv("--cold", "#2563eb") : /max/.test(v) ? cv("--hot", "#e05336") : cv("--accent", "#0284c7"), width: data.length > 240 ? 1.1 : 1.8, tips });
+      series.push({ type: "line", data: data.map(d => [d[0], d[1]]), color: /min/.test(v) ? "#6aa8ff" : /max/.test(v) ? "#ff7b5c" : "#4fd1e0", width: data.length > 240 ? 1.1 : 1.8, tips });
     }
     const inc = data.filter(d => d[1] != null && d[2].flags && d[2].flags[v] && d[2].flags[v] !== "trace").map(d => [d[0], d[1]]);
-    if (inc.length) series.push({ type: "points", data: inc, color: cv("--warn", "#d97706"), r: 3, stroke: cv("--surface", "#ffffff") });
+    if (inc.length) series.push({ type: "points", data: inc, color: "#f2b544", r: 3, stroke: "#0b111b" });
     const xspec = scale === "yearly" ? { type: "linear", min: xs[0] - 1, max: xs[xs.length - 1] + 1, ticks, label: tc() ? "年份" : "Year" }
       : scale === "monthly" ? { type: "time", min: xs[0] + "-01", max: xs[xs.length - 1] + "-28", ticks: ticks.map(x => x + "-01"), format: x => String(x).slice(0, 4) }
       : { type: "time", min: xs[0], max: xs[xs.length - 1], ticks, format: x => String(x).slice(2) };
@@ -748,225 +695,25 @@
     Charts.legend($("#hist-legend"), items);
   }
 
-  // ---------- nearest & most-complete station ("以最齊為準") + per-field backfill ----------
-  const LOC_KEY = "hk-weather-loc";
-  const DEFAULT_CODE = "KP";
-  const CORE_FIELDS = ["temperature_c", "rh_pct", "mslp_hpa", "wind_speed_kmh", "rainfall_past_hour_mm"];
-  const EXTRA_FIELDS = ["wind_gust_kmh", "wind_dir_compass", "max_temp_since_midnight_c", "min_temp_since_midnight_c", "temp_change_24h_c", "visibility", "solar_global_wm2", "heat_index"];
-  let locState = { mode: "default", lat: null, lon: null }; // mode: default | locating | gps | manual | denied | outside
-
-  function hasLiveVal(s, key) {
-    const o = s && s.current && s.current[key];
-    return !!(o && o.value != null && o.flag !== "unavailable");
-  }
-  function completenessOf(s) {
-    let core = 0, extra = 0;
-    CORE_FIELDS.forEach(k => { if (hasLiveVal(s, k)) core++; });
-    EXTRA_FIELDS.forEach(k => { if (hasLiveVal(s, k)) extra++; });
-    return { core, total: CORE_FIELDS.length, extra };
-  }
-  function haversineKm(lat1, lon1, lat2, lon2) {
-    const R = 6371;
-    const dLat = (lat2 - lat1) * Math.PI / 180;
-    const dLon = (lon2 - lon1) * Math.PI / 180;
-    const a = Math.sin(dLat / 2) ** 2 + Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLon / 2) ** 2;
-    return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
-  }
-  function inHongKong(lat, lon) {
-    return lat >= 22.10 && lat <= 22.60 && lon >= 113.80 && lon <= 114.50;
-  }
-  function fmtKm(d) {
-    if (d == null || !Number.isFinite(d)) return "";
-    return d < 0.1 ? "<0.1 km" : d.toFixed(1) + " km";
-  }
-  function defaultStation() {
-    return ST.stations.find(s => s.code === DEFAULT_CODE) || ST.stations.find(s => s.code === "HKO") || ST.stations[0];
-  }
-  function pickBestStation(lat, lon) {
-    let best = null;
-    ST.stations.forEach(s => {
-      if (s.lat == null || s.lon == null) return;
-      const comp = completenessOf(s);
-      if (comp.core === 0) return;
-      const dist = haversineKm(lat, lon, s.lat, s.lon);
-      // Completeness-first ("以最齊為準"): each core field carries high weight (~6.3 km equivalent)
-      const score = comp.core * 22 - dist * 3.5 + comp.extra * 0.4;
-      if (!best || score > best.score) best = { station: s, distKm: dist, comp, score };
-    });
-    if (!best) {
-      const kp = defaultStation();
-      return { station: kp, distKm: kp && kp.lat != null ? haversineKm(lat, lon, kp.lat, kp.lon) : 0, comp: completenessOf(kp), score: 0 };
-    }
-    return best;
-  }
-  function resolveField(primary, key, refLat, refLon) {
-    if (hasLiveVal(primary, key)) {
-      return { station: primary, obs: primary.current[key], backfilled: false, distKm: 0 };
-    }
-    let best = null;
-    ST.stations.forEach(s => {
-      if (s.lat == null || s.lon == null || !hasLiveVal(s, key)) return;
-      const d = haversineKm(refLat, refLon, s.lat, s.lon);
-      if (!best || d < best.distKm) best = { station: s, obs: s.current[key], backfilled: true, distKm: d };
-    });
-    return best;
-  }
-  function updateUserMarker() {
-    if (!map) return;
-    if (userLocMarker) { map.removeLayer(userLocMarker); userLocMarker = null; }
-    if ((locState.mode === "gps" || locState.mode === "manual") && locState.lat != null && locState.lon != null) {
-      const ic = L.divIcon({ className: "user-loc-icon", iconSize: [18, 18], iconAnchor: [9, 9], html: '<div class="user-loc-pin"></div>' });
-      userLocMarker = L.marker([locState.lat, locState.lon], { icon: ic, interactive: false, zIndexOffset: 1000 }).addTo(map);
-    }
-  }
-  function setPickMode(on) {
-    pickMode = !!on;
-    const dm = $("#desk-map"), bn = $("#map-pick-banner"), btn = $("#loc-pick");
-    if (dm) dm.classList.toggle("is-picking", pickMode);
-    if (bn) bn.hidden = !pickMode;
-    if (btn) btn.setAttribute("aria-pressed", String(pickMode));
-    if (pickMode) {
-      const sec = document.getElementById("map-section");
-      if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  }
-  function handleMapPick(lat, lon) {
-    setPickMode(false);
-    if (!inHongKong(lat, lon)) {
-      locState = { mode: "outside", lat: null, lon: null };
-      try { localStorage.removeItem(LOC_KEY); } catch (e) {}
-    } else {
-      locState = { mode: "manual", lat, lon };
-      try { localStorage.setItem(LOC_KEY, JSON.stringify(locState)); } catch (e) {}
-    }
-    updateUserMarker();
-    renderStatus();
-  }
-  function resetLocation() {
-    setPickMode(false);
-    locState = { mode: "default", lat: null, lon: null };
-    try { localStorage.removeItem(LOC_KEY); } catch (e) {}
-    updateUserMarker();
-    renderStatus();
-  }
-  function requestGPS(silent) {
-    setPickMode(false);
-    if (!("geolocation" in navigator)) {
-      locState = { mode: "denied", lat: null, lon: null };
-      renderStatus();
-      return;
-    }
-    if (!silent) {
-      locState = { mode: "locating", lat: locState.lat, lon: locState.lon };
-      renderStatus();
-    }
-    navigator.geolocation.getCurrentPosition(pos => {
-      const lat = pos.coords.latitude, lon = pos.coords.longitude;
-      if (inHongKong(lat, lon)) {
-        locState = { mode: "gps", lat, lon };
-        try { localStorage.removeItem(LOC_KEY); } catch (e) {}
-      } else {
-        locState = { mode: "outside", lat: null, lon: null };
-      }
-      updateUserMarker();
-      renderStatus();
-    }, () => {
-      if (locState.mode !== "manual") {
-        locState = { mode: "denied", lat: null, lon: null };
-      }
-      updateUserMarker();
-      renderStatus();
-    }, { enableHighAccuracy: false, timeout: 6000, maximumAge: 180000 });
-  }
-  function initLocation() {
-    try {
-      const saved = JSON.parse(localStorage.getItem(LOC_KEY) || "null");
-      if (saved && saved.mode === "manual" && typeof saved.lat === "number" && typeof saved.lon === "number" && inHongKong(saved.lat, saved.lon)) {
-        locState = { mode: "manual", lat: saved.lat, lon: saved.lon };
-        updateUserMarker();
-        renderStatus();
-        return;
-      }
-    } catch (e) {}
-    renderStatus();
-    requestGPS(true);
-  }
-
   // ---------- status bar ----------
   function renderStatus() {
     if (!ST) return;
-    const kp = defaultStation();
-    const useRef = (locState.mode === "gps" || locState.mode === "manual") && locState.lat != null && locState.lon != null;
-    const refLat = useRef ? locState.lat : kp.lat;
-    const refLon = useRef ? locState.lon : kp.lon;
-    const picked = useRef ? pickBestStation(refLat, refLon) : { station: kp, distKm: null, comp: completenessOf(kp) };
-    const primary = picked.station || kp;
-
-    // Location bar header
-    const badge = $("#sb-loc-badge"), stnEl = $("#sb-loc-station"), metaEl = $("#sb-loc-meta"), resetBtn = $("#loc-reset");
-    if (badge) {
-      badge.classList.toggle("is-warn", locState.mode === "denied" || locState.mode === "outside");
-      const badgeMap = {
-        default: tc() ? "中心最齊站" : "Central complete station",
-        locating: tc() ? "定位中…" : "Locating…",
-        gps: tc() ? "GPS 最近最齊站" : "GPS nearest complete",
-        manual: tc() ? "地圖選點最齊站" : "Map-picked nearest",
-        denied: tc() ? "未授權定位 · 預設最齊站" : "Location off · Default",
-        outside: tc() ? "不在香港 · 預設最齊站" : "Outside HK · Default"
-      };
-      badge.textContent = badgeMap[locState.mode] || badgeMap.default;
-    }
-    if (stnEl) stnEl.textContent = `${name(primary)} (${primary.code})`;
-    if (metaEl) {
-      const parts = [];
-      parts.push(tc() ? `核心即時欄位 ${picked.comp.core}/${picked.comp.total}` : `Core fields ${picked.comp.core}/${picked.comp.total}`);
-      if (picked.distKm != null) parts.push(tc() ? `距參考點 ${fmtKm(picked.distKm)}` : `${fmtKm(picked.distKm)} away`);
-      else parts.push(tc() ? "以最齊為準" : "Completeness-first");
-      if (useRef) parts.push(`${refLat.toFixed(3)}°N, ${refLon.toFixed(3)}°E`);
-      metaEl.textContent = parts.join(" · ");
-    }
-    if (resetBtn) resetBtn.hidden = !(locState.mode === "gps" || locState.mode === "manual");
-
-    const setStat = (valId, subId, res, unit, extraValFn) => {
-      const vn = $(valId), sn = $(subId);
-      if (!vn || !sn) return;
-      if (!res || !res.obs || res.obs.value == null) {
-        vn.textContent = "—";
-        sn.textContent = "";
-        sn.classList.remove("is-backfill");
-        return;
-      }
-      const txt = extraValFn ? extraValFn(res) : `${esc(fmtVal(res.obs.value))}${unit ? `<small>${esc(unit)}</small>` : ""}`;
-      vn.innerHTML = txt;
-      if (res.backfilled) {
-        sn.classList.add("is-backfill");
-        sn.textContent = tc()
-          ? `補齊：${name(res.station)} · ${fmtKm(res.distKm)}`
-          : `Backfill: ${name(res.station)} · ${fmtKm(res.distKm)}`;
-      } else {
-        sn.classList.remove("is-backfill");
-        sn.textContent = res.obs.time_hkt ? timeShort(res.obs.time_hkt) + " HKT" : "";
-      }
-    };
-
-    setStat("#sb-temp", "#sb-temp-t", resolveField(primary, "temperature_c", refLat, refLon), "°C");
-    setStat("#sb-rh", "#sb-rh-t", resolveField(primary, "rh_pct", refLat, refLon), "%");
-    setStat("#sb-mslp", "#sb-mslp-t", resolveField(primary, "mslp_hpa", refLat, refLon), tc() ? "百帕" : "hPa");
-    setStat("#sb-wind", "#sb-wind-t", resolveField(primary, "wind_speed_kmh", refLat, refLon), tc() ? "km/h" : "km/h", res => {
-      const dirObs = res.station.current && res.station.current.wind_dir_compass;
-      const dir = dirObs && dirObs.value ? compass(dirObs.value) : "";
-      return `${esc(fmtVal(res.obs.value))}<small>${esc(tc() ? "km/h" : "km/h")}${dir ? " " + esc(dir) : ""}</small>`;
-    });
-    setStat("#sb-rain", "#sb-rain-t", resolveField(primary, "rainfall_past_hour_mm", refLat, refLon), tc() ? "毫米" : "mm");
-
+    const hko = ST.stations.find(s => s.code === "HKO") || {};
+    const c = hko.current || {};
+    const set = (id, val, unit) => { const n = $(id); if (n) n.innerHTML = val == null ? "—" : `${esc(fmtVal(val))}${unit ? `<small>${esc(unit)}</small>` : ""}`; };
+    set("#sb-temp", c.temperature_c && c.temperature_c.value, "°C");
+    $("#sb-temp-t").textContent = c.temperature_c ? timeShort(c.temperature_c.time_hkt) + " HKT" : "";
+    set("#sb-rh", c.rh_pct && c.rh_pct.value, "%");
+    $("#sb-rh-t").textContent = c.rh_pct ? timeShort(c.rh_pct.time_hkt) + " HKT" : "";
+    set("#sb-mslp", c.mslp_hpa && c.mslp_hpa.value, tc() ? "百帕斯卡" : "hPa");
+    $("#sb-mslp-t").textContent = c.mslp_hpa ? timeShort(c.mslp_hpa.time_hkt) + " HKT" : "";
     if (HQ && HQ.current) {
       $("#sb-warn").textContent = (tc() ? HQ.current.warnings_tc : HQ.current.warnings_en) || "—";
       $("#sb-warn-t").textContent = (tc() ? "現時天氣報告 " : "Current weather report ") + (HQ.current.report_issued || "");
     }
     const n = ST.stations.filter(s => s.lat != null).length;
     const withCur = ST.stations.filter(s => Object.keys(s.current || {}).some(k => !k.startsWith("rainfall_"))).length;
-    const stnV = $("#sb-stn");
-    if (stnV) stnV.textContent = String(n);
+    set("#sb-stn", n, "");
     $("#sb-stn-t").textContent = tc() ? `${withCur} 個有最新讀數` : `${withCur} with latest readings`;
     $("#sb-upd").textContent = (ST.meta && ST.meta.generated_hkt ? ST.meta.generated_hkt.replace(" HKT", "") : "—");
     $("#sb-upd-t").textContent = tc() ? "氣象站數據（香港時間）" : "Station data (HKT)";
@@ -998,23 +745,10 @@
       $("#map-metric").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
       refreshMarkers();
     }));
-    const bmBar = $("#map-basemap");
-    if (bmBar) bmBar.querySelectorAll("button[data-basemap]").forEach(b => b.addEventListener("click", () => setBasemap(b.dataset.basemap)));
-    const gpsBtn = $("#loc-gps");
-    if (gpsBtn) gpsBtn.addEventListener("click", () => requestGPS(false));
-    const pickBtn = $("#loc-pick");
-    if (pickBtn) pickBtn.addEventListener("click", () => setPickMode(!pickMode));
-    const cancelPick = $("#map-pick-cancel");
-    if (cancelPick) cancelPick.addEventListener("click", () => setPickMode(false));
-    const resetBtn = $("#loc-reset");
-    if (resetBtn) resetBtn.addEventListener("click", () => resetLocation());
-    document.addEventListener("keydown", e => { if (e.key === "Escape" && pickMode) setPickMode(false); });
-
     $("#stn-search").addEventListener("input", e => { searchText = e.target.value; renderPicker(); if (!selected) renderList(); });
     $("#stn-pick").addEventListener("change", e => { if (e.target.value) selectStation(e.target.value, { pan: true }); });
     let rt;
     window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { if (map) { map.setMinZoom(0); fitHK(); } if (selected) renderDetail(); }, 200); });
-    window.addEventListener("hk-theme-change", () => { if (selected) renderDetail(); });
 
     Promise.all([
       fetch("data/stations.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
@@ -1026,7 +760,7 @@
       initMap();
       renderRegionChips();
       renderLegend();
-      initLocation();
+      renderStatus();
       const h = readHash();
       if (h.station && ST.stations.some(x => x.code === h.station)) selectStation(h.station, { pan: true }); else renderList();
       renderPicker();
@@ -1044,8 +778,6 @@
     regionOf,
     regionName,
     setRegion,
-    setBasemap,
-    setPickMode,
     loadClimate,
     readHash,
     writeHash,
