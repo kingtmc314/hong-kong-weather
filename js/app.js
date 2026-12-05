@@ -72,30 +72,8 @@
   }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 
-  function cssVar(name, fallback) {
-    const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
-    return v || fallback;
-  }
-  const C = { max: "#e05336", mean: "#0284c7", min: "#2563eb", fc: "#d97706", band: "rgba(217,119,6,0.16)", normal: "#7c8ea6", trend: "#9333ea", trend2: "#16a34a", hl: "#dc2626", bar: "#2563eb",
-              anomPos: "#e05336", anomNeg: "#2563eb", decHist: "#6482a8", zero: "#8fa1ba", vline: "#8fa1ba" };
-  function syncChartColors() {
-    const dark = window.HKTheme && window.HKTheme.isDark();
-    C.mean = cssVar("--accent", dark ? "#38bdf8" : "#0284c7");
-    C.max = cssVar("--hot", dark ? "#ff7b5c" : "#e05336");
-    C.min = cssVar("--cold", dark ? "#6aa8ff" : "#2563eb");
-    C.fc = cssVar("--warn", dark ? "#f5b942" : "#d97706");
-    C.band = dark ? "rgba(245,185,66,0.18)" : "rgba(217,119,6,0.15)";
-    C.hl = cssVar("--alert", dark ? "#ff5470" : "#dc2626");
-    C.bar = cssVar("--rain", dark ? "#5b9cf5" : "#2563eb");
-    C.anomPos = C.max;
-    C.anomNeg = C.bar;
-    C.normal = cssVar("--faint", dark ? "#8d9bb0" : "#64748b");
-    C.trend = dark ? "#c792ea" : "#7c3aed";
-    C.trend2 = dark ? "#4ade80" : "#15803d";
-    C.decHist = dark ? "#5f7fa6" : "#6482a8";
-    C.zero = cssVar("--chart-axis", "#8fa1ba");
-    C.vline = cssVar("--chart-vline", "#8fa1ba");
-  }
+  const C = { max: "#ff7b5c", mean: "#4fd1e0", min: "#6aa8ff", fc: "#f2b544", band: "rgba(242,181,68,0.16)", normal: "#8d9bb0", trend: "#c792ea", trend2: "#7ee0a3", hl: "#ff4d6d", bar: "#3f7fb5",
+              anomPos: "#ff7b5c", anomNeg: "#5b9cf5", decHist: "#5f7fa6", zero: "#9fb0c6", vline: "#9fb0c6" };
 
   // ---------- language ----------
   function detectLang() {
@@ -447,7 +425,6 @@
 
   function renderAll() {
     if (!D) return;
-    syncChartColors();
     applyStatic();
     renderBriefing();
     renderAnnualTemp();
@@ -505,7 +482,6 @@
     $("#c6-var").addEventListener("change", renderDecDaily);
     let rt;
     window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(renderAll, 150); });
-    window.addEventListener("hk-theme-change", () => renderAll());
     loadStationSources().then(() => {
     fetch("data/history_forecast.json", { cache: "no-cache" })
       .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
