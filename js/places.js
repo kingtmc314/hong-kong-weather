@@ -14,8 +14,25 @@
   let cmp = [];           // comparison station codes (max 4)
   let cmpEl = "tmean";
   let cmpScale = "yearly";
+  let cmpMode = "live";   // live | trend | diff | season | rank
+  let cmpBase = "";       // baseline station code for diff mode
+  let rankMetric = "temperature_c";
+  let rankOrder = "desc";
+  let rankRegion = "all";
   const MAX_CMP = 4;
-  const CMP_COLORS = ["#4fd1e0", "#f2b544", "#ff7b5c", "#c792ea"];
+
+  function cssVar(name, fallback) {
+    const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    return v || fallback;
+  }
+  function getCmpColors() {
+    const dark = window.HKTheme && window.HKTheme.isDark();
+    const c1 = cssVar("--accent", dark ? "#38bdf8" : "#0284c7");
+    const c2 = dark ? "#f5b942" : "#d97706";
+    const c3 = dark ? "#ff7b5c" : "#e11d48";
+    const c4 = dark ? "#c084fc" : "#7c3aed";
+    return [c1, c2, c3, c4];
+  }
 
   const T = {
     tc: {
@@ -65,7 +82,6 @@
       inc_legend: "不完整的數值（按原文顯示）",
       implausible: "天文台數據包含明顯不合理的數值（{list}）。本頁按原文顯示，沒有修改；此數值不納入本研究計算的平均值。",
       offscale: "天文台數據包含明顯不合理的數值（{list}），超出圖表刻度範圍；本頁按原文列出，沒有修改。",
-      // analysis sentences
       a_period: "官方歷年數據涵蓋：{parts}。",
       a_part: "{scale} {a}–{b}（{kind}）",
       a_latest_year: "最近一個有完整數值的年份 {y}：{el} {v}{u}。",
@@ -83,28 +99,69 @@
       stats_h: "每年數據摘要（本研究以天文台數據計算）",
       st_years: "年",
       st_element: "元素", st_latest: "最近完整年份", st_record: "紀錄平均", st_diff: "相差", st_recent: "最近 10 個完整年份平均", st_n: "完整年份數",
-      // comparison
+      // comparison studio
+      cmp_modes: {
+        live: "即時多維對比",
+        trend: "歷年趨勢折線",
+        diff: "站間差值分析",
+        season: "12 個月氣候季節曲線",
+        rank: "全港即時排行"
+      },
+      preset_label: "快速組合：",
+      preset_classic: "經典四站",
+      preset_coast: "海島 vs 內陸",
+      preset_clear: "清空",
       cmp_series_h: "比較中的地方",
-      cmp_none: "尚未加入地方。從上方選擇區域及地方，然後按「加入比較」；或在地方分析中按「加入比較」。",
+      cmp_none: "尚未加入地方。請選擇區域及地方後按「加入比較」，或點選右側快速組合／全港即時排行一鍵加入。",
       cmp_remove: "從比較中移除",
       cmp_full_msg: "最多可比較 4 個地方，請先移除一個。",
       cmp_pick_ph: "選擇地方…",
       cmp_all: "全部區域",
       cmp_missing: "此地方沒有這項官方數據",
       cmp_el: {
-        tmean: "平均氣溫", tmax: "平均每日最高氣溫", tmin: "平均每日最低氣溫", rain: "總雨量",
-        wind: "平均風速", rh: "平均相對濕度", pressure: "平均氣壓"
+        tmean: "平均氣溫", tmax: "平均每日最高氣溫", tmin: "平均每日最低氣溫",
+        abs_tmax: "絕對最高氣溫", abs_tmin: "絕對最低氣溫", trange: "平均日溫差（最高−最低）",
+        dew: "平均露點溫度", rh: "平均相對濕度", rain: "總雨量",
+        wind: "平均風速", pressure: "平均氣壓", sunshine: "總日照時間", cloud: "平均雲量"
       },
-      cmp_el_daily: { tmean: "每日平均氣溫", tmax: "每日最高氣溫", tmin: "每日最低氣溫", rain: "每日總雨量", wind: "每日平均風速", rh: "每日平均相對濕度", pressure: "每日平均氣壓" },
-      units: { tmean: "°C", tmax: "°C", tmin: "°C", rain: "毫米", wind: "公里/小時", rh: "%", pressure: "百帕斯卡" },
+      cmp_el_daily: {
+        tmean: "每日平均氣溫", tmax: "每日最高氣溫", tmin: "每日最低氣溫",
+        abs_tmax: "每日最高氣溫", abs_tmin: "每日最低氣溫", trange: "每日溫差（最高−最低）",
+        dew: "每日平均露點", rh: "每日平均相對濕度", rain: "每日總雨量",
+        wind: "每日平均風速", pressure: "每日平均氣壓", sunshine: "每日日照時間", cloud: "每日平均雲量"
+      },
+      units: {
+        tmean: "°C", tmax: "°C", tmin: "°C", abs_tmax: "°C", abs_tmin: "°C", trange: "°C",
+        dew: "°C", rh: "%", rain: "毫米", wind: "公里/小時", pressure: "百帕斯卡", sunshine: "小時", cloud: "%"
+      },
       cmp_note_align: "各線只在該站有官方數據的期間繪出；開始較遲的數列在圖中亦較遲開始。",
       cmp_note_start: "{name}：{scale}數據由 {a} 起。",
       cmp_note_missing: "{name}：沒有{scale}{el}的官方數據，因此沒有繪出。",
       cmp_note_computed: "{name}：{scale}數值為本研究以天文台每日數據計算。",
+      cmp_note_trange: "日溫差為本研究以天文台官方最高與最低氣溫相減計算。",
       cmp_note_hq: "天文台總部：長期紀錄（1884 年起）；每日數據只包括近期日子。",
       cmp_note_none: "所選地方都沒有這項官方數據。請選擇其他變量或時間尺度。",
-      cmp_note_empty: "加入 2–4 個地方即可在同一張圖上比較。",
+      cmp_note_empty: "加入 1–4 個地方即可進行多維比較。",
+      cmp_diff_need2: "站間差值分析需要至少 2 個有該項數據的地方。請加入更多地方或切換變量。",
+      cmp_diff_no_overlap: "所選地方與基準站沒有重疊的時間段。",
+      cmp_diff_note: "正值表示該站高於基準站（{base}），負值表示低於基準站。",
+      cmp_season_note: "12 個月氣候季節曲線為各站所有完整月份的多年平均（1 月至 12 月，本研究計算）。",
+      cmp_radar_title: "6 軸即時雷達圖（相對全港即時範圍標準化）",
+      cmp_bars_title: "即時分項橫向對比",
+      cmp_live_note: "雷達圖各軸以現時全港氣象站的觀測上下限標準化，滑鼠移至頂點或查看右側條圖可見天文台原始讀數。",
+      rank_count: "共 {n} 個氣象站有即時數據",
+      rank_add: "+ 加入比較",
+      rank_added: "✓ 已加入",
       year: "年份",
+      month_axis: "月份",
+      amp: "年較差",
+      kpi_avg: "紀錄平均",
+      kpi_latest: "最新",
+      kpi_range: "高 / 低",
+      kpi_trend: "每十年趨勢",
+      kpi_diff_mean: "平均差值",
+      kpi_diff_overlap: "重疊期數",
+      kpi_diff_ext: "最大正 / 負差",
       scale_daily: "每日", scale_monthly: "每月", scale_yearly: "每年"
     },
     en: {
@@ -171,27 +228,69 @@
       stats_h: "Summary of yearly data (computed by this study from HKO data)",
       st_years: "years",
       st_element: "Element", st_latest: "Latest complete year", st_record: "Record average", st_diff: "Difference", st_recent: "Latest 10 complete years, average", st_n: "Complete years",
+      // comparison studio
+      cmp_modes: {
+        live: "Live Multi-Axis",
+        trend: "Historical Trends",
+        diff: "Station Difference",
+        season: "12-Month Seasonal",
+        rank: "Territory Ranking"
+      },
+      preset_label: "Presets:",
+      preset_classic: "Classic 4",
+      preset_coast: "Island vs Inland",
+      preset_clear: "Clear",
       cmp_series_h: "Places in comparison",
-      cmp_none: "No places added yet. Choose a region and a place above and press “Add to comparison”, or use “Add to comparison” in the place analysis.",
+      cmp_none: "No places added yet. Choose a region and a place above, use a preset, or add directly from Territory Ranking.",
       cmp_remove: "Remove from comparison",
       cmp_full_msg: "Up to 4 places can be compared; remove one first.",
       cmp_pick_ph: "Choose a place…",
       cmp_all: "All regions",
       cmp_missing: "No official data for this element at this place",
       cmp_el: {
-        tmean: "Mean temperature", tmax: "Mean daily maximum temperature", tmin: "Mean daily minimum temperature", rain: "Total rainfall",
-        wind: "Mean wind speed", rh: "Mean relative humidity", pressure: "Mean pressure"
+        tmean: "Mean temperature", tmax: "Mean daily maximum temp.", tmin: "Mean daily minimum temp.",
+        abs_tmax: "Absolute maximum temp.", abs_tmin: "Absolute minimum temp.", trange: "Diurnal temp. range (max−min)",
+        dew: "Mean dew point", rh: "Mean relative humidity", rain: "Total rainfall",
+        wind: "Mean wind speed", pressure: "Mean pressure", sunshine: "Total bright sunshine", cloud: "Mean cloud amount"
       },
-      cmp_el_daily: { tmean: "Daily mean temperature", tmax: "Daily maximum temperature", tmin: "Daily minimum temperature", rain: "Daily total rainfall", wind: "Daily mean wind speed", rh: "Daily mean relative humidity", pressure: "Daily mean pressure" },
-      units: { tmean: "°C", tmax: "°C", tmin: "°C", rain: "mm", wind: "km/h", rh: "%", pressure: "hPa" },
+      cmp_el_daily: {
+        tmean: "Daily mean temperature", tmax: "Daily maximum temperature", tmin: "Daily minimum temperature",
+        abs_tmax: "Daily maximum temperature", abs_tmin: "Daily minimum temperature", trange: "Daily temp. range (max−min)",
+        dew: "Daily mean dew point", rh: "Daily mean relative humidity", rain: "Daily total rainfall",
+        wind: "Daily mean wind speed", pressure: "Daily mean pressure", sunshine: "Daily bright sunshine", cloud: "Daily mean cloud amount"
+      },
+      units: {
+        tmean: "°C", tmax: "°C", tmin: "°C", abs_tmax: "°C", abs_tmin: "°C", trange: "°C",
+        dew: "°C", rh: "%", rain: "mm", wind: "km/h", pressure: "hPa", sunshine: "h", cloud: "%"
+      },
       cmp_note_align: "Each line is drawn only for the period in which that station has official data; a series that starts later also starts later on the chart.",
       cmp_note_start: "{name}: {scale} data from {a}.",
       cmp_note_missing: "{name}: no official {scale} {el} data, so it is not drawn.",
       cmp_note_computed: "{name}: {scale} values computed by this study from HKO daily data.",
+      cmp_note_trange: "Diurnal temperature range is computed as official maximum minus minimum temperature.",
       cmp_note_hq: "Observatory headquarters: long-term record (from 1884); daily data covers recent days only.",
       cmp_note_none: "None of the selected places has official data for this element. Choose another variable or time scale.",
-      cmp_note_empty: "Add 2–4 places to compare them on one chart.",
+      cmp_note_empty: "Add 1–4 places to compare them across multiple dimensions.",
+      cmp_diff_need2: "Station difference analysis requires at least 2 places with data for this variable.",
+      cmp_diff_no_overlap: "Selected places do not share overlapping periods with the baseline station.",
+      cmp_diff_note: "Positive values indicate higher readings than the baseline ({base}); negative values indicate lower readings.",
+      cmp_season_note: "12-month seasonal curves show the multi-year climatological mean for each calendar month (Jan–Dec, computed from complete monthly records).",
+      cmp_radar_title: "6-Axis Live Radar (normalised to live territory range)",
+      cmp_bars_title: "Live Metric Breakdown",
+      cmp_live_note: "Each radar axis is normalised against the current Hong Kong station range; hover vertices or view the bars for exact official HKO readings.",
+      rank_count: "{n} stations with live readings",
+      rank_add: "+ Compare",
+      rank_added: "✓ Added",
       year: "Year",
+      month_axis: "Month",
+      amp: "Amplitude",
+      kpi_avg: "Record avg",
+      kpi_latest: "Latest",
+      kpi_range: "High / Low",
+      kpi_trend: "Trend / decade",
+      kpi_diff_mean: "Mean diff",
+      kpi_diff_overlap: "Overlap",
+      kpi_diff_ext: "Max + / −",
       scale_daily: "Daily", scale_monthly: "Monthly", scale_yearly: "Yearly"
     }
   };
@@ -302,19 +401,27 @@
   }
   const mean = arr => arr.reduce((a, b) => a + b, 0) / arr.length;
 
-  // element mapping for comparison: conceptual element -> variable keys by scale (station files and HQ)
+  // element mapping for comparison: 13 historical variables (station files and HQ)
   const CMP_VARS = {
-    tmean: { yearly: ["mean_temp_c", "annual_mean_temp_c"], monthly: ["mean_temp_c", "monthly_mean_temp_c"], daily: ["daily_mean_temp_c", "daily_mean_c"] },
-    tmax: { yearly: ["mean_daily_max_temp_c", "mean_daily_max_c"], monthly: ["mean_daily_max_temp_c", "mean_daily_max_c"], daily: ["daily_max_temp_c", "daily_max_c"] },
-    tmin: { yearly: ["mean_daily_min_temp_c", "mean_daily_min_c"], monthly: ["mean_daily_min_temp_c", "mean_daily_min_c"], daily: ["daily_min_temp_c", "daily_min_c"] },
-    rain: { yearly: ["rainfall_mm", "annual_rainfall_mm"], monthly: ["rainfall_mm", "monthly_rainfall_mm"], daily: ["rainfall_mm"] },
-    wind: { yearly: ["wind_speed_kmh"], monthly: ["wind_speed_kmh"], daily: ["wind_speed_kmh"] },
-    rh: { yearly: ["rh_pct"], monthly: ["rh_pct"], daily: ["rh_pct"] },
-    pressure: { yearly: ["pressure_hpa"], monthly: ["pressure_hpa"], daily: ["pressure_hpa"] }
+    tmean:    { yearly: ["mean_temp_c", "annual_mean_temp_c"], monthly: ["mean_temp_c", "monthly_mean_temp_c"], daily: ["daily_mean_temp_c", "daily_mean_c"] },
+    tmax:     { yearly: ["mean_daily_max_temp_c", "mean_daily_max_c"], monthly: ["mean_daily_max_temp_c", "mean_daily_max_c"], daily: ["daily_max_temp_c", "daily_max_c"] },
+    tmin:     { yearly: ["mean_daily_min_temp_c", "mean_daily_min_c"], monthly: ["mean_daily_min_temp_c", "mean_daily_min_c"], daily: ["daily_min_temp_c", "daily_min_c"] },
+    abs_tmax: { yearly: ["abs_daily_max_temp_c", "abs_daily_max_c"], monthly: ["abs_daily_max_temp_c", "abs_daily_max_c"], daily: ["daily_max_temp_c", "daily_max_c"] },
+    abs_tmin: { yearly: ["abs_daily_min_temp_c", "abs_daily_min_c"], monthly: ["abs_daily_min_temp_c", "abs_daily_min_c"], daily: ["daily_min_temp_c", "daily_min_c"] },
+    trange:   { derived: true },
+    dew:      { yearly: ["dew_point_c"], monthly: ["dew_point_c"], daily: ["dew_point_c"] },
+    rh:       { yearly: ["rh_pct"], monthly: ["rh_pct"], daily: ["rh_pct"] },
+    rain:     { yearly: ["rainfall_mm", "annual_rainfall_mm"], monthly: ["rainfall_mm", "monthly_rainfall_mm"], daily: ["rainfall_mm"] },
+    wind:     { yearly: ["wind_speed_kmh"], monthly: ["wind_speed_kmh"], daily: ["wind_speed_kmh"] },
+    pressure: { yearly: ["pressure_hpa"], monthly: ["pressure_hpa"], daily: ["pressure_hpa"] },
+    sunshine: { yearly: ["sunshine_hours"], monthly: ["sunshine_hours"], daily: ["sunshine_hours", "sunshine_hours_d"] },
+    cloud:    { yearly: ["cloud_pct"], monthly: ["cloud_pct"], daily: ["cloud_pct"] }
   };
-  const CMP_ELS = ["tmean", "tmax", "tmin", "rain", "wind", "rh", "pressure"];
+  const CMP_ELS = ["tmean", "tmax", "tmin", "abs_tmax", "abs_tmin", "trange", "dew", "rh", "rain", "wind", "pressure", "sunshine", "cloud"];
   function varKey(rows, el, scale) {
-    const cands = CMP_VARS[el][scale];
+    const spec = CMP_VARS[el];
+    if (!spec || spec.derived) return null;
+    const cands = spec[scale] || [];
     return cands.find(k => rows.some(r => typeof r[k] === "number")) || null;
   }
   function cmpElLabel(el, scale) {
@@ -472,16 +579,16 @@
       return `${p.x}: ${p.v == null ? "—" : p.v}${p.v != null && unitOf(v) ? " " + unitOf(v) : ""}${f}`;
     });
     const series = [];
-    if (isRain(v)) series.push({ type: "bars", data, color: "#3f7fb5", tips });
-    else series.push({ type: "line", data, color: /min/.test(v) ? "#6aa8ff" : /max/.test(v) ? "#ff7b5c" : "#4fd1e0", width: data.length > 240 ? 1.1 : 1.8, tips });
+    if (isRain(v)) series.push({ type: "bars", data, color: cssVar("--rain", "#2563eb"), tips });
+    else series.push({ type: "line", data, color: /min/.test(v) ? cssVar("--cold", "#2563eb") : /max/.test(v) ? cssVar("--hot", "#e05336") : cssVar("--accent", "#0284c7"), width: data.length > 240 ? 1.1 : 1.8, tips });
     const inc = plotted.filter(p => p.v != null && flagOf(p.r, v) && flagOf(p.r, v) !== "trace").map(p => [xval(scale, p.x), p.v]);
-    if (inc.length) series.push({ type: "points", data: inc, color: "#f2b544", r: 3, stroke: "#0b111b" });
+    if (inc.length) series.push({ type: "points", data: inc, color: cssVar("--warn", "#d97706"), r: 3, stroke: cssVar("--surface", "#ffffff") });
     Charts.draw(container, {
       x: xspec, y: { min: ymin, max: ymax, label: tt("vars")[v] || v }, series,
       margin: { left: 56, right: 14, top: 12, bottom: 40 }, ariaLabel: tt("vars")[v] || v
     });
     const items = [];
-    if (inc.length) items.push({ label: tt("inc_legend"), color: "#f2b544", kind: "dot" });
+    if (inc.length) items.push({ label: tt("inc_legend"), color: cssVar("--warn", "#d97706"), kind: "dot" });
     Charts.legend($("#place-legend"), items);
     if (bad.length && notes) {
       const list = bad.map(p => `${p.x}: ${p.v} °C`).join(tc() ? "；" : "; ");
@@ -638,23 +745,154 @@
     el.innerHTML = h;
   }
 
-  // ======================= COMBINED CHART =======================
+  // ======================= MULTI-DIMENSIONAL COMPARISON STUDIO =======================
+  const CMP_MODES = ["live", "trend", "diff", "season", "rank"];
+  const LIVE_AXES = [
+    { key: "temperature_c",           tc: "氣溫",       en: "Temp.",     unitTc: "°C",    unitEn: "°C",   minFloor: 5,   maxCeil: 38 },
+    { key: "rh_pct",                  tc: "相對濕度",   en: "Humidity",  unitTc: "%",     unitEn: "%",    minFloor: 20,  maxCeil: 100 },
+    { key: "wind_speed_kmh",          tc: "風速",       en: "Wind",      unitTc: "km/h",  unitEn: "km/h", minFloor: 0,   maxCeil: 40 },
+    { key: "wind_gust_kmh",           tc: "陣風",       en: "Gust",      unitTc: "km/h",  unitEn: "km/h", minFloor: 0,   maxCeil: 65 },
+    { key: "rainfall_past_hour_mm",   tc: "1小時雨量",  en: "1h Rain",   unitTc: "毫米",  unitEn: "mm",   minFloor: 0,   maxCeil: 20 },
+    { key: "mslp_hpa",                tc: "海平面氣壓", en: "Pressure",  unitTc: "百帕",  unitEn: "hPa",  minFloor: 1000, maxCeil: 1025 }
+  ];
+  const RANK_METRICS = [
+    { key: "temperature_c",             tc: "即時氣溫",       en: "Air temperature",        unitTc: "°C",    unitEn: "°C" },
+    { key: "rh_pct",                    tc: "相對濕度",       en: "Relative humidity",      unitTc: "%",     unitEn: "%" },
+    { key: "wind_speed_kmh",            tc: "10 分鐘平均風速", en: "10-min mean wind",       unitTc: "km/h",  unitEn: "km/h" },
+    { key: "wind_gust_kmh",             tc: "陣風",           en: "Wind gust",              unitTc: "km/h",  unitEn: "km/h" },
+    { key: "rainfall_past_hour_mm",     tc: "過去一小時雨量", en: "Past-hour rainfall",     unitTc: "毫米",  unitEn: "mm" },
+    { key: "mslp_hpa",                  tc: "平均海平面氣壓", en: "Mean sea-level pressure", unitTc: "百帕", unitEn: "hPa" },
+    { key: "max_temp_since_midnight_c", tc: "午夜至今最高溫", en: "Max temp since midnight", unitTc: "°C",   unitEn: "°C" },
+    { key: "min_temp_since_midnight_c", tc: "午夜至今最低溫", en: "Min temp since midnight", unitTc: "°C",   unitEn: "°C" },
+    { key: "temp_change_24h_c",         tc: "24 小時氣溫變化", en: "24h temp change",        unitTc: "°C",   unitEn: "°C" }
+  ];
+
   let cmpRegion = "all";
+
+  function liveNum(s, key) {
+    const o = s && s.current && s.current[key];
+    if (!o || o.value == null || o.flag === "unavailable") return null;
+    return typeof o.value === "number" && Number.isFinite(o.value) ? o.value : null;
+  }
+
+  function linearSlopePerDecade(pts) {
+    const valid = pts.filter(p => typeof p.x === "number" && p.v != null && !p.bad && (!p.f || p.f === "trace"));
+    if (valid.length < 10) return null;
+    const mx = mean(valid.map(p => p.x)), my = mean(valid.map(p => p.v));
+    let num = 0, den = 0;
+    valid.forEach(p => { num += (p.x - mx) * (p.v - my); den += (p.x - mx) * (p.x - mx); });
+    return den ? (num / den) * 10 : null;
+  }
+
   function renderCmpControls() {
+    // 5 visualization mode tabs
+    const modesEl = $("#cmp-modes");
+    if (modesEl) {
+      modesEl.innerHTML = CMP_MODES.map(m =>
+        `<button type="button" role="tab" class="cmp-mode-btn" data-cmode="${m}" aria-selected="${cmpMode === m}">${esc(tt("cmp_modes")[m])}</button>`
+      ).join("");
+      modesEl.querySelectorAll("button[data-cmode]").forEach(b => b.addEventListener("click", () => {
+        cmpMode = b.dataset.cmode;
+        renderCompare();
+        writeCmpHash();
+      }));
+    }
+
+    // Presets
+    const prEl = $("#cmp-presets");
+    if (prEl) {
+      prEl.innerHTML = `<span class="cmp-preset-label">${esc(tt("preset_label"))}</span>` +
+        `<button type="button" class="cmp-preset-btn" data-preset="classic">${esc(tt("preset_classic"))}</button>` +
+        `<button type="button" class="cmp-preset-btn" data-preset="coast">${esc(tt("preset_coast"))}</button>` +
+        `<button type="button" class="cmp-preset-btn" data-preset="clear">${esc(tt("preset_clear"))}</button>`;
+      prEl.querySelectorAll("[data-preset]").forEach(b => b.addEventListener("click", () => {
+        const p = b.dataset.preset;
+        if (p === "classic") cmp = ["KP", "HKO", "SHA", "HKA"].filter(c => stn(c));
+        else if (p === "coast") cmp = ["WGL", "PEN", "TKL", "WLP"].filter(c => stn(c));
+        else if (p === "clear") cmp = [];
+        renderCompare();
+        renderPlace();
+        writeCmpHash();
+      }));
+    }
+
     const rs = $("#cmp-region"), ss = $("#cmp-station");
-    if (!rs || !ss) return;
-    const REG = window.HKMap.regions();
-    const ids = ["all"].concat(REG ? REG.regions.map(r => r.id) : []);
-    rs.innerHTML = ids.map(id => `<option value="${esc(id)}">${esc(id === "all" ? tt("cmp_all") : window.HKMap.regionName(id))}</option>`).join("");
-    rs.value = cmpRegion;
-    const list = stations().filter(s => cmpRegion === "all" || window.HKMap.regionOf(s.code) === cmpRegion);
-    ss.innerHTML = `<option value="">${esc(tt("cmp_pick_ph"))}</option>` + list.map(s => `<option value="${esc(s.code)}">${esc(s.code)} · ${esc(name(s))}</option>`).join("");
+    if (rs && ss) {
+      const REG = window.HKMap.regions();
+      const ids = ["all"].concat(REG ? REG.regions.map(r => r.id) : []);
+      rs.innerHTML = ids.map(id => `<option value="${esc(id)}">${esc(id === "all" ? tt("cmp_all") : window.HKMap.regionName(id))}</option>`).join("");
+      rs.value = cmpRegion;
+      const list = stations().filter(s => cmpRegion === "all" || window.HKMap.regionOf(s.code) === cmpRegion);
+      ss.innerHTML = `<option value="">${esc(tt("cmp_pick_ph"))}</option>` + list.map(s => `<option value="${esc(s.code)}">${esc(s.code)} · ${esc(name(s))}</option>`).join("");
+    }
+
+    // Toggle control rows by mode
+    const histCtl = $("#cmp-hist-ctl");
+    const scaleWrap = $("#cmp-scale-wrap");
+    const baseWrap = $("#cmp-base-wrap");
+    const rankCtl = $("#cmp-rank-ctl");
+    const addRow = $("#cmp-add-row");
+
+    if (addRow) addRow.hidden = (cmpMode === "rank");
+    if (histCtl) histCtl.hidden = !(cmpMode === "trend" || cmpMode === "diff" || cmpMode === "season");
+    if (scaleWrap) scaleWrap.hidden = (cmpMode === "season");
+    if (baseWrap) baseWrap.hidden = (cmpMode !== "diff");
+    if (rankCtl) rankCtl.hidden = (cmpMode !== "rank");
+
     const es = $("#cmp-el");
-    es.innerHTML = CMP_ELS.map(e => `<option value="${e}">${esc(cmpElLabel(e, cmpScale))}</option>`).join("");
-    es.value = cmpEl;
+    if (es) {
+      const lblScale = cmpMode === "season" ? "monthly" : cmpScale;
+      es.innerHTML = CMP_ELS.map(e => `<option value="${e}">${esc(cmpElLabel(e, lblScale))}</option>`).join("");
+      es.value = cmpEl;
+    }
+
     const sc = $("#cmp-scale");
-    sc.innerHTML = ["yearly", "monthly", "daily"].map(k => `<button type="button" data-cscale="${k}" aria-pressed="${cmpScale === k}">${esc(tt("scale_" + k))}</button>`).join("");
-    sc.querySelectorAll("button").forEach(b => b.addEventListener("click", () => { cmpScale = b.dataset.cscale; renderCompare(); writeCmpHash(); }));
+    if (sc) {
+      sc.innerHTML = ["yearly", "monthly", "daily"].map(k => `<button type="button" data-cscale="${k}" aria-pressed="${cmpScale === k}">${esc(tt("scale_" + k))}</button>`).join("");
+      sc.querySelectorAll("button").forEach(b => b.addEventListener("click", () => { cmpScale = b.dataset.cscale; renderCompare(); writeCmpHash(); }));
+    }
+
+    // Baseline selector for diff mode
+    const bs = $("#cmp-base");
+    if (bs) {
+      if (!cmpBase || !cmp.includes(cmpBase)) cmpBase = cmp[0] || "";
+      bs.innerHTML = cmp.map(c => {
+        const s = stn(c);
+        return s ? `<option value="${esc(c)}">${esc(s.code)} · ${esc(name(s))}</option>` : "";
+      }).join("");
+      bs.value = cmpBase;
+    }
+
+    // Ranking controls
+    const rm = $("#rank-metric"), rr = $("#rank-region"), ro = $("#rank-order");
+    if (rm) {
+      rm.innerHTML = RANK_METRICS.map(m => `<option value="${m.key}">${esc(tc() ? m.tc : m.en)} (${esc(tc() ? m.unitTc : m.unitEn)})</option>`).join("");
+      rm.value = rankMetric;
+    }
+    if (rr) {
+      const REG = window.HKMap.regions();
+      const ids = ["all"].concat(REG ? REG.regions.map(r => r.id) : []);
+      rr.innerHTML = ids.map(id => `<option value="${esc(id)}">${esc(id === "all" ? tt("cmp_all") : window.HKMap.regionName(id))}</option>`).join("");
+      rr.value = rankRegion;
+    }
+    if (ro) {
+      ro.querySelectorAll("button[data-order]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.order === rankOrder)));
+    }
+  }
+
+  function renderChips(missingSet) {
+    const box = $("#cmp-series");
+    if (!box) return;
+    const colors = getCmpColors();
+    const chips = cmp.map((code, i) => {
+      const s = stn(code);
+      if (!s) return "";
+      const color = colors[i % colors.length];
+      const isMissing = missingSet && missingSet.has(code);
+      return `<span class="cmp-chip ${isMissing ? "missing" : ""}"><i style="background:${color}"></i><span class="code">${esc(s.code)}</span><span>${esc(name(s))}</span>${isMissing ? `<span class="note">· ${esc(tt("cmp_missing"))}</span>` : ""}<button type="button" data-rm="${esc(s.code)}" aria-label="${esc(tt("cmp_remove"))}" title="${esc(tt("cmp_remove"))}">✕</button></span>`;
+    }).filter(Boolean);
+    box.innerHTML = chips.length ? chips.join("") : `<span class="cmp-empty">${esc(tt("cmp_none"))}</span>`;
+    box.querySelectorAll("button[data-rm]").forEach(b => b.addEventListener("click", () => removeCmp(b.dataset.rm)));
   }
 
   function addCmp(code) {
@@ -669,23 +907,33 @@
   }
   function removeCmp(code) {
     cmp = cmp.filter(c => c !== code);
+    if (cmpBase === code) cmpBase = cmp[0] || "";
     renderCompare();
     renderPlace();
     writeCmpHash();
   }
 
-  function renderCompare() {
-    const box = $("#cmp-series");
-    if (!box) return;
-    renderCmpControls();
-    Promise.all(cmp.map(c => loadParts(c).then(p => ({ code: c, parts: p })).catch(() => ({ code: c, parts: null })))).then(loaded => {
-      drawCompare(loaded);
-    });
-  }
-
   function seriesFor(parts, el, scale) {
     if (!parts || !parts[scale]) return null;
     const rows = partToRows(parts[scale]);
+    if (el === "trange") {
+      const kMax = varKey(rows, "tmax", scale);
+      const kMin = varKey(rows, "tmin", scale);
+      if (!kMax || !kMin) return null;
+      const pts = [];
+      rows.forEach(r => {
+        const x = periodOf(r, scale);
+        if (x == null) return;
+        const hi = typeof r[kMax] === "number" ? r[kMax] : null;
+        const lo = typeof r[kMin] === "number" ? r[kMin] : null;
+        const fMax = flagOf(r, kMax), fMin = flagOf(r, kMin);
+        const bad = (hi != null && implausibleVal(kMax, hi)) || (lo != null && implausibleVal(kMin, lo));
+        const v = (hi != null && lo != null && !bad) ? Math.round((hi - lo) * 100) / 100 : null;
+        pts.push({ x, v, f: fMax || fMin, bad });
+      });
+      if (!pts.some(p => p.v != null)) return null;
+      return { key: "trange", pts, kind: parts[scale].kind, derived: true };
+    }
     const k = varKey(rows, el, scale);
     if (!k) return null;
     const pts = [];
@@ -699,38 +947,225 @@
     return { key: k, pts, kind: parts[scale].kind };
   }
 
-  function drawCompare(loaded) {
+  function renderCompare() {
     const box = $("#cmp-series");
-    const plot = $("#chart-compare");
-    const notes = $("#cmp-notes");
-    const legend = $("#cmp-legend");
-    const chips = [];
-    const drawn = [];
-    const noteList = [];
+    if (!box) return;
+    renderCmpControls();
+    const kpis = $("#cmp-kpis");
+    if (kpis) { kpis.innerHTML = ""; kpis.hidden = true; }
+
+    if (cmpMode === "live") {
+      renderChips(null);
+      renderLiveMode();
+      return;
+    }
+    if (cmpMode === "rank") {
+      renderChips(null);
+      renderRankMode();
+      return;
+    }
+    Promise.all(cmp.map(c => loadParts(c).then(p => ({ code: c, parts: p })).catch(() => ({ code: c, parts: null })))).then(loaded => {
+      if (cmpMode === "trend") drawTrendMode(loaded);
+      else if (cmpMode === "diff") drawDiffMode(loaded);
+      else if (cmpMode === "season") drawSeasonMode(loaded);
+    });
+  }
+
+  // ---------- MODE 1: Live Multi-Axis (6-Axis SVG Radar + Horizontal Bars) ----------
+  function renderLiveMode() {
+    const stage = $("#cmp-stage"), legend = $("#cmp-legend"), notes = $("#cmp-notes");
+    const colors = getCmpColors();
+    if (!cmp.length) {
+      stage.innerHTML = `<p class="note" style="padding:18px 8px">${esc(tt("cmp_note_empty"))}</p>`;
+      legend.innerHTML = "";
+      notes.innerHTML = "";
+      return;
+    }
+    const selStns = cmp.map((c, i) => ({ s: stn(c), color: colors[i % colors.length] })).filter(x => x.s);
+    // Compute territory-wide min/max per axis for meaningful normalization
+    const bounds = LIVE_AXES.map(ax => {
+      const vals = stations().map(s => liveNum(s, ax.key)).filter(v => v != null);
+      let lo = vals.length ? Math.min(...vals) : ax.minFloor;
+      let hi = vals.length ? Math.max(...vals) : ax.maxCeil;
+      if (ax.key === "rainfall_past_hour_mm" || ax.key === "wind_speed_kmh" || ax.key === "wind_gust_kmh") lo = 0;
+      if (hi - lo < 1) { lo = Math.min(lo, ax.minFloor); hi = Math.max(hi, ax.maxCeil); }
+      return { lo, hi };
+    });
+
+    stage.innerHTML = `<div class="cmp-live-grid">
+      <div class="cmp-radar-box">
+        <div class="cmp-box-title">${esc(tt("cmp_radar_title"))}</div>
+        <div id="cmp-radar-svg"></div>
+      </div>
+      <div class="cmp-bars-box">
+        <div class="cmp-box-title">${esc(tt("cmp_bars_title"))}</div>
+        <div id="cmp-bars-body"></div>
+      </div>
+    </div>`;
+
+    drawRadarSVG($("#cmp-radar-svg"), selStns, bounds);
+    renderLiveBars($("#cmp-bars-body"), selStns, bounds);
+    Charts.legend(legend, selStns.map(x => ({ label: `${name(x.s)} (${x.s.code})`, color: x.color })));
+    notes.innerHTML = `<p class="note">${esc(tt("cmp_live_note"))}</p>`;
+  }
+
+  function drawRadarSVG(container, selStns, bounds) {
+    const NS = "http://www.w3.org/2000/svg";
+    const el = (n, a, p) => { const e = document.createElementNS(NS, n); for (const k in a || {}) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
+    const W = 420, H = 370, cx = W / 2, cy = H / 2 + 4, R = 122;
+    const gridCol = cssVar("--chart-grid", "#d8e2ee");
+    const axisCol = cssVar("--chart-axis", "#8da0b8");
+    const textCol = cssVar("--chart-text", "#475d75");
+    const surfCol = cssVar("--surface", "#ffffff");
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": tt("cmp_radar_title") });
+    const N = LIVE_AXES.length;
+    const angle = i => -Math.PI / 2 + (i * 2 * Math.PI) / N;
+
+    // Concentric rings
+    [0.25, 0.5, 0.75, 1].forEach(f => {
+      const pts = [];
+      for (let i = 0; i < N; i++) pts.push(`${(cx + Math.cos(angle(i)) * R * f).toFixed(1)},${(cy + Math.sin(angle(i)) * R * f).toFixed(1)}`);
+      el("polygon", { points: pts.join(" "), fill: "none", stroke: f === 1 ? axisCol : gridCol, "stroke-width": f === 1 ? 1.2 : 1 }, svg);
+    });
+
+    // Spokes & labels
+    LIVE_AXES.forEach((ax, i) => {
+      const a = angle(i);
+      const x2 = cx + Math.cos(a) * R, y2 = cy + Math.sin(a) * R;
+      el("line", { x1: cx, y1: cy, x2: x2.toFixed(1), y2: y2.toFixed(1), stroke: gridCol, "stroke-width": 1 }, svg);
+      const lx = cx + Math.cos(a) * (R + 22), ly = cy + Math.sin(a) * (R + 22);
+      const anchor = Math.abs(Math.cos(a)) < 0.2 ? "middle" : (Math.cos(a) > 0 ? "start" : "end");
+      const t1 = el("text", { x: lx.toFixed(1), y: (ly - 2).toFixed(1), "text-anchor": anchor, "font-size": 11.5, "font-weight": 650, fill: textCol }, svg);
+      t1.textContent = tc() ? ax.tc : ax.en;
+      const b = bounds[i];
+      const t2 = el("text", { x: lx.toFixed(1), y: (ly + 11).toFixed(1), "text-anchor": anchor, "font-size": 9.5, fill: axisCol }, svg);
+      t2.textContent = `${fmtVal(b.lo)}–${fmtVal(b.hi)} ${tc() ? ax.unitTc : ax.unitEn}`;
+    });
+
+    // Station polygons
+    const tip = document.querySelector(".tip");
+    selStns.forEach(item => {
+      const coords = [];
+      const dots = [];
+      LIVE_AXES.forEach((ax, i) => {
+        const v = liveNum(item.s, ax.key);
+        const b = bounds[i];
+        const norm = v == null ? 0.08 : Math.max(0.08, Math.min(1, (v - b.lo) / (b.hi - b.lo || 1)));
+        const a = angle(i);
+        const px = cx + Math.cos(a) * R * norm, py = cy + Math.sin(a) * R * norm;
+        coords.push(`${px.toFixed(1)},${py.toFixed(1)}`);
+        dots.push({ px, py, ax, v });
+      });
+      el("polygon", {
+        points: coords.join(" "),
+        fill: item.color, "fill-opacity": 0.17,
+        stroke: item.color, "stroke-width": 2.2, "stroke-linejoin": "round"
+      }, svg);
+      dots.forEach(d => {
+        const c = el("circle", {
+          cx: d.px.toFixed(1), cy: d.py.toFixed(1),
+          r: d.v == null ? 2.5 : 4.2,
+          fill: d.v == null ? surfCol : item.color,
+          stroke: d.v == null ? item.color : surfCol,
+          "stroke-width": 1.6
+        }, svg);
+        if (tip) {
+          const unit = tc() ? d.ax.unitTc : d.ax.unitEn;
+          const txt = `${name(item.s)} (${item.s.code}) · ${tc() ? d.ax.tc : d.ax.en}: ${d.v == null ? "—" : fmtVal(d.v) + " " + unit}`;
+          c.addEventListener("mousemove", e => {
+            tip.textContent = txt;
+            tip.style.display = "block";
+            tip.style.left = Math.min(e.pageX + 12, window.scrollX + document.documentElement.clientWidth - tip.offsetWidth - 8) + "px";
+            tip.style.top = (e.pageY + 12) + "px";
+          });
+          c.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+        }
+      });
+    });
+
+    container.innerHTML = "";
+    container.appendChild(svg);
+  }
+
+  function renderLiveBars(container, selStns, bounds) {
+    let h = "";
+    LIVE_AXES.forEach((ax, i) => {
+      const b = bounds[i];
+      const unit = tc() ? ax.unitTc : ax.unitEn;
+      h += `<div class="cmp-bar-group"><div class="cmp-bar-group__h"><span>${esc(tc() ? ax.tc : ax.en)}</span><span class="cmp-bar-group__u">${esc(unit)}</span></div>`;
+      selStns.forEach(item => {
+        const v = liveNum(item.s, ax.key);
+        const pct = v == null ? 0 : Math.max(4, Math.min(100, ((v - b.lo) / (b.hi - b.lo || 1)) * 100));
+        h += `<div class="cmp-bar-row">
+          <span class="cmp-bar-row__lbl" title="${esc(name(item.s))}">${esc(name(item.s))}</span>
+          <div class="cmp-bar-track"><div class="cmp-bar-fill" style="width:${pct.toFixed(1)}%;background:${item.color}"></div></div>
+          <span class="cmp-bar-val">${v == null ? "—" : esc(fmtVal(v))}</span>
+        </div>`;
+      });
+      h += `</div>`;
+    });
+    container.innerHTML = h;
+  }
+
+  // ---------- MODE 2: Historical Trends (+ Summary KPI Cards) ----------
+  function drawTrendMode(loaded) {
+    const stage = $("#cmp-stage"), kpis = $("#cmp-kpis"), notes = $("#cmp-notes"), legend = $("#cmp-legend");
+    const colors = getCmpColors();
+    const drawn = [], noteList = [], missingSet = new Set();
+
     loaded.forEach((L, i) => {
       const s = stn(L.code);
-      const color = CMP_COLORS[i % CMP_COLORS.length];
+      if (!s) return;
+      const color = colors[i % colors.length];
       const ser = seriesFor(L.parts, cmpEl, cmpScale);
-      chips.push(`<span class="cmp-chip ${ser ? "" : "missing"}"><i style="border-top-color:${color}"></i><span class="code">${esc(s.code)}</span><span>${esc(name(s))}</span>${ser ? "" : `<span class="note">· ${esc(tt("cmp_missing"))}</span>`}<button type="button" data-rm="${esc(s.code)}" aria-label="${esc(tt("cmp_remove"))}" title="${esc(tt("cmp_remove"))}">✕</button></span>`);
       if (ser) drawn.push({ s, color, ser });
-      else noteList.push(fill(tt("cmp_note_missing"), { name: `${name(s)} (${s.code})`, scale: tt("scale_" + cmpScale), el: cmpElLabel(cmpEl, cmpScale) }));
+      else {
+        missingSet.add(s.code);
+        noteList.push(fill(tt("cmp_note_missing"), { name: `${name(s)} (${s.code})`, scale: tt("scale_" + cmpScale), el: cmpElLabel(cmpEl, cmpScale) }));
+      }
       if (ser && ser.kind === "computed_from_daily") noteList.push(fill(tt("cmp_note_computed"), { name: `${name(s)} (${s.code})`, scale: tt("scale_" + cmpScale) }));
       if (s.is_hq && cmpScale === "daily") noteList.push(tt("cmp_note_hq"));
     });
-    box.innerHTML = chips.length ? chips.join("") : `<span class="cmp-empty">${esc(tt("cmp_none"))}</span>`;
-    box.querySelectorAll("button[data-rm]").forEach(b => b.addEventListener("click", () => removeCmp(b.dataset.rm)));
+    renderChips(missingSet);
 
     if (!drawn.length) {
-      plot.innerHTML = `<p class="note" style="padding:18px 8px">${esc(cmp.length ? tt("cmp_note_none") : tt("cmp_note_empty"))}</p>`;
+      stage.innerHTML = `<p class="note" style="padding:18px 8px">${esc(cmp.length ? tt("cmp_note_none") : tt("cmp_note_empty"))}</p>`;
       legend.innerHTML = "";
       notes.innerHTML = noteList.map(n => `<p class="note">${esc(n)}</p>`).join("");
       return;
     }
-    // union of x values
+
+    // Render KPI summary cards
+    const unit = tt("units")[cmpEl];
+    const uSp = (unit === "°C" || unit === "%") ? unit : " " + unit;
+    if (kpis) {
+      kpis.innerHTML = drawn.map(d => {
+        const valid = d.ser.pts.filter(p => p.v != null && !p.bad && (!p.f || p.f === "trace"));
+        if (!valid.length) return "";
+        const avg = mean(valid.map(p => p.v));
+        const latest = valid[valid.length - 1];
+        const hi = valid.reduce((a, b) => b.v > a.v ? b : a);
+        const lo = valid.reduce((a, b) => b.v < a.v ? b : a);
+        const slope = cmpScale === "yearly" ? linearSlopePerDecade(valid) : null;
+        return `<div class="kpi-card" style="border-top-color:${d.color}">
+          <div class="kpi-card__head"><span class="kpi-card__name">${esc(name(d.s))}</span><span class="kpi-card__code">${esc(d.s.code)}</span></div>
+          <div class="kpi-card__main">${r1(avg)}<small style="font-size:0.78rem;font-weight:500;color:var(--muted)">${esc(uSp)}</small></div>
+          <div class="kpi-card__sub">
+            <span>${esc(tt("kpi_latest"))} (${esc(latest.x)}): <b>${r1(latest.v)}${esc(uSp)}</b></span>
+            <span>${esc(tt("kpi_range"))}: <b>${r1(hi.v)}</b> / <b>${r1(lo.v)}</b></span>
+            ${slope != null ? `<span>${esc(tt("kpi_trend"))}: <b>${signed(slope, uSp)}</b></span>` : ""}
+          </div>
+        </div>`;
+      }).join("");
+      kpis.hidden = !kpis.innerHTML;
+    }
+
+    stage.innerHTML = `<div id="chart-compare" class="chart__plot"></div>`;
+    const plot = $("#chart-compare");
+
     const allX = new Set();
     drawn.forEach(d => d.ser.pts.forEach(p => { if (p.v != null) allX.add(p.x); }));
     const present = [...allX].sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
-    // continuous calendar axis so that gaps (e.g. HQ 1940–1946) break the lines instead of joining across them
     const xs = continuousPeriods(cmpScale, present[0], present[present.length - 1]);
     const badList = [];
     let anyInc = false;
@@ -743,40 +1178,40 @@
     const isR = cmpEl === "rain";
     let ymin = Math.min(...vals), ymax = Math.max(...vals);
     if (isR) ymin = 0;
-    else { const pad = Math.max(1.0, (ymax - ymin) * 0.1); ymin = Math.floor((ymin - pad) * 10) / 10; ymax = Math.ceil((ymax + pad) * 10) / 10; }
+    else { const pad = Math.max(0.8, (ymax - ymin) * 0.1); ymin = Math.floor((ymin - pad) * 10) / 10; ymax = Math.ceil((ymax + pad) * 10) / 10; }
     if (!isR && ymax <= ymin) ymax = ymin + 2;
-    const series = [];
-    const legendItems = [];
-    const starts = [];
+
+    const warnCol = cssVar("--warn", "#d97706"), surfCol = cssVar("--surface", "#ffffff");
+    const series = [], legendItems = [], starts = [];
     drawn.forEach(d => {
-      const map = {};
-      d.ser.pts.forEach(p => { map[p.x] = p; });
+      const m = {};
+      d.ser.pts.forEach(p => { m[p.x] = p; });
       const data = [], tips = [];
       xs.forEach(x => {
-        const p = map[x];
+        const p = m[x];
         const v = p && p.v != null && !p.bad ? p.v : null;
         data.push([xval(cmpScale, x), v]);
         const f = p && p.f ? ` (${flagText(p.f)})` : "";
-        tips.push(`${name(d.s)} · ${x}: ${p && p.v != null ? p.v : "—"}${p && p.v != null ? " " + tt("units")[cmpEl] : ""}${f}`);
+        tips.push(`${name(d.s)} · ${x}: ${p && p.v != null ? p.v : "—"}${p && p.v != null ? " " + unit : ""}${f}`);
       });
-      series.push({ type: "line", data, color: d.color, width: xs.length > 400 ? 1 : 1.7, tips });
-      const inc = xs.filter(x => map[x] && map[x].v != null && !map[x].bad && map[x].f && map[x].f !== "trace").map(x => [xval(cmpScale, x), map[x].v]);
-      if (inc.length) { series.push({ type: "points", data: inc, color: "#f2b544", r: 3, stroke: "#0b111b", opacity: 1 }); anyInc = true; }
+      series.push({ type: "line", data, color: d.color, width: xs.length > 400 ? 1.1 : 1.9, tips });
+      const inc = xs.filter(x => m[x] && m[x].v != null && !m[x].bad && m[x].f && m[x].f !== "trace").map(x => [xval(cmpScale, x), m[x].v]);
+      if (inc.length) { series.push({ type: "points", data: inc, color: warnCol, r: 3, stroke: surfCol, opacity: 1 }); anyInc = true; }
       legendItems.push({ label: `${name(d.s)} (${d.s.code})`, color: d.color });
       const first = d.ser.pts.find(p => p.v != null && !p.bad);
       if (first) starts.push({ s: d.s, a: first.x });
     });
+
     const xspec = xSpec(cmpScale, xs, plot);
-    const unit = tt("units")[cmpEl];
     Charts.draw(plot, {
       x: xspec, y: { min: ymin, max: ymax, label: `${cmpElLabel(cmpEl, cmpScale)} (${unit})` }, series,
       margin: { left: 58, right: 16, top: 12, bottom: 42 }, ariaLabel: cmpElLabel(cmpEl, cmpScale)
     });
-    if (anyInc) legendItems.push({ label: tt("inc_legend"), color: "#f2b544", kind: "dot" });
+    if (anyInc) legendItems.push({ label: tt("inc_legend"), color: warnCol, kind: "dot" });
     Charts.legend(legend, legendItems);
 
-    const out = [];
-    if (drawn.length >= 1) out.push(tt("cmp_note_align"));
+    const out = [tt("cmp_note_align")];
+    if (cmpEl === "trange") out.push(tt("cmp_note_trange"));
     if (starts.length > 1) {
       const uniq = new Set(starts.map(x => String(x.a)));
       if (uniq.size > 1) starts.forEach(x => out.push(fill(tt("cmp_note_start"), { name: `${name(x.s)} (${x.s.code})`, scale: tt("scale_" + cmpScale), a: x.a })));
@@ -786,18 +1221,273 @@
     notes.innerHTML = out.map(n => `<p class="note">${esc(n)}</p>`).join("");
   }
 
+  // ---------- MODE 3: Station Difference Analysis (Station X - Baseline) ----------
+  function drawDiffMode(loaded) {
+    const stage = $("#cmp-stage"), kpis = $("#cmp-kpis"), notes = $("#cmp-notes"), legend = $("#cmp-legend");
+    const colors = getCmpColors();
+    const drawn = [], missingSet = new Set();
+    loaded.forEach((L, i) => {
+      const s = stn(L.code);
+      if (!s) return;
+      const ser = seriesFor(L.parts, cmpEl, cmpScale);
+      if (ser) drawn.push({ s, color: colors[i % colors.length], ser });
+      else missingSet.add(s.code);
+    });
+    renderChips(missingSet);
+
+    if (drawn.length < 2) {
+      stage.innerHTML = `<p class="note" style="padding:18px 8px">${esc(tt("cmp_diff_need2"))}</p>`;
+      legend.innerHTML = "";
+      notes.innerHTML = "";
+      return;
+    }
+
+    const baseObj = drawn.find(d => d.s.code === cmpBase) || drawn[0];
+    const others = drawn.filter(d => d.s.code !== baseObj.s.code);
+    const baseMap = {};
+    baseObj.ser.pts.forEach(p => { if (p.v != null && !p.bad) baseMap[p.x] = p.v; });
+
+    const diffSeries = [];
+    const allX = new Set();
+    others.forEach(o => {
+      const pts = [];
+      o.ser.pts.forEach(p => {
+        if (p.v == null || p.bad || baseMap[p.x] == null) return;
+        const dv = Math.round((p.v - baseMap[p.x]) * 100) / 100;
+        pts.push({ x: p.x, v: dv });
+        allX.add(p.x);
+      });
+      if (pts.length) diffSeries.push({ s: o.s, color: o.color, pts });
+    });
+
+    if (!diffSeries.length) {
+      stage.innerHTML = `<p class="note" style="padding:18px 8px">${esc(tt("cmp_diff_no_overlap"))}</p>`;
+      legend.innerHTML = "";
+      notes.innerHTML = "";
+      return;
+    }
+
+    const unit = tt("units")[cmpEl];
+    const uSp = (unit === "°C" || unit === "%") ? unit : " " + unit;
+    if (kpis) {
+      kpis.innerHTML = diffSeries.map(ds => {
+        const vals = ds.pts.map(p => p.v);
+        const avg = mean(vals);
+        const hi = Math.max(...vals), lo = Math.min(...vals);
+        return `<div class="kpi-card" style="border-top-color:${ds.color}">
+          <div class="kpi-card__head"><span class="kpi-card__name">${esc(name(ds.s))} − ${esc(name(baseObj.s))}</span><span class="kpi-card__code">${esc(ds.s.code)}</span></div>
+          <div class="kpi-card__main">${esc(signed(avg, uSp))}</div>
+          <div class="kpi-card__sub">
+            <span>${esc(tt("kpi_diff_overlap"))}: <b>${ds.pts.length}</b></span>
+            <span>${esc(tt("kpi_diff_ext"))}: <b>${esc(signed(hi, ""))}</b> / <b>${esc(signed(lo, ""))}</b></span>
+          </div>
+        </div>`;
+      }).join("");
+      kpis.hidden = false;
+    }
+
+    stage.innerHTML = `<div id="chart-compare" class="chart__plot"></div>`;
+    const plot = $("#chart-compare");
+    const present = [...allX].sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
+    const xs = continuousPeriods(cmpScale, present[0], present[present.length - 1]);
+    const allVals = diffSeries.flatMap(d => d.pts.map(p => p.v));
+    const maxAbs = Math.max(0.5, ...allVals.map(v => Math.abs(v)));
+    const pad = Math.max(0.4, maxAbs * 0.15);
+    const ymin = Math.floor((-maxAbs - pad) * 10) / 10;
+    const ymax = Math.ceil((maxAbs + pad) * 10) / 10;
+
+    const series = [{ type: "hline", y: 0, color: cssVar("--chart-axis", "#8da0b8"), dash: "dashed", label: `0 (${baseObj.s.code})` }];
+    const legendItems = [];
+    const useBars = diffSeries.length === 1 && xs.length <= 80;
+    const hotCol = cssVar("--hot", "#e05336"), coldCol = cssVar("--cold", "#2563eb");
+
+    diffSeries.forEach(ds => {
+      const m = {};
+      ds.pts.forEach(p => { m[p.x] = p.v; });
+      const data = [], tips = [];
+      xs.forEach(x => {
+        const v = m[x] != null ? m[x] : null;
+        data.push(useBars ? [xval(cmpScale, x), v, v == null ? null : (v >= 0 ? hotCol : coldCol)] : [xval(cmpScale, x), v]);
+        tips.push(`${name(ds.s)} − ${name(baseObj.s)} · ${x}: ${v == null ? "—" : signed(v, uSp)}`);
+      });
+      if (useBars) {
+        series.push({ type: "bars", data, base: 0, tips });
+        legendItems.push({ label: `${name(ds.s)} > ${name(baseObj.s)}`, color: hotCol, kind: "box" });
+        legendItems.push({ label: `${name(ds.s)} < ${name(baseObj.s)}`, color: coldCol, kind: "box" });
+      } else {
+        series.push({ type: "line", data, color: ds.color, width: xs.length > 400 ? 1.1 : 1.9, tips });
+        legendItems.push({ label: `${name(ds.s)} − ${name(baseObj.s)}`, color: ds.color });
+      }
+    });
+
+    Charts.draw(plot, {
+      x: xSpec(cmpScale, xs, plot),
+      y: { min: ymin, max: ymax, label: `Δ ${cmpElLabel(cmpEl, cmpScale)} (${unit})` },
+      series,
+      margin: { left: 58, right: 16, top: 12, bottom: 42 },
+      ariaLabel: tt("cmp_modes").diff
+    });
+    Charts.legend(legend, legendItems);
+    notes.innerHTML = `<p class="note">${esc(fill(tt("cmp_diff_note"), { base: `${name(baseObj.s)} (${baseObj.s.code})` }))}</p>`;
+  }
+
+  // ---------- MODE 4: 12-Month Climatological Seasonal Curve ----------
+  function drawSeasonMode(loaded) {
+    const stage = $("#cmp-stage"), notes = $("#cmp-notes"), legend = $("#cmp-legend");
+    const colors = getCmpColors();
+    const drawn = [], missingSet = new Set();
+
+    loaded.forEach((L, i) => {
+      const s = stn(L.code);
+      if (!s) return;
+      const ser = seriesFor(L.parts, cmpEl, "monthly");
+      if (!ser) { missingSet.add(s.code); return; }
+      const buckets = Array.from({ length: 12 }, () => []);
+      ser.pts.forEach(p => {
+        if (p.v == null || p.bad || (p.f && p.f !== "trace")) return;
+        const m = parseInt(String(p.x).slice(5, 7), 10);
+        if (m >= 1 && m <= 12) buckets[m - 1].push(p.v);
+      });
+      const monthlyMeans = buckets.map(b => b.length ? Math.round(mean(b) * 100) / 100 : null);
+      const counts = buckets.map(b => b.length);
+      if (monthlyMeans.some(v => v != null)) {
+        drawn.push({ s, color: colors[i % colors.length], monthlyMeans, counts });
+      } else {
+        missingSet.add(s.code);
+      }
+    });
+    renderChips(missingSet);
+
+    if (!drawn.length) {
+      stage.innerHTML = `<p class="note" style="padding:18px 8px">${esc(cmp.length ? tt("cmp_note_none") : tt("cmp_note_empty"))}</p>`;
+      legend.innerHTML = "";
+      notes.innerHTML = "";
+      return;
+    }
+
+    stage.innerHTML = `<div id="chart-compare" class="chart__plot"></div><div class="table-wrap cmp-season-wrap" id="cmp-season-table"></div>`;
+    const plot = $("#chart-compare");
+    const unit = tt("units")[cmpEl];
+    const uSp = (unit === "°C" || unit === "%") ? unit : " " + unit;
+    const allVals = drawn.flatMap(d => d.monthlyMeans).filter(v => v != null);
+    const isR = cmpEl === "rain";
+    let ymin = isR ? 0 : Math.floor((Math.min(...allVals) - Math.max(0.8, (Math.max(...allVals) - Math.min(...allVals)) * 0.12)) * 10) / 10;
+    let ymax = Math.ceil((Math.max(...allVals) + Math.max(0.8, (Math.max(...allVals) - Math.min(...allVals)) * 0.12)) * 10) / 10;
+    if (ymax <= ymin) ymax = ymin + 2;
+
+    const monLbl = m => tc() ? `${m}月` : ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][m - 1];
+    const series = [];
+    const legendItems = [];
+    const surfCol = cssVar("--surface", "#ffffff");
+    drawn.forEach(d => {
+      const data = [], tips = [];
+      for (let m = 1; m <= 12; m++) {
+        const v = d.monthlyMeans[m - 1];
+        data.push([m, v]);
+        tips.push(`${name(d.s)} · ${monLbl(m)}: ${v == null ? "—" : r1(v) + uSp} (n=${d.counts[m - 1]})`);
+      }
+      series.push({ type: "line", data, color: d.color, width: 2.3, tips });
+      series.push({ type: "points", data: data.filter(p => p[1] != null), color: d.color, r: 3.8, stroke: surfCol, opacity: 1 });
+      legendItems.push({ label: `${name(d.s)} (${d.s.code})`, color: d.color });
+    });
+
+    Charts.draw(plot, {
+      x: { type: "linear", min: 0.6, max: 12.4, ticks: [1,2,3,4,5,6,7,8,9,10,11,12], format: monLbl, label: tt("month_axis") },
+      y: { min: ymin, max: ymax, label: `${cmpElLabel(cmpEl, "monthly")} (${unit})` },
+      series,
+      margin: { left: 58, right: 16, top: 14, bottom: 42 },
+      ariaLabel: tt("cmp_modes").season
+    });
+    Charts.legend(legend, legendItems);
+
+    // 12-month summary table
+    let tbl = `<table class="data cmp-season-table"><thead><tr><th>${esc(tc() ? "地方" : "Place")}</th>`;
+    for (let m = 1; m <= 12; m++) tbl += `<th>${esc(monLbl(m))}</th>`;
+    tbl += `<th>${esc(tt("amp"))}</th></tr></thead><tbody>`;
+    drawn.forEach(d => {
+      const valid = d.monthlyMeans.filter(v => v != null);
+      const amp = valid.length >= 2 ? (Math.max(...valid) - Math.min(...valid)) : null;
+      tbl += `<tr><td><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${d.color};margin-right:6px"></span>${esc(name(d.s))}</td>`;
+      d.monthlyMeans.forEach(v => { tbl += `<td>${v == null ? "—" : r1(v)}</td>`; });
+      tbl += `<td><b>${amp == null ? "—" : r1(amp)}</b></td></tr>`;
+    });
+    tbl += `</tbody></table>`;
+    $("#cmp-season-table").innerHTML = tbl;
+    notes.innerHTML = `<p class="note">${esc(tt("cmp_season_note"))}${cmpEl === "trange" ? " " + esc(tt("cmp_note_trange")) : ""}</p>`;
+  }
+
+  // ---------- MODE 5: Territory-Wide Live Ranking (with 1-click Add to Compare) ----------
+  function renderRankMode() {
+    const stage = $("#cmp-stage"), legend = $("#cmp-legend"), notes = $("#cmp-notes");
+    const mObj = RANK_METRICS.find(m => m.key === rankMetric) || RANK_METRICS[0];
+    const unit = tc() ? mObj.unitTc : mObj.unitEn;
+    const rows = stations()
+      .filter(s => rankRegion === "all" || window.HKMap.regionOf(s.code) === rankRegion)
+      .map(s => ({ s, v: liveNum(s, rankMetric) }))
+      .filter(x => x.v != null);
+
+    rows.sort((a, b) => rankOrder === "desc" ? (b.v - a.v) : (a.v - b.v));
+
+    if (!rows.length) {
+      stage.innerHTML = `<p class="note" style="padding:18px 8px">${esc(tt("cmp_note_none"))}</p>`;
+      legend.innerHTML = "";
+      notes.innerHTML = "";
+      return;
+    }
+
+    const vals = rows.map(r => r.v);
+    const minV = Math.min(...vals), maxV = Math.max(...vals);
+    const span = maxV - minV || 1;
+
+    let h = `<div class="rank-list">`;
+    rows.forEach((r, idx) => {
+      const inC = cmp.includes(r.s.code);
+      const full = !inC && cmp.length >= MAX_CMP;
+      const pct = Math.max(6, ((r.v - minV) / span) * 100);
+      const rg = regionName(r.s.code);
+      h += `<div class="rank-row${inC ? " is-in-cmp" : ""}">
+        <span class="rank-pos">${idx + 1}</span>
+        <div class="rank-stn">
+          <div class="rank-stn__name">${esc(name(r.s))}</div>
+          <div class="rank-stn__meta">${esc(r.s.code)}${rg ? " · " + esc(rg) : ""}</div>
+        </div>
+        <div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:${pct.toFixed(1)}%"></div></div>
+        <div class="rank-val">${esc(fmtVal(r.v))} <small style="color:var(--muted);font-weight:500">${esc(unit)}</small></div>
+        <button type="button" class="btn-rank-cmp${inC ? " is-added" : ""}" data-rank-code="${esc(r.s.code)}" ${full ? "disabled" : ""}>${esc(inC ? tt("rank_added") : tt("rank_add"))}</button>
+      </div>`;
+    });
+    h += `</div>`;
+    stage.innerHTML = h;
+    stage.querySelectorAll("button[data-rank-code]").forEach(b => b.addEventListener("click", () => {
+      const c = b.dataset.rankCode;
+      if (cmp.includes(c)) removeCmp(c);
+      else addCmp(c);
+    }));
+    legend.innerHTML = "";
+    notes.innerHTML = `<p class="note">${esc(fill(tt("rank_count"), { n: rows.length }))}</p>`;
+  }
+
   // ---------- hash ----------
   function writeCmpHash() {
     if (!window.HKMap) return;
-    window.HKMap.writeHash({ cmp: cmp.length ? cmp.join(",") : null, cel: cmp.length ? cmpEl : null, csc: cmp.length ? cmpScale : null });
+    window.HKMap.writeHash({
+      cmp: cmp.length ? cmp.join(",") : null,
+      cel: cmp.length ? cmpEl : null,
+      csc: cmp.length ? cmpScale : null,
+      cmode: cmpMode !== "live" ? cmpMode : null
+    });
   }
   function readCmpHash() {
     const h = window.HKMap.readHash();
     if (h.cmp) {
       cmp = h.cmp.split(",").map(x => x.trim()).filter(c => stn(c)).filter((c, i, a) => a.indexOf(c) === i).slice(0, MAX_CMP);
+    } else {
+      // Pre-populate a helpful 4-station comparison so the studio is immediately interactive
+      cmp = ["KP", "HKO", "SHA", "HKA"].filter(c => stn(c));
     }
     if (h.cel && CMP_ELS.includes(h.cel)) cmpEl = h.cel;
     if (h.csc && SCALES.includes(h.csc)) cmpScale = h.csc;
+    if (h.cmode && CMP_MODES.includes(h.cmode)) cmpMode = h.cmode;
   }
 
   // ---------- init ----------
@@ -833,6 +1523,15 @@
       addCmp(v);
     });
     $("#cmp-el").addEventListener("change", e => { cmpEl = e.target.value; renderCompare(); writeCmpHash(); });
+    const bs = $("#cmp-base");
+    if (bs) bs.addEventListener("change", e => { cmpBase = e.target.value; renderCompare(); });
+    const rm = $("#rank-metric");
+    if (rm) rm.addEventListener("change", e => { rankMetric = e.target.value; renderCompare(); });
+    const rr = $("#rank-region");
+    if (rr) rr.addEventListener("change", e => { rankRegion = e.target.value; renderCompare(); });
+    const ro = $("#rank-order");
+    if (ro) ro.querySelectorAll("button[data-order]").forEach(b => b.addEventListener("click", () => { rankOrder = b.dataset.order; renderCompare(); }));
+
     const syncLang = () => {
       const l = document.documentElement.lang === "en" ? "en" : "tc";
       if (l === LANG) return;
@@ -843,6 +1542,7 @@
     new MutationObserver(syncLang).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
     let rt;
     window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { renderPlace(); renderCompare(); }, 200); });
+    window.addEventListener("hk-theme-change", () => { renderPlace(); renderCompare(); });
   }
 
   document.addEventListener("DOMContentLoaded", () => {

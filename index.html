@@ -7,6 +7,7 @@
   <meta name="description" content="Hong Kong Observatory headquarters climate records since 1884, with official HKO forecasts.">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
 </head>
 <body>
   <header class="topnav" id="topnav">
@@ -15,6 +16,7 @@
       <nav class="topnav__links" aria-label="Sections" data-i18n-aria="nav_aria">
         <a href="#map-section" data-i18n="nav_map">地圖</a>
         <a href="#place" data-i18n="nav_place">地方分析</a>
+        <a href="#compare" data-i18n="nav_compare">多維比較</a>
         <a href="#observations" data-i18n="nav_obs">觀測</a>
         <a href="#warnings" data-i18n="nav_warnings">警告</a>
         <a href="#radar" data-i18n="nav_radar">雷達</a>
@@ -25,19 +27,59 @@
         <a href="#december" data-i18n="nav_december">十二月紀錄</a>
         <a href="#sources" data-i18n="nav_sources">資料來源</a>
       </nav>
-      <div class="lang" role="group" aria-label="Language / 語言">
-        <button type="button" data-lang="tc" aria-pressed="true">中文</button>
-        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <div class="topnav__actions">
+        <div class="theme-picker">
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-expanded="false" aria-controls="theme-menu">
+            <span class="theme-toggle__dot" id="theme-dot"></span>
+            <span data-i18n="theme_btn">主題</span>
+          </button>
+          <div class="theme-menu" id="theme-menu" hidden role="dialog" aria-label="Theme settings">
+            <div class="theme-menu__head">
+              <span data-i18n="theme_menu_title">主題配色</span>
+              <span class="theme-menu__hint" data-i18n="theme_menu_hint">同步更新圖表</span>
+            </div>
+            <div class="theme-list" id="theme-list"></div>
+            <div class="theme-accent">
+              <div class="theme-accent__row">
+                <label for="theme-accent-input" data-i18n="theme_accent">自選強調色</label>
+                <div class="theme-accent__controls">
+                  <input type="color" id="theme-accent-input" value="#0284c7" aria-label="Custom accent color">
+                  <span class="mono" id="theme-accent-hex">#0284C7</span>
+                  <button type="button" class="btn-mini" id="theme-accent-reset" data-i18n="theme_reset">重設</button>
+                </div>
+              </div>
+              <div class="theme-accent__presets" id="theme-accent-presets"></div>
+            </div>
+          </div>
+        </div>
+        <div class="lang" role="group" aria-label="Language / 語言">
+          <button type="button" data-lang="tc" aria-pressed="true">中文</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
       </div>
     </div>
   </header>
 
 
   <div class="statusbar" id="statusbar" aria-live="polite">
+    <div class="statusbar__loc">
+      <div class="statusbar__loc-info">
+        <span class="loc-pill" id="sb-loc-badge" data-i18n="loc_default_badge">中心最齊站</span>
+        <strong id="sb-loc-station">京士柏 (KP)</strong>
+        <span class="loc-meta" id="sb-loc-meta"></span>
+      </div>
+      <div class="statusbar__loc-actions">
+        <button type="button" class="btn-loc" id="loc-gps" data-i18n="loc_gps">重新定位</button>
+        <button type="button" class="btn-loc" id="loc-pick" aria-pressed="false" data-i18n="loc_pick">地圖選點</button>
+        <button type="button" class="btn-loc btn-loc--ghost" id="loc-reset" hidden data-i18n="loc_reset">預設京士柏</button>
+      </div>
+    </div>
     <div class="statusbar__inner">
-      <div class="stat"><div class="stat__k" data-i18n="sb_hq_temp">天文台總部氣溫</div><div class="stat__v" id="sb-temp">—</div><div class="stat__s" id="sb-temp-t"></div></div>
+      <div class="stat"><div class="stat__k" data-i18n="sb_temp">即時氣溫</div><div class="stat__v" id="sb-temp">—</div><div class="stat__s" id="sb-temp-t"></div></div>
       <div class="stat"><div class="stat__k" data-i18n="sb_hq_rh">相對濕度</div><div class="stat__v" id="sb-rh">—</div><div class="stat__s" id="sb-rh-t"></div></div>
       <div class="stat"><div class="stat__k" data-i18n="sb_hq_pressure">平均海平面氣壓</div><div class="stat__v" id="sb-mslp">—</div><div class="stat__s" id="sb-mslp-t"></div></div>
+      <div class="stat"><div class="stat__k" data-i18n="sb_wind">風速／風向</div><div class="stat__v" id="sb-wind">—</div><div class="stat__s" id="sb-wind-t"></div></div>
+      <div class="stat"><div class="stat__k" data-i18n="sb_rain">過去一小時雨量</div><div class="stat__v" id="sb-rain">—</div><div class="stat__s" id="sb-rain-t"></div></div>
       <div class="stat"><div class="stat__k" data-i18n="sb_uv">紫外線指數（京士柏）</div><div class="stat__v" id="sb-uv">—</div><div class="stat__s" id="sb-uv-t"></div></div>
       <div class="stat stat--text"><div class="stat__k" data-i18n="sb_warnings">天氣警告及信號</div><div class="stat__v" id="sb-warn">—</div><div class="stat__s" id="sb-warn-t"></div></div>
       <div class="stat"><div class="stat__k" data-i18n="sb_stations">地圖氣象站</div><div class="stat__v" id="sb-stn">—</div><div class="stat__s" id="sb-stn-t"></div></div>
@@ -53,8 +95,12 @@
       </div>
       <p class="sub" data-i18n="map_intro">點選地圖上的氣象站（或右側清單），查看該站的最新讀數、歷年數據及圖表。座標及數據均來自香港天文台。</p>
       <div class="desk">
-        <div class="desk__map">
+        <div class="desk__map" id="desk-map">
           <div id="map" role="application" aria-label="Hong Kong weather station map"></div>
+          <div class="map-pick-banner" id="map-pick-banner" hidden>
+            <span data-i18n="loc_pick_hint">點擊地圖任意位置，以該點最近且數據最齊全的氣象站更新頂部即時天氣</span>
+            <button type="button" class="btn-mini" id="map-pick-cancel" data-i18n="loc_pick_cancel">取消</button>
+          </div>
           <div class="map-toolbar">
             <span class="map-toolbar__label" data-i18n="map_colour_by">標記顏色</span>
             <div class="seg" id="map-metric" role="group">
@@ -68,6 +114,16 @@
               <button type="button" data-metric="solar" aria-pressed="false" data-i18n="m_solar">太陽輻射</button>
               <button type="button" data-metric="heat" aria-pressed="false" data-i18n="m_heat">酷熱指數</button>
               <button type="button" data-metric="type" aria-pressed="false" data-i18n="m_type">站類</button>
+            </div>
+          </div>
+          <div class="map-basemap" aria-label="Basemap switcher">
+            <span class="map-toolbar__label" data-i18n="basemap_label">底圖</span>
+            <div class="seg" id="map-basemap" role="group">
+              <button type="button" data-basemap="street" aria-pressed="true" data-i18n="bm_street">彩色</button>
+              <button type="button" data-basemap="topo" aria-pressed="false" data-i18n="bm_topo">地形</button>
+              <button type="button" data-basemap="satellite" aria-pressed="false" data-i18n="bm_satellite">衛星</button>
+              <button type="button" data-basemap="light" aria-pressed="false" data-i18n="bm_light">淺灰</button>
+              <button type="button" data-basemap="dark" aria-pressed="false" data-i18n="bm_dark">深色</button>
             </div>
           </div>
           <div class="map-legend" id="map-legend"></div>
@@ -93,32 +149,58 @@
         <h2 data-i18n="place_h">地方分析</h2>
         <span class="section__tag" id="place-tag"></span>
       </div>
-      <p class="sub" data-i18n="place_intro">在上方地圖先選區域，再選地方；此部分會顯示該地方的最新官方讀數、歷年官方氣候數據圖表及簡短分析。下方「合併圖表」可把最多四個地方的同一項官方數據疊在同一張圖上比較。</p>
+      <p class="sub" data-i18n="place_intro">在上方地圖先選區域，再選地方；此部分會顯示該地方的最新官方讀數、歷年官方氣候數據圖表及簡短分析。下方「多維比較工作室」支援 13 項歷史變量與 5 種視覺化對比模式。</p>
       <div class="place-view" id="place-view" aria-live="polite"></div>
 
       <div class="compare" id="compare">
         <div class="compare__head">
-          <h3 data-i18n="cmp_h">合併圖表：比較不同地方</h3>
-          <span class="section__tag" data-i18n="cmp_tag">同一項官方數據 · 最多 4 個地方</span>
+          <div>
+            <h3 data-i18n="cmp_h">多維比較工作室</h3>
+            <p class="compare__sub" data-i18n="cmp_sub">即時 6 軸雷達對比 · 13 項歷史變量 · 站間差值 · 12 個月季節曲線 · 全港即時排行</p>
+          </div>
+          <span class="section__tag" data-i18n="cmp_tag">最多 4 個地方 · 5 種視覺化模式</span>
         </div>
         <div class="compare__controls">
-          <div class="cmp-series" id="cmp-series" aria-live="polite"></div>
-          <div class="ctl-row cmp-add">
+          <div class="cmp-modes" id="cmp-modes" role="tablist" aria-label="Comparison modes"></div>
+          <div class="cmp-series-wrap">
+            <div class="cmp-series" id="cmp-series" aria-live="polite"></div>
+            <div class="cmp-presets" id="cmp-presets"></div>
+          </div>
+          <div class="ctl-row cmp-add" id="cmp-add-row">
             <label for="cmp-region" data-i18n="cmp_region">區域</label>
             <select id="cmp-region"></select>
             <label for="cmp-station" data-i18n="cmp_place">地方</label>
             <select id="cmp-station"></select>
-            <button type="button" class="btn-mini" id="cmp-add" data-i18n="cmp_add">加入比較</button>
+            <button type="button" class="btn-mini btn-mini--accent" id="cmp-add" data-i18n="cmp_add">加入比較</button>
             <span class="note cmp-msg" id="cmp-msg" role="status" hidden></span>
           </div>
-          <div class="ctl-row">
+          <div class="ctl-row cmp-hist-ctl" id="cmp-hist-ctl">
             <label for="cmp-el" data-i18n="variable">變量</label>
             <select id="cmp-el"></select>
-            <span data-i18n="cmp_scale">時間尺度</span>
-            <div class="seg" id="cmp-scale" role="group"></div>
+            <span id="cmp-scale-wrap" class="ctl-inline">
+              <span data-i18n="cmp_scale">時間尺度</span>
+              <div class="seg" id="cmp-scale" role="group"></div>
+            </span>
+            <span id="cmp-base-wrap" class="ctl-inline" hidden>
+              <label for="cmp-base" data-i18n="cmp_base">基準站</label>
+              <select id="cmp-base"></select>
+            </span>
+          </div>
+          <div class="ctl-row cmp-rank-ctl" id="cmp-rank-ctl" hidden>
+            <label for="rank-metric" data-i18n="rank_metric">排行指標</label>
+            <select id="rank-metric"></select>
+            <label for="rank-region" data-i18n="cmp_region">區域</label>
+            <select id="rank-region"></select>
+            <div class="seg" id="rank-order" role="group">
+              <button type="button" data-order="desc" aria-pressed="true" data-i18n="rank_desc">由高至低</button>
+              <button type="button" data-order="asc" aria-pressed="false" data-i18n="rank_asc">由低至高</button>
+            </div>
           </div>
         </div>
-        <div id="chart-compare" class="chart__plot"></div>
+        <div class="cmp-kpis" id="cmp-kpis" hidden></div>
+        <div class="cmp-stage" id="cmp-stage">
+          <div id="chart-compare" class="chart__plot"></div>
+        </div>
         <div class="legend" id="cmp-legend"></div>
         <div class="compare__notes" id="cmp-notes"></div>
       </div>
