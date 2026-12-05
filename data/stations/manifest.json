@@ -1,556 +1,556 @@
 {
- "generated_hkt": "2026-12-05 01:08 HKT",
+ "generated_hkt": "2026-12-05 12:28 HKT",
  "products": {
   "station_information": {
    "ok": true,
    "url": "https://www.hko.gov.hk/en/cis/stn.htm",
-   "retrieved_hkt": "2026-12-05 01:05 HKT",
+   "retrieved_hkt": "2026-12-05 12:26 HKT",
    "detail": "94 station rows"
   },
   "aws_climate_station_list": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/aws.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:26 HKT",
    "detail": "104 stations"
   },
   "rainfall_station_locations_spatial": {
    "ok": true,
    "url": "https://portal.csdi.gov.hk/server/services/common/hko_rcd_1666097185091_14408/MapServer/WFSServer?service=wfs&request=GetFeature&typenames=csdi:hourlyRainfall&outputFormat=geojson",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": "36 rainfall stations"
   },
   "regional_portal_station_config": {
    "ok": true,
    "url": "https://www.hko.gov.hk/en/wxinfo/awsgis/files/irwip-station-config-aws.js",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": "Sai Wan Ho, Hong Kong Sea School"
   },
   "regional_temperature": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_1min_temperature.csv",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": "39 stations"
   },
   "regional_humidity": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_1min_humidity.csv",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": "26 stations"
   },
   "regional_wind_10min": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind.csv",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": "30 stations"
   },
   "regional_pressure": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_1min_pressure.csv",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": "12 stations"
   },
   "regional_max_min_since_midnight": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_since_midnight_maxmin.csv",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": "39 stations"
   },
   "regional_visibility": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_visibility.csv",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": "4 stations"
   },
   "regional_solar_radiation": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_1min_solar.csv",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": "2 stations"
   },
   "aws_latest_readings": {
    "ok": true,
    "url": "https://www.hko.gov.hk/wxinfo/awsgis/latestReadings_AWS1_v2.txt",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": "53 stations; codes not on map: ZCP"
   },
   "rainfall_past_hour_stations": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/opendata/hourlyRainfall.php?lang=en",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
-   "detail": "36 stations, observation 2026-12-05 00:45 HKT"
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
+   "detail": "36 stations, observation 2026-12-05 12:00 HKT"
   },
   "station_climate_HKA": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_HKA.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_BR1": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_BR1.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_BHD": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_BHD.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_CP1": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_CP1.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_CCH": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_CCH.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_CPH": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_CPH.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_CWB": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_CWB.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_GI": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_GI.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_HPV": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_HPV.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_HKP": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_HKP.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_SE": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_SE.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_SE1": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_SE1.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_KFB": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_KFB.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_KAT": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_KAT.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_KSC": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_KSC.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_KP": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_KP.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_KLT": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_KLT.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_KTG": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_KTG.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_LAM": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_LAM.xml",
-   "retrieved_hkt": "2026-12-05 01:06 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_LFS": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_LFS.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_NLS": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_NLS.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_TY1": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_TY1.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_NGP": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_NGP.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_TYW": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_TYW.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_PEN": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_PEN.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_EPC": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_EPC.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_SKG": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_SKG.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_SLW": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_SLW.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_SHA": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_SHA.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_SSP": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_SSP.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_SKW": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_SKW.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_SEK": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_SEK.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_SSH": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_SSH.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_STY": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_STY.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_TKL": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_TKL.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_TLS": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_TLS.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:27 HKT",
    "detail": ""
   },
   "station_climate_PLC": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_PLC.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_TMS": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_TMS.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_YCT": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_YCT.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_TAP": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_TAP.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_TC": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_TC.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_VP1": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_VP1.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_JKB": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_JKB.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_TWN": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_TWN.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_TW": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_TW.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_TU1": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_TU1.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_WGL": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_WGL.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_WLP": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_WLP.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_HKS": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_HKS.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_WTS": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_WTS.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_YLP": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_YLP.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_WB2": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_WB2.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_WB8": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/yearlyExtract/yearlyExtract_WB8.xml",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_CCB": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_CCB_YYYY.xml (2009-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_NP": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_NP_YYYY.xml (1998-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_SC": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_SC_YYYY.xml (1997-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_HUD": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_HUD_YYYY.xml (1992-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_SF": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_SF_YYYY.xml (1987-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_TMT": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_TMT_YYYY.xml (1997-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_TO": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_TO_YYYY.xml (2004-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_TPK": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_TPK_YYYY.xml (2010-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_TUN": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_TUN_YYYY.xml (1987-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_YTS": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_YTS_YYYY.xml (1997-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_TME": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_TME_YYYY.xml (2017-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_R28": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_R28_YYYY.xml (1985-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_CDA": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_CDA_YYYY.xml (2023-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_R12": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_R12_YYYY.xml (1984-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_PPC": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_PPC_YYYY.xml (2014-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_R29": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_R29_YYYY.xml (1985-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_R11": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_R11_YYYY.xml (2006-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_QU1": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_QU1_YYYY.xml (2006-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_R18": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_R18_YYYY.xml (1985-2026)",
-   "retrieved_hkt": "2026-12-05 01:07 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_R24": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_R24_YYYY.xml (1984-2026)",
-   "retrieved_hkt": "2026-12-05 01:08 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_R31": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_R31_YYYY.xml (1985-2026)",
-   "retrieved_hkt": "2026-12-05 01:08 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_R23": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_R23_YYYY.xml (1984-2026)",
-   "retrieved_hkt": "2026-12-05 01:08 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_R21": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_R21_YYYY.xml (1984-2026)",
-   "retrieved_hkt": "2026-12-05 01:08 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_R22": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_R22_YYYY.xml (1984-2026)",
-   "retrieved_hkt": "2026-12-05 01:08 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_TMR": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_TMR_YYYY.xml (2016-2026)",
-   "retrieved_hkt": "2026-12-05 01:08 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   },
   "station_climate_TTC": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_TTC_YYYY.xml (2017-2026)",
-   "retrieved_hkt": "2026-12-05 01:08 HKT",
+   "retrieved_hkt": "2026-12-05 12:28 HKT",
    "detail": ""
   }
  },
