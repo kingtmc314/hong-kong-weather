@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-06T11:30:00+08:00",
- "generalSituation_en": "A humid southerly airstream will continue to affect the coast of southern China in the next couple of days. There will be a few showers over the region. Visibility will be relatively low in the morning and at night. It will be hot during the day. A cold front is expected to reach Guangdong on Wednesday. Under the influence of the associated northeast monsoon and a band of rain and clouds, it will be cloudy with rain and the weather will become cool and windier over the region in the latter part of this week. Under the influence of an easterly airstream over the weekend, temperatures will rise slightly over the coast of Guangdong, but under the influence of another surge of the northeast monsoon, temperatures will fall again over the region early next week.",
- "generalSituation_tc": "潮濕偏南氣流會在未來一兩日繼續影響華南沿岸，該區有幾陣驟雨，早晚能見度較低，日間炎熱。一道冷鋒會在星期三抵達廣東，受隨後的東北季候風及雲雨帶影響，本週後期該區多雲有雨，風勢較大及轉涼。預料週末期間廣東沿岸受偏東氣流影響，氣溫稍為回升，但受另一股東北季候風影響，下週初該區氣溫再度下降。",
- "retrieved_hkt": "2026-12-06 11:59 HKT",
+ "updateTime": "2026-12-06T16:30:00+08:00",
+ "generalSituation_en": "A humid southerly airstream will continue to affect the coast of southern China in the next couple of days. There will be a few showers over the region. Visibility will be relatively low in the morning and at night. It will be hot during the day. A cold front is expected to reach Guangdong on Wednesday. Under the influence of the associated northeast monsoon and a band of rain and clouds, it will be cloudy with rain and the weather will become cool and windier over the region in the latter part of this week. Under the influence of an easterly airstream over the weekend, temperatures will rise slightly over the coast of Guangdong, but under the influence of another surge of the northeast monsoon, temperatures will fall again over the region early next week. Besides, an area of low pressure now over the central part of South China Sea will edge closer to the vicinity of Hainan Island tomorrow and dissipate gradually.",
+ "generalSituation_tc": "潮濕偏南氣流會在未來一兩日繼續影響華南沿岸，該區有幾陣驟雨，早晚能見度較低，日間炎熱。一道冷鋒會在星期三抵達廣東，受隨後的東北季候風及雲雨帶影響，本週後期該區多雲有雨，風勢較大及轉涼。預料週末期間廣東沿岸受偏東氣流影響，氣溫稍為回升，但受另一股東北季候風影響，下週初該區氣溫再度下降。此外，現時位於南海中部的低壓區會在明日靠近海南島一帶並逐漸消散。",
+ "retrieved_hkt": "2026-12-06 22:29 HKT",
  "days": [
   {
    "forecast_date": "2026-12-07",
@@ -43,9 +43,9 @@
    "forecast_min_rh_pct": 80,
    "forecast_max_rh_pct": 95,
    "PSR": "Medium High",
-   "forecast_weather_en": "Mainly cloudy. Visibility relatively low in some areas at first. There will be a few showers, more showers in some areas. Temperatures will fall gradually later.",
+   "forecast_weather_en": "Mainly cloudy. Visibility relatively low in some areas at first. There will be a few showers, more showers in some areas. Temperatures will fall gradually.",
    "forecast_weather_tc": "大致多雲，初時部分地區能見度較低。有幾陣驟雨，部分地區驟雨較多。氣溫逐漸下降。",
-   "forecast_wind_en": "Light winds force 2, becoming northeast force 4 later.",
+   "forecast_wind_en": "Light winds force 2, becoming northeast force 4 to 5 later.",
    "forecast_wind_tc": "微風2級，後轉東北風4至5級。"
   },
   {
@@ -57,7 +57,7 @@
    "forecast_min_rh_pct": 80,
    "forecast_max_rh_pct": 95,
    "PSR": "Medium",
-   "forecast_weather_en": "Cloudy and slightly cooler with a few rain patches.",
+   "forecast_weather_en": "Cloudy and cool with a few rain patches.",
    "forecast_weather_tc": "多雲，有幾陣雨。天氣清涼。",
    "forecast_wind_en": "North to northeast force 4 to 5, occasionally force 6 on high ground.",
    "forecast_wind_tc": "北至東北風4至5級，高地間中6級。"
@@ -80,7 +80,7 @@
    "forecast_date": "2026-12-12",
    "weekday_en": "Saturday",
    "weekday_tc": "星期六",
-   "forecast_min_temp_c": 17,
+   "forecast_min_temp_c": 18,
    "forecast_max_temp_c": 22,
    "forecast_min_rh_pct": 65,
    "forecast_max_rh_pct": 85,
