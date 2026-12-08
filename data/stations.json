@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_hkt": "2026-12-08 01:11 HKT",
+  "generated_hkt": "2026-12-08 16:19 HKT",
   "description": "HKO automatic weather stations and other stations shown on the map, with latest readings and climate-series availability.",
   "unmatched_current_station_names": []
  },
@@ -31,36 +31,36 @@
    "coord_source": "https://www.hko.gov.hk/en/cis/stn.htm",
    "current": {
     "temperature_c": {
-     "value": 25.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 27.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 91,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 87,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "mslp_hpa": {
-     "value": 1012.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1011.1,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 25.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 27.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 25.5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "heat_index": {
-     "value": 23.2,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.8,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF023",
     "rainfall_name_tc": "香港天文台"
@@ -97,56 +97,52 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 26.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": null,
+     "time_hkt": "2026-12-08 16:10 HKT",
+     "flag": "unavailable"
     },
     "rh_pct": {
-     "value": 81,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": null,
+     "time_hkt": "2026-12-08 16:10 HKT",
+     "flag": "unavailable"
     },
     "wind_dir_compass": {
-     "value": "East",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "Southeast",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 19,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 8,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 26,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 13,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "mslp_hpa": {
-     "value": 1012.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": null,
+     "time_hkt": "2026-12-08 16:10 HKT",
+     "flag": "unavailable"
     },
     "max_temp_since_midnight_c": {
-     "value": 26.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 28.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 25.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "visibility": {
-     "value": "50 km",
-     "time_hkt": "2026-12-08 01:00 HKT"
-    },
-    "wind_dir_deg": {
-     "value": 107,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": null,
+     "time_hkt": "2026-12-08 16:10 HKT",
+     "flag": "unavailable"
     },
     "heat_index": {
-     "value": 24.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
-    },
-    "temp_change_24h_c": {
-     "value": 0.5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF014",
     "rainfall_name_tc": "香港國際機場"
@@ -233,8 +229,8 @@
    "climate_end": "2026-10",
    "current": {
     "heat_index": {
-     "value": 23.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -368,24 +364,24 @@
    "climate_end": "2026-10",
    "current": {
     "wind_dir_compass": {
-     "value": "Southeast",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "East",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 12,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 9,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 22,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 16,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "visibility": {
-     "value": "30 km",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "25 km",
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 129,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 117,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -443,43 +439,48 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": null,
-     "time_hkt": "2026-12-08 01:00 HKT",
-     "flag": "unavailable"
+     "value": 25.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": null,
-     "time_hkt": "2026-12-08 01:00 HKT",
-     "flag": "unavailable"
+     "value": 97,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
      "value": "Southeast",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 21,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 16,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 24,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 17,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "mslp_hpa": {
-     "value": null,
-     "time_hkt": "2026-12-08 01:00 HKT",
-     "flag": "unavailable"
+     "value": 1010.8,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": "N/A /",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
+    },
+    "min_temp_since_midnight_c": {
+     "value": 24.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 120,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 146,
+     "time_hkt": "2026-12-08 16:10 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": 0.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF011",
     "rainfall_name_tc": "長洲"
@@ -626,28 +627,28 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 23.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 98,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 95,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
      "value": 23.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.2,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF009",
     "rainfall_name_tc": "清水灣"
@@ -720,19 +721,19 @@
    "current": {
     "wind_dir_compass": {
      "value": "South",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 15,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 21,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 35,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 27,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_dir_deg": {
-     "value": 159,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 175,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -789,28 +790,28 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 26.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 27.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 26.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 27.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 25.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.1,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "heat_index": {
-     "value": 24.5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.4,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF027",
     "rainfall_name_tc": "跑馬地"
@@ -877,24 +878,24 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 25.5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
      "value": 87,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 25.5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.4,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.4,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -962,23 +963,23 @@
    "current": {
     "wind_dir_compass": {
      "value": "Southeast",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 11,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 13,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 15,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_dir_deg": {
-     "value": 130,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 132,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF025",
     "rainfall_name_tc": "啟德"
@@ -1040,24 +1041,24 @@
    "remark_tc": "啟德跑道公園自動氣象站因應業務運作需要於2022年4月22日在原址稍微移動至鄰近位置。",
    "current": {
     "temperature_c": {
-     "value": 25.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 91,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 88,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 25.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 25.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.2,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -1249,36 +1250,36 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
      "value": 99,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 23.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "solar_global_wm2": {
-     "value": 2.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 64.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "heat_index": {
-     "value": 24.2,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF007",
     "rainfall_name_tc": "滘西洲"
@@ -1358,64 +1359,64 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.1,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 95,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 92,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
      "value": "East",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 10,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 8,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 16,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 12,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "solar_global_wm2": {
-     "value": 0.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 143.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 98,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 81,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "grass_temp_c": {
-     "value": 22.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "grass_min_temp_c": {
      "value": 22.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "heat_index": {
-     "value": 24.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "mslp_hpa": {
-     "value": 1012.5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1010.8,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF024",
     "rainfall_name_tc": "京士柏"
@@ -1500,24 +1501,24 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.1,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 96,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 93,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -1587,24 +1588,24 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.4,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "K03",
     "rainfall_name_tc": "觀塘"
@@ -1668,19 +1669,19 @@
    "current": {
     "wind_dir_compass": {
      "value": "Southeast",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 12,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 10,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 19,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 16,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_dir_deg": {
-     "value": 113,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 129,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -1741,48 +1742,48 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 96,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 91,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
-     "value": "East",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "Southeast",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 16,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 31,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "mslp_hpa": {
-     "value": 1012.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1010.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 27.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 99,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 161,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF001",
     "rainfall_name_tc": "流浮山"
@@ -1940,40 +1941,40 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 97,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 87,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
-     "value": "Variable",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "Southeast",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 6,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
      "value": 12,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
      "value": 24.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 9999,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 150,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -1.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -2040,40 +2041,33 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 21.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": null,
+     "time_hkt": "2026-12-08 16:10 HKT",
+     "flag": "unavailable"
     },
     "wind_dir_compass": {
-     "value": "South",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "Southwest",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 21,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 32,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 31,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 40,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 21.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 22.8,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
      "value": 21.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
-    },
-    "wind_dir_deg": {
-     "value": 183,
-     "time_hkt": "2026-12-08 01:00 HKT"
-    },
-    "temp_change_24h_c": {
-     "value": -0.5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF013",
     "rainfall_name_tc": "昂坪"
@@ -2144,28 +2138,28 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 98,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 94,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF006",
     "rainfall_name_tc": "北潭涌"
@@ -2245,48 +2239,48 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 90,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 89,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
      "value": "Southeast",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 12,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 5,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 17,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 8,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "mslp_hpa": {
-     "value": 1012.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1011.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.8,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 154,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 149,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF012",
     "rainfall_name_tc": "坪洲"
@@ -2436,44 +2430,44 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 95,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 93,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
-     "value": "South",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "Southeast",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
      "value": 5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
      "value": 8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 180,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 120,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.8,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "N15",
     "rainfall_name_tc": "西貢"
@@ -2632,52 +2626,53 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 25.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 89,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 87,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
-     "value": "Southwest",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "Calm",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": null,
+     "time_hkt": "2026-12-08 16:00 HKT",
+     "flag": "unavailable"
     },
     "wind_gust_kmh": {
-     "value": 10,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 3,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "mslp_hpa": {
-     "value": 1012.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1011.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 25.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 25.2,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 228,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 170,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "heat_index": {
-     "value": 24.2,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.2,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF020",
     "rainfall_name_tc": "沙田"
@@ -2758,24 +2753,24 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 25.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.8,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 25.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 27.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 25.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.8,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF022",
     "rainfall_name_tc": "深水埗"
@@ -2843,28 +2838,28 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 95,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 94,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.8,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF026",
     "rainfall_name_tc": "筲箕灣"
@@ -2940,48 +2935,48 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 25.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 91,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 96,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
-     "value": "North",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "Variable",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 2,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 5,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "mslp_hpa": {
-     "value": 1012.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1010.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 25.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 29.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 25.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 214,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -1.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": -0.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": null,
-     "time_hkt": "2026-12-08 00:45 HKT",
+     "time_hkt": "2026-12-08 16:00 HKT",
      "flag": "unavailable"
     },
     "rainfall_station_id": "RF003",
@@ -3066,32 +3061,32 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 91,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 87,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "mslp_hpa": {
-     "value": 1012.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1010.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 25.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 27.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF016",
     "rainfall_name_tc": "上水"
@@ -3165,40 +3160,40 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 25.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
      "value": "East",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 12,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 8,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 18,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 12,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 25.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.4,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 96,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 104,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "H15",
     "rainfall_name_tc": "赤柱"
@@ -3265,56 +3260,56 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
      "value": 96,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
-     "value": "Southeast",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "East",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 9,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 10,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 15,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "mslp_hpa": {
-     "value": 1012.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1010.8,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 25.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 117,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 115,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "grass_temp_c": {
-     "value": 24.2,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.4,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "grass_min_temp_c": {
-     "value": 24.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.4,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
-     "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "value": 1,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF015",
     "rainfall_name_tc": "打鼓嶺"
@@ -3397,28 +3392,28 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 94,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 96,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 25.2,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 27.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.1,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.2,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
-     "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "value": 1,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF017",
     "rainfall_name_tc": "大隴"
@@ -3490,40 +3485,40 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 23.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.8,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
-     "value": "Northeast",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "Southeast",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
      "value": 5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 10,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 9,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 23.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 23.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 23.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 32,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 111,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.8,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF004",
     "rainfall_name_tc": "大美督"
@@ -3600,28 +3595,28 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 20.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 20.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 20.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 21.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
      "value": 19.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "grass_temp_c": {
-     "value": 20.5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 20.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "grass_min_temp_c": {
      "value": 19.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 1.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": -0.1,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -3704,28 +3699,28 @@
    "remark_tc": "大埔自動氣象站於2022年4月1日由大埔自然環境保護研究中心遷往大埔元洲仔公園。同日，「大埔」自動氣象站改名為「大埔 (元洲仔公園)」，而「大埔」自動氣象站過往的數據可於「已停用的氣象站/潮汐測量站」表格內的「大埔 (自然環境保護研究中心)」查閱。",
    "current": {
     "temperature_c": {
-     "value": 24.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 99,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 95,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "mslp_hpa": {
-     "value": 1013.2,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1011.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -3868,36 +3863,36 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 21.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 22.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
      "value": "South",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
      "value": 17,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 27,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 21.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 23.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
      "value": 21.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 180,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 185,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -3976,20 +3971,24 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 22.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 23.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 22.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 23.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
      "value": 22.2,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:10 HKT"
+    },
+    "temp_change_24h_c": {
+     "value": 0.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF028",
     "rainfall_name_tc": "山頂"
@@ -4058,44 +4057,44 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 99,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 94,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
-     "value": "East",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "South",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 5,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
      "value": 8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 23.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 83,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 215,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1.1,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF008",
     "rainfall_name_tc": "將軍澳"
@@ -4175,28 +4174,28 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 23.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 23.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.8,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
      "value": 23.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
      "value": 98,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
-     "value": 1,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "value": 0,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF018",
     "rainfall_name_tc": "荃灣可觀"
@@ -4269,24 +4268,24 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.2,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.2,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.8,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
      "value": 24.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 99,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 96,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -4355,44 +4354,44 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 93,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 95,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
-     "value": "Southwest",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "South",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 10,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 12,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 18,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.4,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 212,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 162,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": -0.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF019",
     "rainfall_name_tc": "屯門"
@@ -4468,52 +4467,52 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 100,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 96,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
      "value": "East",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 5,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 11,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 6,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "mslp_hpa": {
-     "value": 1013.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1011.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 27.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "visibility": {
-     "value": "800 m",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "45 km",
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 77,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 109,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF010",
     "rainfall_name_tc": "橫瀾島"
@@ -4598,52 +4597,52 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 27.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 94,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 90,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
-     "value": "Variable",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "Southeast",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 6,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 16,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "mslp_hpa": {
-     "value": 1012.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 1010.5,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 25.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 27.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 9999,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 161,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "heat_index": {
-     "value": 23.7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.0,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF002",
     "rainfall_name_tc": "濕地公園"
@@ -4726,48 +4725,48 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 26.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 27.1,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rh_pct": {
-     "value": 89,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 88,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_compass": {
-     "value": "East",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "Northeast",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
      "value": 4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 10,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 11,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 26.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 27.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 25.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "wind_dir_deg": {
-     "value": 94,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 73,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "heat_index": {
-     "value": 24.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 25.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": 0.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.2,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "H24",
     "rainfall_name_tc": "黃竹坑"
@@ -4841,20 +4840,20 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 25.0,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 25.1,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.4,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.4,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.3,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 0.9,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -4914,20 +4913,20 @@
    "climate_end": "2026-10",
    "current": {
     "temperature_c": {
-     "value": 24.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26.7,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "max_temp_since_midnight_c": {
-     "value": 24.6,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 28.4,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "min_temp_since_midnight_c": {
-     "value": 24.4,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 24.3,
+     "time_hkt": "2026-12-08 16:10 HKT"
     },
     "temp_change_24h_c": {
-     "value": -0.9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": -0.6,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -5137,19 +5136,19 @@
    "current": {
     "wind_dir_compass": {
      "value": "East",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 15,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 6,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 22,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 12,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_dir_deg": {
-     "value": 94,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 116,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -5199,19 +5198,19 @@
    "current": {
     "wind_dir_compass": {
      "value": "East",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 7,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 11,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 12,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 17,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_dir_deg": {
-     "value": 78,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 90,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -5261,19 +5260,15 @@
    "current": {
     "wind_dir_compass": {
      "value": "Southeast",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 16,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 9,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 22,
-     "time_hkt": "2026-12-08 01:00 HKT"
-    },
-    "wind_dir_deg": {
-     "value": 113,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 12,
+     "time_hkt": "2026-12-08 16:00 HKT"
     }
    },
    "climate": {
@@ -5367,20 +5362,20 @@
    "climate_end": "2026-10",
    "current": {
     "wind_dir_compass": {
-     "value": "East",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "Southeast",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 9,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 5,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 15,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 11,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_dir_deg": {
-     "value": 89,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 111,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -5519,20 +5514,20 @@
    "climate_end": "2026-10",
    "current": {
     "wind_dir_compass": {
-     "value": "Southeast",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "Northeast",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 8,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 12,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 10,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 15,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_dir_deg": {
-     "value": 137,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 48,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -5674,19 +5669,19 @@
    "current": {
     "wind_dir_compass": {
      "value": "Southeast",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 12,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 22,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 16,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 26,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_dir_deg": {
-     "value": 116,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 137,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {
@@ -6392,7 +6387,7 @@
    "current": {
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "N12",
     "rainfall_name_tc": "水邊圍"
@@ -6416,7 +6411,7 @@
    "current": {
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF005",
     "rainfall_name_tc": "大埔墟"
@@ -6439,8 +6434,8 @@
    "coord_source": "https://portal.csdi.gov.hk/server/services/common/hko_rcd_1666097185091_14408/MapServer/WFSServer?service=wfs&request=GetFeature&typenames=csdi:hourlyRainfall&outputFormat=geojson",
    "current": {
     "rainfall_past_hour_mm": {
-     "value": 2,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "value": 0,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "RF021",
     "rainfall_name_tc": "長青"
@@ -6464,7 +6459,7 @@
    "current": {
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "K02",
     "rainfall_name_tc": "廣播道"
@@ -6488,7 +6483,7 @@
    "current": {
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "K09",
     "rainfall_name_tc": "新蒲崗"
@@ -6512,7 +6507,7 @@
    "current": {
     "rainfall_past_hour_mm": {
      "value": 0,
-     "time_hkt": "2026-12-08 00:45 HKT"
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "rainfall_station_id": "H17",
     "rainfall_name_tc": "馬己仙峽"
@@ -6535,8 +6530,8 @@
    "lon": 114.225833,
    "current": {
     "visibility": {
-     "value": "27 km",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "40 km",
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {},
@@ -6558,20 +6553,20 @@
    "lon": 114.21429,
    "current": {
     "wind_dir_compass": {
-     "value": "East",
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": "Variable",
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_speed_kmh": {
-     "value": 5,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 2,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_gust_kmh": {
-     "value": 10,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 6,
+     "time_hkt": "2026-12-08 16:00 HKT"
     },
     "wind_dir_deg": {
-     "value": 68,
-     "time_hkt": "2026-12-08 01:00 HKT"
+     "value": 88,
+     "time_hkt": "2026-12-08 16:10 HKT"
     }
    },
    "climate": {},
