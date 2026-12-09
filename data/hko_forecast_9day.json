@@ -1,24 +1,24 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-09T11:30:00+08:00",
- "generalSituation_en": "A fresh to strong northeast monsoon and upper-air disturbances will bring cloudy and rainy weather to the coast of southern China in the next couple of days. Rain will be heavy at times. It will become appreciably cooler over the region. An easterly airstream will affect the coast of Guangdong over the weekend. It will be windy over the region. Under the influence of another surge of the northeast monsoon and its replenishment, it is expected to be mainly cloudy, and cool in the morning and at night over the region early to midweek next week.",
- "generalSituation_tc": "清勁至強風程度的東北季候風及高空擾動會在未來一兩日為華南沿岸帶來多雲有雨的天氣，該區雨勢有時頗大，天氣顯著轉涼。而一股偏東氣流會在週末期間影響廣東沿岸，該區風勢頗大。預料受另一股東北季候風及其補充影響，下週初至中期該區大致多雲，早晚清涼。",
- "retrieved_hkt": "2026-12-09 15:44 HKT",
+ "updateTime": "2026-12-10T01:45:00+08:00",
+ "generalSituation_en": "A fresh to strong northeast monsoon and upper-air disturbances will bring cloudy and rainy weather to the coast of southern China today and tomorrow. Rain will be heavy at times. It will become appreciably cooler over the region. An easterly airstream will affect the coast of Guangdong over the weekend. It will be windy over the region. Under the influence of another surge of the northeast monsoon and its replenishment, it is expected to be mainly cloudy, and cool in the morning and at night over the region early to midweek next week.",
+ "generalSituation_tc": "清勁至強風程度的東北季候風及高空擾動會在今明兩日為華南沿岸帶來多雲有雨的天氣，該區雨勢有時頗大，天氣顯著轉涼。而一股偏東氣流會在週末期間影響廣東沿岸，該區風勢頗大。預料受另一股東北季候風及其補充影響，下週初至中期該區大致多雲，早晚清涼。",
+ "retrieved_hkt": "2026-12-10 07:30 HKT",
  "days": [
   {
    "forecast_date": "2026-12-10",
    "weekday_en": "Thursday",
    "weekday_tc": "星期四",
-   "forecast_min_temp_c": 16,
+   "forecast_min_temp_c": 17,
    "forecast_max_temp_c": 21,
-   "forecast_min_rh_pct": 80,
+   "forecast_min_rh_pct": 75,
    "forecast_max_rh_pct": 95,
    "PSR": "Medium",
-   "forecast_weather_en": "Becoming appreciably cooler. Cloudy with a few rain patches. Rain will be more frequent at night.",
-   "forecast_weather_tc": "天氣顯著轉涼。多雲，有幾陣雨，晚上雨勢較為頻密。",
-   "forecast_wind_en": "North to northeast force 4 to 5, occasionally force 6 on high ground.",
-   "forecast_wind_tc": "北至東北風4至5級，高地間中6級。"
+   "forecast_weather_en": "Becoming appreciably cooler. Mainly cloudy with a few rain patches. Rain will be more frequent at night.",
+   "forecast_weather_tc": "天氣顯著轉涼。大致多雲，有幾陣雨，晚上雨勢較為頻密。",
+   "forecast_wind_en": "North to northeast force 4 to 5.",
+   "forecast_wind_tc": "北至東北風4至5級。"
   },
   {
    "forecast_date": "2026-12-11",
@@ -29,8 +29,8 @@
    "forecast_min_rh_pct": 80,
    "forecast_max_rh_pct": 95,
    "PSR": "High",
-   "forecast_weather_en": "It will be cool. Cloudy with rain. Rain will be heavier in some areas at first.",
-   "forecast_weather_tc": "天氣清涼。多雲有雨，初時部分地區雨勢較大。",
+   "forecast_weather_en": "It will be cool. Cloudy with rain. Rain will be heavier in some areas.",
+   "forecast_weather_tc": "天氣清涼。多雲有雨，部分地區雨勢較大。",
    "forecast_wind_en": "Northeast force 4 to 5, occasionally force 6 offshore and on high ground later.",
    "forecast_wind_tc": "東北風4至5級，稍後離岸及高地間中6級。"
   },
@@ -99,8 +99,8 @@
    "forecast_min_rh_pct": 70,
    "forecast_max_rh_pct": 85,
    "PSR": "Low",
-   "forecast_weather_en": "Mainly cloudy. Cool with one or two light rain patches in the morning and at night.",
-   "forecast_weather_tc": "大致多雲。早晚清涼及有一兩陣微雨。",
+   "forecast_weather_en": "Mainly cloudy. Cool with one or two rain patches in the morning and at night.",
+   "forecast_weather_tc": "大致多雲。早晚清涼及有一兩陣雨。",
    "forecast_wind_en": "Northeast force 4 to 5.",
    "forecast_wind_tc": "東北風4至5級。"
   },
@@ -113,8 +113,8 @@
    "forecast_min_rh_pct": 70,
    "forecast_max_rh_pct": 85,
    "PSR": "Low",
-   "forecast_weather_en": "Mainly cloudy. Cool with one or two light rain patches in the morning and at night.",
-   "forecast_weather_tc": "大致多雲。早晚清涼及有一兩陣微雨。",
+   "forecast_weather_en": "Mainly cloudy. Cool with one or two rain patches in the morning and at night.",
+   "forecast_weather_tc": "大致多雲。早晚清涼及有一兩陣雨。",
    "forecast_wind_en": "Northeast force 4, occasionally force 5.",
    "forecast_wind_tc": "東北風4級，間中5級。"
   },
