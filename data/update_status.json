@@ -1,255 +1,255 @@
 {
- "run_started_hkt": "2026-12-11 00:56 HKT",
+ "run_started_hkt": "2026-12-11 20:06 HKT",
  "products": {
   "daily_element_2025": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/individual_day/daily_2025.xml",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": ""
   },
   "daily_element_2026": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/individual_day/daily_2026.xml",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": ""
   },
   "daily_extract_202612": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/dailyExtract/dailyExtract_202612.xml",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": ""
   },
   "daily_extract_202611": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/dailyExtract/dailyExtract_202611.xml",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": ""
   },
   "monthly_extract": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/monthlyExtract/monthlyExtract.xml",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": "1715 months"
   },
   "yearly_extract": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/yearlyExtract/yearlyExtract.xml",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": "135 years"
   },
   "forecast_9day": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
-   "detail": "issued 2026-12-11 00:10 HKT"
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
+   "detail": "issued 2026-12-11 16:30 HKT"
   },
   "current_weather_report": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=en",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
-   "detail": "issued 2026-12-11 00:30 HKT"
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
+   "detail": "issued 2026-12-11 20:02 HKT"
   },
   "warning_summary": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=en",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": ""
   },
   "month_forecast_en": {
    "ok": true,
    "url": "https://www.hko.gov.hk/en/wxinfo/month/month.htm",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": "period December 2026"
   },
   "month_forecast_tc": {
    "ok": true,
    "url": "https://www.hko.gov.hk/tc/wxinfo/month/month.htm",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": "period 2026年12月"
   },
   "season_forecast_en": {
    "ok": true,
    "url": "https://www.hko.gov.hk/en/wxinfo/season/season.htm",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": "period Winter 2026/27 (December 2026-February 2027)"
   },
   "season_forecast_tc": {
    "ok": true,
    "url": "https://www.hko.gov.hk/tc/wxinfo/season/season.htm",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": "period 2026/27年冬季（2026年12月-2027年2月）"
   },
   "annual_outlook_en": {
    "ok": true,
    "url": "https://www.hko.gov.hk/en/wxinfo/season/anlf.htm",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": ""
   },
   "annual_outlook_tc": {
    "ok": true,
    "url": "https://www.hko.gov.hk/tc/wxinfo/season/anlf.htm",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": ""
   },
   "stations_station_information": {
    "ok": true,
    "url": "https://www.hko.gov.hk/en/cis/stn.htm",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": "94 station rows"
   },
   "stations_aws_climate_station_list": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/aws.xml",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": "104 stations"
   },
   "stations_rainfall_station_locations_spatial": {
    "ok": true,
    "url": "https://portal.csdi.gov.hk/server/services/common/hko_rcd_1666097185091_14408/MapServer/WFSServer?service=wfs&request=GetFeature&typenames=csdi:hourlyRainfall&outputFormat=geojson",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": "36 rainfall stations"
   },
   "stations_regional_portal_station_config": {
    "ok": true,
    "url": "https://www.hko.gov.hk/en/wxinfo/awsgis/files/irwip-station-config-aws.js",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": "Sai Wan Ho, Hong Kong Sea School"
   },
   "stations_regional_temperature": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_1min_temperature.csv",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:06 HKT",
    "detail": "39 stations"
   },
   "stations_regional_humidity": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_1min_humidity.csv",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:07 HKT",
    "detail": "26 stations"
   },
   "stations_regional_wind_10min": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind.csv",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:07 HKT",
    "detail": "30 stations"
   },
   "stations_regional_pressure": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_1min_pressure.csv",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:07 HKT",
    "detail": "12 stations"
   },
   "stations_regional_max_min_since_midnight": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_since_midnight_maxmin.csv",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:07 HKT",
    "detail": "39 stations"
   },
   "stations_regional_visibility": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_visibility.csv",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:07 HKT",
    "detail": "4 stations"
   },
   "stations_regional_solar_radiation": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_1min_solar.csv",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:07 HKT",
    "detail": "2 stations"
   },
   "stations_aws_latest_readings": {
    "ok": true,
    "url": "https://www.hko.gov.hk/wxinfo/awsgis/latestReadings_AWS1_v2.txt",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
+   "retrieved_hkt": "2026-12-11 20:07 HKT",
    "detail": "53 stations; codes not on map: ZCP"
   },
   "stations_rainfall_past_hour_stations": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/opendata/hourlyRainfall.php?lang=en",
-   "retrieved_hkt": "2026-12-11 00:57 HKT",
-   "detail": "36 stations, observation 2026-12-11 00:30 HKT"
+   "retrieved_hkt": "2026-12-11 20:07 HKT",
+   "detail": "36 stations, observation 2026-12-11 19:45 HKT"
   },
   "stations_climate_series": {
    "ok": true,
    "url": "https://www.hko.gov.hk/cis/aws/individual_day/daily_<STN>_<YYYY>.xml",
-   "retrieved_hkt": "2026-12-11 00:58 HKT",
+   "retrieved_hkt": "2026-12-11 20:08 HKT",
    "detail": "79 station climate files"
   },
   "obs_current_report_rhrread": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=en",
-   "retrieved_hkt": "2026-12-11 00:58 HKT",
+   "retrieved_hkt": "2026-12-11 20:08 HKT",
    "detail": ""
   },
   "obs_local_forecast_flw": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=flw&lang=en",
-   "retrieved_hkt": "2026-12-11 00:58 HKT",
+   "retrieved_hkt": "2026-12-11 20:08 HKT",
    "detail": ""
   },
   "obs_warning_summary_warnsum": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=en",
-   "retrieved_hkt": "2026-12-11 00:58 HKT",
+   "retrieved_hkt": "2026-12-11 20:08 HKT",
    "detail": ""
   },
   "obs_warning_info": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warningInfo&lang=en",
-   "retrieved_hkt": "2026-12-11 00:58 HKT",
+   "retrieved_hkt": "2026-12-11 20:08 HKT",
    "detail": ""
   },
   "obs_special_tips_swt": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=swt&lang=en",
-   "retrieved_hkt": "2026-12-11 00:58 HKT",
+   "retrieved_hkt": "2026-12-11 20:08 HKT",
    "detail": ""
   },
   "obs_visibility_ltmv": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/opendata/opendata.php?dataType=LTMV&lang=en&rformat=json",
-   "retrieved_hkt": "2026-12-11 00:58 HKT",
+   "retrieved_hkt": "2026-12-11 20:08 HKT",
    "detail": "4 rows"
   },
   "obs_lightning_lhl": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/opendata/opendata.php?dataType=LHL&lang=en&rformat=json",
-   "retrieved_hkt": "2026-12-11 00:58 HKT",
+   "retrieved_hkt": "2026-12-11 20:08 HKT",
    "detail": "6 rows"
   },
   "obs_yesterday_ryes": {
    "ok": true,
-   "url": "https://data.weather.gov.hk/weatherAPI/opendata/opendata.php?dataType=RYES&station=KP&lang=en&date=20261209",
-   "retrieved_hkt": "2026-12-11 00:59 HKT",
-   "detail": "date 20261209, 34 stations"
+   "url": "https://data.weather.gov.hk/weatherAPI/opendata/opendata.php?dataType=RYES&station=KP&lang=en&date=20261210",
+   "retrieved_hkt": "2026-12-11 20:09 HKT",
+   "detail": "date 20261210, 34 stations"
   },
   "obs_heat_index_hkhi": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/recent10_10min_hkhi.csv",
-   "retrieved_hkt": "2026-12-11 00:59 HKT",
-   "detail": "latest 2026-12-11 00:50 HKT, 10 stations"
+   "retrieved_hkt": "2026-12-11 20:09 HKT",
+   "detail": "latest 2026-12-11 20:00 HKT, 10 stations"
   },
   "obs_wbgt": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/recent10_60min_wbgt.csv",
-   "retrieved_hkt": "2026-12-11 00:59 HKT",
-   "detail": "latest 2026-12-11 00:50 HKT, 10 stations"
+   "retrieved_hkt": "2026-12-11 20:09 HKT",
+   "detail": "latest 2026-12-11 20:00 HKT, 10 stations"
   },
   "obs_tides": {
    "ok": true,
    "url": "https://data.weather.gov.hk/weatherAPI/opendata/opendata.php?dataType=HHOT&rformat=json&station={station}&year={year}",
-   "retrieved_hkt": "2026-12-11 00:59 HKT",
+   "retrieved_hkt": "2026-12-11 20:10 HKT",
    "detail": "14 stations, months 2026-12, 2027-01"
   },
   "obs_radar": {
    "ok": true,
    "url": "https://www.hko.gov.hk/wxinfo/radars/temp_json/nradar_img.json",
-   "retrieved_hkt": "2026-12-11 00:59 HKT",
-   "detail": "latest frame 2026-12-11 00:48 HKT"
+   "retrieved_hkt": "2026-12-11 20:10 HKT",
+   "detail": "latest frame 2026-12-11 20:00 HKT"
   }
  },
  "errors": [],
  "daily_rows_changed": 0,
- "run_finished_hkt": "2026-12-11 00:59 HKT",
+ "run_finished_hkt": "2026-12-11 20:10 HKT",
  "observed_through": "2026-12-03"
 }
