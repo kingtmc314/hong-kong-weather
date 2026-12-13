@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-12T11:30:00+08:00",
- "generalSituation_en": "Upper-air disturbances will bring a few showers to Guangdong tomorrow. Showers will be heavier in some areas with chance of thunderstorms. The northeast monsoon will reach southern China later tomorrow. The weather will improve slightly and it will be cooler over the region early next week. Under the persistent influence of the monsoon, it will be mainly cloudy, and cool in the morning and at night over the coast of Guangdong in the middle and latter parts of next week. An intense replenishment of the monsoon is expected to affect southern China over next weekend. Temperatures will fall appreciably over the region.",
- "generalSituation_tc": "高空擾動會在明日為廣東帶來幾陣驟雨，部分地區雨勢較大及可能有雷暴。東北季候風會在明日稍後抵達華南，下週初該區天色稍為好轉，天氣較涼。受季候風持續影響，下週中後期廣東沿岸大致多雲，早晚清涼。預料一股強烈季候風補充會在下週末期間影響華南，該區氣溫顯著下降。",
- "retrieved_hkt": "2026-12-12 15:07 HKT",
+ "updateTime": "2026-12-13T08:00:00+08:00",
+ "generalSituation_en": "Upper-air disturbances will bring showers to Guangdong today. Showers will be heavier in some areas with chance of thunderstorms. The northeast monsoon will reach southern China later today. The weather will improve slightly and it will be cooler over the region early this week. Under the persistent influence of the monsoon, it will be mainly cloudy, and cool in the morning and at night over the coast of Guangdong in the middle and latter parts of this week. An intense replenishment of the monsoon is expected to affect southern China over the weekend. Temperatures will fall appreciably over the region.",
+ "generalSituation_tc": "高空擾動會在今日為廣東帶來驟雨，部分地區雨勢較大及可能有雷暴。東北季候風會在今日稍後抵達華南，本週初該區天色稍為好轉，天氣較涼。受季候風持續影響，本週中後期廣東沿岸大致多雲，早晚清涼。預料一股強烈季候風補充會在週末期間影響華南，該區氣溫顯著下降。",
+ "retrieved_hkt": "2026-12-13 08:13 HKT",
  "days": [
   {
    "forecast_date": "2026-12-13",
@@ -14,11 +14,11 @@
    "forecast_max_temp_c": 24,
    "forecast_min_rh_pct": 80,
    "forecast_max_rh_pct": 95,
-   "PSR": "Medium",
-   "forecast_weather_en": "Mainly cloudy with a few showers. Showers will be heavier in some areas with chance of thunderstorms at first. Visibility relatively low. Temperatures will fall at night.",
-   "forecast_weather_tc": "大致多雲，有幾陣驟雨，初時部分地區雨勢較大及可能有雷暴。能見度較低。晚上氣溫下降。",
-   "forecast_wind_en": "East force 4 to 5, occasionally force 6 offshore and on high ground at first. Becoming north force 4 later.",
-   "forecast_wind_tc": "東風4至5級，初時離岸及高地間中6級。稍後漸轉北風4級。"
+   "PSR": "Medium High",
+   "forecast_weather_en": "Mainly cloudy with occasional showers. Showers will be heavier in some areas with chance of thunderstorms during the day. Temperatures will fall at night.",
+   "forecast_weather_tc": "大致多雲，間中有驟雨。日間部分地區雨勢較大及可能有雷暴。晚上氣溫下降。",
+   "forecast_wind_en": "East force 4 to 5, occasionally force 6 offshore and up to force 7 on high ground at first. Becoming north force 4 later.",
+   "forecast_wind_tc": "東風4至5級，初時離岸間中6級，高地達7級。稍後漸轉北風4級。"
   },
   {
    "forecast_date": "2026-12-14",
@@ -98,7 +98,7 @@
    "forecast_max_temp_c": 21,
    "forecast_min_rh_pct": 70,
    "forecast_max_rh_pct": 85,
-   "PSR": "Medium Low",
+   "PSR": "Medium",
    "forecast_weather_en": "Cloudy with a few rain patches. Temperatures will fall progressively.",
    "forecast_weather_tc": "多雲，有幾陣雨。氣溫逐步下降。",
    "forecast_wind_en": "North to northeast force 4 to 5.",
