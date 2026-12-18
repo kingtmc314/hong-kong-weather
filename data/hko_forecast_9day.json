@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-18T00:50:00+08:00",
+ "updateTime": "2026-12-18T07:50:00+08:00",
  "generalSituation_en": "The northeast monsoon will continue to affect the coast of Guangdong today. Meanwhile, a broad band of clouds will bring a few rain patches to the region. A cold front is expected to move across the coast of southern China on Saturday. Temperatures will fall appreciably with rain over the region. Under the influence of the associated intense winter monsoon, it will be cold, fine and dry over southern China early next week. With the monsoon moderating slightly, temperatures will rise over Guangdong midweek next week, but it will still be rather cool in the morning. Under the persistent influence of the northeast monsoon, it will still be cool in the morning and at night over the region in the latter part of next week.",
  "generalSituation_tc": "東北季候風會在今日繼續影響廣東沿岸，同時一道廣闊雲帶會為該區帶來幾陣雨。預料一道冷鋒會在星期六橫過華南沿岸，該區氣溫顯著下降及有雨。受隨後的強烈冬季季候風影響，下週初華南寒冷、天晴及乾燥。隨著季候風稍為緩和，下週中期廣東氣溫回升，但早上仍然相當清涼。受東北季候風持續影響，下週後期該區早晚仍然清涼。",
- "retrieved_hkt": "2026-12-18 03:06 HKT",
+ "retrieved_hkt": "2026-12-18 10:27 HKT",
  "days": [
   {
    "forecast_date": "2026-12-18",
@@ -15,8 +15,8 @@
    "forecast_min_rh_pct": 80,
    "forecast_max_rh_pct": 95,
    "PSR": "Medium",
-   "forecast_weather_en": "Mainly cloudy with a few rain patches. Rain will be more frequent in some areas at first.",
-   "forecast_weather_tc": "大致多雲，有幾陣雨，初時部分地區雨勢較為頻密。",
+   "forecast_weather_en": "Cloudy with a few rain patches.",
+   "forecast_weather_tc": "多雲，有幾陣雨。",
    "forecast_wind_en": "East to northeast force 4 to 5, occasionally force 6 offshore and on high ground at first.",
    "forecast_wind_tc": "東至東北風4至5級，初時離岸及高地間中6級。"
   },
