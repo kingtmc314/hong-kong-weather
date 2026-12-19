@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-19T11:30:00+08:00",
- "generalSituation_en": "Under the influence of an intense winter monsoon associated with a cold front, temperatures will fall appreciably over the coast of southern China. The weather will be mainly fine and dry over the region in the next couple of days. It will be cold in the morning and at night, and very cold over inland areas. With the monsoon moderating slightly, temperatures over Guangdong will rise slightly midweek next week. A dry replenishment of the northeast monsoon is expected to affect southern China in the latter part of next week. Temperatures will fall again and the weather will be rather cool in the morning and at night over the region.",
- "generalSituation_tc": "受冷鋒相關的強烈冬季季候風影響，華南沿岸氣溫顯著下降，未來一兩日該區大致晴朗及乾燥，早晚寒冷，內陸地區嚴寒。隨著季候風稍為緩和，下週中期廣東氣溫略為回升。預料一股乾燥的東北季候風補充會在下週後期影響華南，該區氣溫再度下降，早晚相當清涼。",
- "retrieved_hkt": "2026-12-19 16:10 HKT",
+ "updateTime": "2026-12-19T16:30:00+08:00",
+ "generalSituation_en": "Under the influence of an intense winter monsoon, temperatures will fall appreciably over the coast of southern China. The weather will be mainly fine and dry over the region in the next couple of days. It will be cold in the morning and at night, and very cold over inland areas. With the monsoon moderating slightly, temperatures over Guangdong will rise slightly midweek next week. A dry replenishment of the northeast monsoon is expected to affect southern China in the latter part of next week. Temperatures will fall again and it will be rather cool in the morning and at night over the region.",
+ "generalSituation_tc": "受強烈冬季季候風影響，華南沿岸氣溫顯著下降，未來一兩日該區大致晴朗及乾燥，早晚寒冷，內陸地區嚴寒。隨著季候風稍為緩和，下週中期廣東氣溫略為回升。預料一股乾燥的東北季候風補充會在下週後期影響華南，該區氣溫再度下降，早晚相當清涼。",
+ "retrieved_hkt": "2026-12-19 22:17 HKT",
  "days": [
   {
    "forecast_date": "2026-12-20",
@@ -15,10 +15,10 @@
    "forecast_min_rh_pct": 55,
    "forecast_max_rh_pct": 90,
    "PSR": "Low",
-   "forecast_weather_en": "Cold in the morning and at night. Cloudy periods and one or two rain patches at first. Becoming fine and dry during the day.",
-   "forecast_weather_tc": "早晚寒冷。初時部分時間多雲及有一兩陣雨。日間漸轉天晴乾燥。",
-   "forecast_wind_en": "North force 5, force 6 offshore, occasionally force 8 on high ground at first.",
-   "forecast_wind_tc": "北風5級，離岸6級，初時高地間中8級。"
+   "forecast_weather_en": "Cold in the morning and at night. Cloudy with a few rain patches in the morning. Becoming fine and dry during the day.",
+   "forecast_weather_tc": "早晚寒冷。早上多雲及有幾陣雨。日間漸轉天晴乾燥。",
+   "forecast_wind_en": "North force 5, force 6 offshore, up to force 8 on high ground at first.",
+   "forecast_wind_tc": "北風5級，離岸6級，初時高地達8級。"
   },
   {
    "forecast_date": "2026-12-21",
@@ -59,14 +59,14 @@
    "PSR": "Low",
    "forecast_weather_en": "Mainly cloudy. Sunny periods during the day.",
    "forecast_weather_tc": "大致多雲。日間部分時間有陽光。",
-   "forecast_wind_en": "East to northeast force 4 to 5.",
-   "forecast_wind_tc": "東至東北風4至5級。"
+   "forecast_wind_en": "East to northeast force 4, force 5 at first.",
+   "forecast_wind_tc": "東至東北風4級，初時5級。"
   },
   {
    "forecast_date": "2026-12-24",
    "weekday_en": "Thursday",
    "weekday_tc": "星期四",
-   "forecast_min_temp_c": 18,
+   "forecast_min_temp_c": 19,
    "forecast_max_temp_c": 23,
    "forecast_min_rh_pct": 65,
    "forecast_max_rh_pct": 85,
