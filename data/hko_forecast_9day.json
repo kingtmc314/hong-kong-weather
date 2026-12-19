@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-19T00:00:00+08:00",
- "generalSituation_en": "A cold front will move across the coast of southern China today. There will be rain over the region. Temperatures will fall appreciably during the day. The associated intense winter monsoon will bring mainly fine and dry weather to southern China in the next couple of days. It will be cold in the morning and at night over the region, and very cold over inland areas. With the monsoon moderating slightly, temperatures will rise slightly over Guangdong midweek next week. Under the persistent influence of the northeast monsoon, it will still be cool over the region in the latter part of next week.",
- "generalSituation_tc": "一道冷鋒會在今日橫過華南沿岸，該區有雨，日間氣溫顯著下降。隨後的強烈冬季季候風會在未來一兩日為華南帶來大致晴朗及乾燥的天氣，該區早晚寒冷，內陸地區嚴寒。隨著季候風稍為緩和，下週中期廣東氣溫略為回升。受東北季候風持續影響，下週後期該區仍然清涼。",
- "retrieved_hkt": "2026-12-19 02:59 HKT",
+ "updateTime": "2026-12-19T09:50:00+08:00",
+ "generalSituation_en": "A cold front is moving across the coast of Guangdong. There will be rain over the region today. Temperatures will fall appreciably during the day. The associated intense winter monsoon will bring mainly fine and dry weather to southern China in the next couple of days. It will be cold in the morning and at night over the region, and very cold over inland areas. With the monsoon moderating slightly, temperatures will rise slightly over Guangdong midweek next week. Under the persistent influence of the northeast monsoon, it will still be cool over the region in the latter part of next week.",
+ "generalSituation_tc": "一道冷鋒正橫過廣東沿岸，今日該區有雨，日間氣溫顯著下降。隨後的強烈冬季季候風會在未來一兩日為華南帶來大致晴朗及乾燥的天氣，該區早晚寒冷，內陸地區嚴寒。隨著季候風稍為緩和，下週中期廣東氣溫略為回升。受東北季候風持續影響，下週後期該區仍然清涼。",
+ "retrieved_hkt": "2026-12-19 10:17 HKT",
  "days": [
   {
    "forecast_date": "2026-12-19",
