@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-21T16:30:00+08:00",
- "generalSituation_en": "Under the influence of the winter monsoon, the weather will still be generally cold over Guangdong tomorrow morning. With the monsoon moderating slightly, temperatures will rise and the weather will be mild over the region in the following couple of days. A cold front is expected to move across the coast of southern China on Christmas Day. Winds will strengthen from the north and temperatures will fall gradually over the region. Another surge of winter monsoon associated with the cold front will bring generally fine and dry weather to the coast of Guangdong over the weekend. It will be cold in the morning and at night over the region.",
- "generalSituation_tc": "受冬季季候風影響，明早廣東仍然普遍寒冷。隨著季候風稍為緩和，隨後一兩日該區氣溫回升，天氣和暖。預料一道冷鋒會在聖誕節橫過華南沿岸，該區北風增強，氣溫逐漸下降。與其相關的另一股冬季季候風會在週末期間為廣東沿岸帶來普遍晴朗及乾燥的天氣，該區早晚寒冷。",
- "retrieved_hkt": "2026-12-21 17:13 HKT",
+ "updateTime": "2026-12-22T00:00:00+08:00",
+ "generalSituation_en": "Under the influence of the winter monsoon, the weather will still be generally cold over Guangdong in the morning. With the monsoon moderating slightly, temperatures will rise and the weather will be mild over the region in the next couple of days. A cold front is expected to move across the coast of southern China on Christmas Day. Winds will strengthen from the north and temperatures will fall gradually over the region. Another surge of winter monsoon associated with the cold front will bring generally fine and dry weather to the coast of Guangdong over the weekend. It will be cold in the morning and at night over the region.",
+ "generalSituation_tc": "受冬季季候風影響，今早廣東仍然普遍寒冷。隨著季候風稍為緩和，未來一兩日該區氣溫回升，天氣和暖。預料一道冷鋒會在聖誕節橫過華南沿岸，該區北風增強，氣溫逐漸下降。與其相關的另一股冬季季候風會在週末期間為廣東沿岸帶來普遍晴朗及乾燥的天氣，該區早晚寒冷。",
+ "retrieved_hkt": "2026-12-22 04:17 HKT",
  "days": [
   {
    "forecast_date": "2026-12-22",
@@ -15,8 +15,8 @@
    "forecast_min_rh_pct": 60,
    "forecast_max_rh_pct": 80,
    "PSR": "Low",
-   "forecast_weather_en": "Becoming cloudy. Sunny intervals during the day.",
-   "forecast_weather_tc": "漸轉多雲。日間短暫時間有陽光。",
+   "forecast_weather_en": "Mainly cloudy. Sunny intervals during the day.",
+   "forecast_weather_tc": "大致多雲。日間短暫時間有陽光。",
    "forecast_wind_en": "Northeast force 4 to 5, occasionally force 6 offshore and on high ground at first.",
    "forecast_wind_tc": "東北風4至5級，初時離岸及高地間中6級。"
   },
