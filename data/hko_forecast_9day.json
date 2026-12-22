@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-22T16:30:00+08:00",
- "generalSituation_en": "Under the influence of an easterly airstream, temperatures will rise over Guangdong in the next couple of days. A cold front is expected to move across the coast of southern China on Christmas Day. Winds will strengthen from the north and temperatures will fall appreciably over the region. The associated intense winter monsoon will bring cold weather to Guangdong over the weekend. It will be very cold over inland areas, and generally fine and dry over the coastal areas.",
- "generalSituation_tc": "受一股偏東氣流影響，未來一兩日廣東氣溫回升。預料一道冷鋒會在聖誕節橫過華南沿岸，該區北風增強，氣溫顯著下降。與其相關的強烈冬季季候風會在週末期間為廣東帶來寒冷的天氣，內陸地區嚴寒，沿岸地區普遍晴朗及乾燥。",
- "retrieved_hkt": "2026-12-22 20:46 HKT",
+ "updateTime": "2026-12-23T00:00:00+08:00",
+ "generalSituation_en": "Under the influence of an easterly airstream, temperatures will rise over Guangdong today and tomorrow. A cold front is expected to move across the coast of southern China on Christmas Day. Winds will strengthen from the north and temperatures will fall appreciably over the region. The associated intense winter monsoon will bring cold weather to Guangdong over the weekend. It will be very cold over inland areas, and generally fine and dry over the coastal areas.",
+ "generalSituation_tc": "受一股偏東氣流影響，今明兩日廣東氣溫回升。預料一道冷鋒會在聖誕節橫過華南沿岸，該區北風增強，氣溫顯著下降。與其相關的強烈冬季季候風會在週末期間為廣東帶來寒冷的天氣，內陸地區嚴寒，沿岸地區普遍晴朗及乾燥。",
+ "retrieved_hkt": "2026-12-23 04:27 HKT",
  "days": [
   {
    "forecast_date": "2026-12-23",
@@ -17,8 +17,8 @@
    "PSR": "Low",
    "forecast_weather_en": "Mainly cloudy. Sunny periods during the day.",
    "forecast_weather_tc": "大致多雲，日間部分時間有陽光。",
-   "forecast_wind_en": "East to northeast force 4, force 5 at first.",
-   "forecast_wind_tc": "東至東北風4級，初時5級。"
+   "forecast_wind_en": "East to northeast force 4, force 5 at first, occasionally force 6 offshore and on high ground.",
+   "forecast_wind_tc": "東至東北風4級，初時5級，離岸及高地間中6級。"
   },
   {
    "forecast_date": "2026-12-24",
