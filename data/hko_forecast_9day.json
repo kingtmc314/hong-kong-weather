@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-23T19:50:00+08:00",
- "generalSituation_en": "Under the influence of the easterly airstream, it will be warm during the day over the coast of Guangdong tomorrow. A cold front will move across the coast of southern China at first on Christmas Day, winds will strengthen from the north afterwards and temperatures will fall appreciably over the region. The associated intense winter monsoon will bring cold weather to Guangdong during the weekend to early next week. It will be very cold over inland areas, and generally fine and dry over the coastal areas. With the monsoon moderating, temperatures will rise over southern China midweek next week.",
- "generalSituation_tc": "受偏東氣流影響，明日廣東沿岸日間溫暖。而一道冷鋒會在聖誕節初時橫過華南沿岸，隨後該區北風增強，氣溫顯著下降。與其相關的強烈冬季季候風會在週末至下週初為廣東帶來寒冷的天氣，內陸地區嚴寒，沿岸地區普遍晴朗及乾燥。隨著季候風緩和，下週中期華南氣溫回升。",
- "retrieved_hkt": "2026-12-23 20:25 HKT",
+ "updateTime": "2026-12-24T01:50:00+08:00",
+ "generalSituation_en": "Under the influence of the easterly airstream, it will be warm during the day over the coast of Guangdong today. A cold front will move across the coast of southern China at first on Christmas Day, winds will strengthen from the north afterwards and temperatures will fall appreciably over the region. The associated intense winter monsoon will bring cold weather to Guangdong during the weekend to early next week. It will be very cold over inland areas, and generally fine and dry over the coastal areas. With the monsoon moderating, temperatures will rise over southern China midweek next week.",
+ "generalSituation_tc": "受偏東氣流影響，今日廣東沿岸日間溫暖。而一道冷鋒會在聖誕節初時橫過華南沿岸，隨後該區北風增強，氣溫顯著下降。與其相關的強烈冬季季候風會在週末至下週初為廣東帶來寒冷的天氣，內陸地區嚴寒，沿岸地區普遍晴朗及乾燥。隨著季候風緩和，下週中期華南氣溫回升。",
+ "retrieved_hkt": "2026-12-24 03:59 HKT",
  "days": [
   {
    "forecast_date": "2026-12-24",
@@ -13,10 +13,10 @@
    "forecast_min_temp_c": 19,
    "forecast_max_temp_c": 23,
    "forecast_min_rh_pct": 65,
-   "forecast_max_rh_pct": 85,
+   "forecast_max_rh_pct": 90,
    "PSR": "Low",
-   "forecast_weather_en": "Mainly fine. Cloudy periods in the morning and at night.",
-   "forecast_weather_tc": "大致天晴，早晚部分時間多雲。",
+   "forecast_weather_en": "Cloudy periods in the morning and at night. Mainly fine during the day.",
+   "forecast_weather_tc": "早晚部分時間多雲，日間大致天晴。",
    "forecast_wind_en": "East to northeast force 2 to 3.",
    "forecast_wind_tc": "東至東北風2至3級。"
   },
