@@ -1,25 +1,11 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-26T09:50:00+08:00",
- "generalSituation_en": "Under the influence of an intense winter monsoon, it will be cold in the morning and at night over the coast of Guangdong in the next couple of days. It will be very cold over inland areas. The weather will be windy, generally fine and dry over the region. With the monsoon moderating, temperatures will rise over southern China midweek next week. Another surge of the monsoon is expected to affect southern China in the latter part of next week. Temperatures will fall again over the region.",
- "generalSituation_tc": "受強烈冬季季候風影響，未來一兩日廣東沿岸早晚寒冷，內陸地區嚴寒，該區風勢頗大，天氣普遍晴朗及乾燥。隨著季候風緩和，下週中期華南氣溫回升。預料另一股季候風會在下週後期影響華南，該區氣溫再度下降。",
- "retrieved_hkt": "2026-12-26 11:07 HKT",
+ "updateTime": "2026-12-26T17:25:00+08:00",
+ "generalSituation_en": "Under the persistent influence of an intense winter monsoon, it will be cold in the morning and at night over the coast of Guangdong in the next couple of days. The weather will be very cold over inland areas. It will be generally fine and very dry. With the monsoon moderating, temperatures will rise over southern China midweek next week. It will be cloudier over the region. Another surge of the monsoon is expected to reach southern China next Friday, temperatures will fall again over the region. The weather will be rather cool in the morning and at night over the coast of Guangdong over the weekend. It will be cold over inland areas.",
+ "generalSituation_tc": "受強烈冬季季候風的持續影響，未來一兩日廣東沿岸早晚寒冷，內陸地區嚴寒，天氣普遍晴朗及非常乾燥。隨著季候風緩和，下週中期華南氣溫回升，該區雲量增多。預料另一股季候風會在下星期五抵達華南，該區氣溫再度下降，週末期間廣東沿岸早晚相當清涼，內陸地區寒冷。",
+ "retrieved_hkt": "2026-12-26 19:45 HKT",
  "days": [
-  {
-   "forecast_date": "2026-12-26",
-   "weekday_en": "Saturday",
-   "weekday_tc": "星期六",
-   "forecast_min_temp_c": 11,
-   "forecast_max_temp_c": 14,
-   "forecast_min_rh_pct": 40,
-   "forecast_max_rh_pct": 60,
-   "PSR": "Low",
-   "forecast_weather_en": "Cold in the morning and at night. Mainly cloudy at first. Dry during the day. Becoming fine later.",
-   "forecast_weather_tc": "早晚寒冷。初時大致多雲，日間乾燥，稍後漸轉天晴。",
-   "forecast_wind_en": "North force 5, force 6 to 7 offshore, up to force 8 on high ground at first.",
-   "forecast_wind_tc": "北風5級，離岸6至7級，初時高地達8級。"
-  },
   {
    "forecast_date": "2026-12-27",
    "weekday_en": "Sunday",
@@ -29,10 +15,10 @@
    "forecast_min_rh_pct": 30,
    "forecast_max_rh_pct": 55,
    "PSR": "Low",
-   "forecast_weather_en": "Cold in the morning. Fine. Very dry during the day.",
-   "forecast_weather_tc": "早上寒冷。天晴，日間非常乾燥。",
-   "forecast_wind_en": "North to northeast force 4 to 5, occasionally force 6 offshore and on high ground at first.",
-   "forecast_wind_tc": "北至東北風4至5級，初時離岸及高地間中6級。"
+   "forecast_weather_en": "Cold and becoming fine in the morning. It will be very dry.",
+   "forecast_weather_tc": "早上寒冷，漸轉天晴。天氣非常乾燥。",
+   "forecast_wind_en": "North to northeast force 4 to 5, force 6 offshore and up to force 8 on high ground at first.",
+   "forecast_wind_tc": "北至東北風4至5級，初時離岸6級，高地達8級。"
   },
   {
    "forecast_date": "2026-12-28",
@@ -43,8 +29,8 @@
    "forecast_min_rh_pct": 50,
    "forecast_max_rh_pct": 75,
    "PSR": "Low",
-   "forecast_weather_en": "Fine and cold at first. Dry during the day. Becoming cloudy later.",
-   "forecast_weather_tc": "初時天晴，天氣寒冷。日間乾燥。稍後漸轉多雲。",
+   "forecast_weather_en": "Fine, cold and dry at first. Becoming cloudy during the day.",
+   "forecast_weather_tc": "初時天晴，天氣寒冷及乾燥。日間漸轉多雲。",
    "forecast_wind_en": "Northeast force 4.",
    "forecast_wind_tc": "東北風4級。"
   },
@@ -59,8 +45,8 @@
    "PSR": "Low",
    "forecast_weather_en": "Mainly cloudy. One or two light rain patches in the morning and at night. Bright periods during the day.",
    "forecast_weather_tc": "大致多雲。早晚有一兩陣微雨，日間部分時間天色明朗。",
-   "forecast_wind_en": "East to northeast force 4.",
-   "forecast_wind_tc": "東至東北風4級。"
+   "forecast_wind_en": "Northeast force 4.",
+   "forecast_wind_tc": "東北風4級。"
   },
   {
    "forecast_date": "2026-12-30",
@@ -73,22 +59,22 @@
    "PSR": "Low",
    "forecast_weather_en": "Mainly cloudy. One or two light rain patches in the morning and at night. Sunny intervals during the day.",
    "forecast_weather_tc": "大致多雲。早晚有一兩陣微雨，日間短暫時間有陽光。",
-   "forecast_wind_en": "East force 3 to 4.",
-   "forecast_wind_tc": "東風3至4級。"
+   "forecast_wind_en": "East to northeast force 3 to 4.",
+   "forecast_wind_tc": "東至東北風3至4級。"
   },
   {
    "forecast_date": "2026-12-31",
    "weekday_en": "Thursday",
    "weekday_tc": "星期四",
-   "forecast_min_temp_c": 18,
+   "forecast_min_temp_c": 19,
    "forecast_max_temp_c": 23,
    "forecast_min_rh_pct": 65,
    "forecast_max_rh_pct": 90,
    "PSR": "Low",
-   "forecast_weather_en": "Sunny intervals. One or two light rain patches at first. Warm during the day. Temperatures will fall at night.",
-   "forecast_weather_tc": "短暫時間有陽光，初時有一兩陣微雨，日間溫暖，晚上氣溫下降。",
-   "forecast_wind_en": "Northeast force 2 to 3, force 4 at night.",
-   "forecast_wind_tc": "東北風2至3級，晚上4級。"
+   "forecast_weather_en": "Mainly cloudy. One or two light rain patches at first. Warm with sunny periods during the day.",
+   "forecast_weather_tc": "大致多雲，初時有一兩陣微雨。日間部分時間有陽光及溫暖。",
+   "forecast_wind_en": "Northeast force 2 to 3.",
+   "forecast_wind_tc": "東北風2至3級。"
   },
   {
    "forecast_date": "2027-01-01",
@@ -99,8 +85,8 @@
    "forecast_min_rh_pct": 50,
    "forecast_max_rh_pct": 75,
    "PSR": "Low",
-   "forecast_weather_en": "Mainly cloudy. Becoming cool. Dry with sunny periods during the day.",
-   "forecast_weather_tc": "大致多雲。天氣轉涼。日間部分時間有陽光及乾燥。",
+   "forecast_weather_en": "Mainly cloudy. Becoming cool. Dry with sunny intervals during the day.",
+   "forecast_weather_tc": "大致多雲。天氣轉涼。日間短暫時間有陽光及乾燥。",
    "forecast_wind_en": "North to northeast force 4 to 5, occasionally force 6 offshore and on high ground at first.",
    "forecast_wind_tc": "北至東北風4至5級，初時離岸及高地間中6級。"
   },
@@ -122,15 +108,29 @@
    "forecast_date": "2027-01-03",
    "weekday_en": "Sunday",
    "weekday_tc": "星期日",
-   "forecast_min_temp_c": 14,
-   "forecast_max_temp_c": 19,
+   "forecast_min_temp_c": 13,
+   "forecast_max_temp_c": 18,
    "forecast_min_rh_pct": 45,
    "forecast_max_rh_pct": 70,
    "PSR": "Low",
-   "forecast_weather_en": "Dry with sunny periods. Cool in the morning and at night.",
-   "forecast_weather_tc": "部分時間有陽光及乾燥。早晚清涼。",
+   "forecast_weather_en": "Dry with sunny periods. Rather cool in the morning.",
+   "forecast_weather_tc": "部分時間有陽光及乾燥。早上相當清涼。",
    "forecast_wind_en": "North to northeast force 4, occasionally force 5.",
    "forecast_wind_tc": "北至東北風4級，間中5級。"
+  },
+  {
+   "forecast_date": "2027-01-04",
+   "weekday_en": "Monday",
+   "weekday_tc": "星期一",
+   "forecast_min_temp_c": 15,
+   "forecast_max_temp_c": 21,
+   "forecast_min_rh_pct": 55,
+   "forecast_max_rh_pct": 75,
+   "PSR": "Low",
+   "forecast_weather_en": "Mainly fine. Cool in the morning and at night. Dry during the day.",
+   "forecast_weather_tc": "大致天晴。早晚清涼，日間乾燥。",
+   "forecast_wind_en": "Northeast force 4.",
+   "forecast_wind_tc": "東北風4級。"
   }
  ]
 }
