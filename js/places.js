@@ -1017,74 +1017,124 @@
     const axisCol = cssVar("--chart-axis", "#8da0b8");
     const textCol = cssVar("--chart-text", "#475d75");
     const surfCol = cssVar("--surface", "#ffffff");
-    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": tt("cmp_radar_title") });
     const N = LIVE_AXES.length;
     const angle = i => -Math.PI / 2 + (i * 2 * Math.PI) / N;
+    const hiddenColors = new Set();
+    let activeColor = null;
+    let lockedColor = null;
 
-    // Concentric rings
-    [0.25, 0.5, 0.75, 1].forEach(f => {
-      const pts = [];
-      for (let i = 0; i < N; i++) pts.push(`${(cx + Math.cos(angle(i)) * R * f).toFixed(1)},${(cy + Math.sin(angle(i)) * R * f).toFixed(1)}`);
-      el("polygon", { points: pts.join(" "), fill: "none", stroke: f === 1 ? axisCol : gridCol, "stroke-width": f === 1 ? 1.2 : 1 }, svg);
-    });
+    container.classList.add("chart-host");
 
-    // Spokes & labels
-    LIVE_AXES.forEach((ax, i) => {
-      const a = angle(i);
-      const x2 = cx + Math.cos(a) * R, y2 = cy + Math.sin(a) * R;
-      el("line", { x1: cx, y1: cy, x2: x2.toFixed(1), y2: y2.toFixed(1), stroke: gridCol, "stroke-width": 1 }, svg);
-      const lx = cx + Math.cos(a) * (R + 22), ly = cy + Math.sin(a) * (R + 22);
-      const anchor = Math.abs(Math.cos(a)) < 0.2 ? "middle" : (Math.cos(a) > 0 ? "start" : "end");
-      const t1 = el("text", { x: lx.toFixed(1), y: (ly - 2).toFixed(1), "text-anchor": anchor, "font-size": 11.5, "font-weight": 650, fill: textCol }, svg);
-      t1.textContent = tc() ? ax.tc : ax.en;
-      const b = bounds[i];
-      const t2 = el("text", { x: lx.toFixed(1), y: (ly + 11).toFixed(1), "text-anchor": anchor, "font-size": 9.5, fill: axisCol }, svg);
-      t2.textContent = `${fmtVal(b.lo)}–${fmtVal(b.hi)} ${tc() ? ax.unitTc : ax.unitEn}`;
-    });
+    function renderRadar() {
+      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": tt("cmp_radar_title") });
+      const focusCol = lockedColor || activeColor;
 
-    // Station polygons
-    const tip = document.querySelector(".tip");
-    selStns.forEach(item => {
-      const coords = [];
-      const dots = [];
+      // Concentric rings
+      [0.25, 0.5, 0.75, 1].forEach(f => {
+        const pts = [];
+        for (let i = 0; i < N; i++) pts.push(`${(cx + Math.cos(angle(i)) * R * f).toFixed(1)},${(cy + Math.sin(angle(i)) * R * f).toFixed(1)}`);
+        el("polygon", { points: pts.join(" "), fill: "none", stroke: f === 1 ? axisCol : gridCol, "stroke-width": f === 1 ? 1.2 : 1 }, svg);
+      });
+
+      // Spokes & labels
       LIVE_AXES.forEach((ax, i) => {
-        const v = liveNum(item.s, ax.key);
-        const b = bounds[i];
-        const norm = v == null ? 0.08 : Math.max(0.08, Math.min(1, (v - b.lo) / (b.hi - b.lo || 1)));
         const a = angle(i);
-        const px = cx + Math.cos(a) * R * norm, py = cy + Math.sin(a) * R * norm;
-        coords.push(`${px.toFixed(1)},${py.toFixed(1)}`);
-        dots.push({ px, py, ax, v });
+        const x2 = cx + Math.cos(a) * R, y2 = cy + Math.sin(a) * R;
+        el("line", { x1: cx, y1: cy, x2: x2.toFixed(1), y2: y2.toFixed(1), stroke: gridCol, "stroke-width": 1 }, svg);
+        const lx = cx + Math.cos(a) * (R + 22), ly = cy + Math.sin(a) * (R + 22);
+        const anchor = Math.abs(Math.cos(a)) < 0.2 ? "middle" : (Math.cos(a) > 0 ? "start" : "end");
+        const t1 = el("text", { x: lx.toFixed(1), y: (ly - 2).toFixed(1), "text-anchor": anchor, "font-size": 11.5, "font-weight": 650, fill: textCol }, svg);
+        t1.textContent = tc() ? ax.tc : ax.en;
+        const b = bounds[i];
+        const t2 = el("text", { x: lx.toFixed(1), y: (ly + 11).toFixed(1), "text-anchor": anchor, "font-size": 9.5, fill: axisCol }, svg);
+        t2.textContent = `${fmtVal(b.lo)}–${fmtVal(b.hi)} ${tc() ? ax.unitTc : ax.unitEn}`;
       });
-      el("polygon", {
-        points: coords.join(" "),
-        fill: item.color, "fill-opacity": 0.17,
-        stroke: item.color, "stroke-width": 2.2, "stroke-linejoin": "round"
-      }, svg);
-      dots.forEach(d => {
-        const c = el("circle", {
-          cx: d.px.toFixed(1), cy: d.py.toFixed(1),
-          r: d.v == null ? 2.5 : 4.2,
-          fill: d.v == null ? surfCol : item.color,
-          stroke: d.v == null ? item.color : surfCol,
-          "stroke-width": 1.6
-        }, svg);
-        if (tip) {
-          const unit = tc() ? d.ax.unitTc : d.ax.unitEn;
-          const txt = `${name(item.s)} (${item.s.code}) · ${tc() ? d.ax.tc : d.ax.en}: ${d.v == null ? "—" : fmtVal(d.v) + " " + unit}`;
-          c.addEventListener("mousemove", e => {
-            tip.textContent = txt;
-            tip.style.display = "block";
-            tip.style.left = Math.min(e.pageX + 12, window.scrollX + document.documentElement.clientWidth - tip.offsetWidth - 8) + "px";
-            tip.style.top = (e.pageY + 12) + "px";
-          });
-          c.addEventListener("mouseleave", () => { tip.style.display = "none"; });
-        }
-      });
-    });
 
-    container.innerHTML = "";
-    container.appendChild(svg);
+      const tip = document.querySelector(".tip");
+      const showRadarTip = (e, html) => {
+        if (!tip) return;
+        tip.innerHTML = html;
+        tip.style.display = "block";
+        const vw = window.scrollX + document.documentElement.clientWidth;
+        let left = e.pageX + 14;
+        if (left + tip.offsetWidth > vw - 10) left = Math.max(window.scrollX + 8, e.pageX - tip.offsetWidth - 14);
+        tip.style.left = left + "px";
+        tip.style.top = (e.pageY + 14) + "px";
+      };
+      const hideRadarTip = () => { if (tip) tip.style.display = "none"; };
+
+      // Station polygons (draw focused station last so it sits on top)
+      const ordered = selStns.slice().sort((a, b) => (a.color === focusCol ? 1 : b.color === focusCol ? -1 : 0));
+      ordered.forEach(item => {
+        if (hiddenColors.has(item.color)) return;
+        const isFocus = focusCol && item.color === focusCol;
+        const isDim = focusCol && item.color !== focusCol;
+        const g = el("g", { style: "cursor:pointer", opacity: isDim ? 0.22 : 1 }, svg);
+        const coords = [];
+        const dots = [];
+        LIVE_AXES.forEach((ax, i) => {
+          const v = liveNum(item.s, ax.key);
+          const b = bounds[i];
+          const norm = v == null ? 0.08 : Math.max(0.08, Math.min(1, (v - b.lo) / (b.hi - b.lo || 1)));
+          const a = angle(i);
+          const px = cx + Math.cos(a) * R * norm, py = cy + Math.sin(a) * R * norm;
+          coords.push(`${px.toFixed(1)},${py.toFixed(1)}`);
+          dots.push({ px, py, ax, v });
+        });
+
+        const summaryHtml = `<div class="tip__pin" style="color:${esc(item.color)}">${esc(name(item.s))} (${esc(item.s.code)})</div>` +
+          dots.map(d => {
+            const u = tc() ? d.ax.unitTc : d.ax.unitEn;
+            return `<div class="tip__row"><i style="background:${esc(item.color)}"></i><span>${esc(tc() ? d.ax.tc : d.ax.en)}: ${d.v == null ? "—" : esc(fmtVal(d.v) + " " + u)}</span></div>`;
+          }).join("");
+
+        const poly = el("polygon", {
+          points: coords.join(" "),
+          fill: item.color, "fill-opacity": isFocus ? 0.3 : 0.16,
+          stroke: item.color, "stroke-width": isFocus ? 3 : 2.1, "stroke-linejoin": "round"
+        }, g);
+
+        poly.addEventListener("mouseenter", () => { if (activeColor !== item.color) { activeColor = item.color; renderRadar(); } });
+        poly.addEventListener("mousemove", e => showRadarTip(e, summaryHtml));
+        poly.addEventListener("mouseleave", () => { hideRadarTip(); if (activeColor === item.color) { activeColor = null; renderRadar(); } });
+        poly.addEventListener("click", () => { lockedColor = lockedColor === item.color ? null : item.color; renderRadar(); });
+
+        dots.forEach(d => {
+          const c = el("circle", {
+            cx: d.px.toFixed(1), cy: d.py.toFixed(1),
+            r: d.v == null ? 2.6 : (isFocus ? 5.2 : 4.2),
+            fill: d.v == null ? surfCol : item.color,
+            stroke: d.v == null ? item.color : surfCol,
+            "stroke-width": 1.7
+          }, g);
+          const unit = tc() ? d.ax.unitTc : d.ax.unitEn;
+          const dotHtml = `<div class="tip__row"><i style="background:${esc(item.color)}"></i><span><b>${esc(name(item.s))}</b> · ${esc(tc() ? d.ax.tc : d.ax.en)}: ${d.v == null ? "—" : esc(fmtVal(d.v) + " " + unit)}</span></div>`;
+          c.addEventListener("mousemove", e => { e.stopPropagation(); showRadarTip(e, dotHtml); });
+          c.addEventListener("mouseleave", hideRadarTip);
+        });
+      });
+
+      container.innerHTML = "";
+      container.appendChild(svg);
+    }
+
+    container._chartApi = {
+      toggleColor(col) {
+        if (hiddenColors.has(col)) hiddenColors.delete(col);
+        else hiddenColors.add(col);
+        renderRadar();
+        return hiddenColors.has(col);
+      },
+      highlightColor(col) {
+        activeColor = col || null;
+        renderRadar();
+      },
+      isHidden(col) {
+        return hiddenColors.has(col);
+      }
+    };
+
+    renderRadar();
   }
 
   function renderLiveBars(container, selStns, bounds) {
