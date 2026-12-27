@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-27T16:30:00+08:00",
- "generalSituation_en": "The winter monsoon will continue to bring cold and dry weather to Guangdong tomorrow. With the monsoon moderating and a band of clouds covering the coastal areas gradually, temperatures will rise and it will be cloudier over the region in the following couple of days. Another surge of the monsoon is expected to reach southern China on New Year's Day, temperatures will fall over the region. It will be rather cool over the coast of Guangdong and cold over inland areas in the morning and at night during the weekend.",
- "generalSituation_tc": "冬季季候風會在明日繼續為廣東帶來寒冷及乾燥的天氣。隨著季候風緩和及一道雲帶逐漸覆蓋沿岸地區，隨後兩三日該區氣溫回升及雲量增多。預料另一股季候風會在元旦抵達華南，該區氣溫下降，週末期間廣東沿岸早晚相當清涼，內陸地區寒冷。",
- "retrieved_hkt": "2026-12-27 19:52 HKT",
+ "updateTime": "2026-12-28T02:50:00+08:00",
+ "generalSituation_en": "The winter monsoon will continue to bring cold and dry weather to Guangdong today. With the monsoon moderating and a band of clouds covering the coastal areas gradually, temperatures will rise and it will be cloudier over the region in the next couple of days. Another surge of the monsoon is expected to reach southern China on New Year's Day, temperatures will fall over the region. It will be rather cool over the coast of Guangdong and cold over inland areas in the morning and at night during the weekend.",
+ "generalSituation_tc": "冬季季候風會在今日繼續為廣東帶來寒冷及乾燥的天氣。隨著季候風緩和及一道雲帶逐漸覆蓋沿岸地區，未來兩三日該區氣溫回升及雲量增多。預料另一股季候風會在元旦抵達華南，該區氣溫下降，週末期間廣東沿岸早晚相當清涼，內陸地區寒冷。",
+ "retrieved_hkt": "2026-12-28 02:55 HKT",
  "days": [
   {
    "forecast_date": "2026-12-28",
@@ -12,13 +12,13 @@
    "weekday_tc": "星期一",
    "forecast_min_temp_c": 11,
    "forecast_max_temp_c": 17,
-   "forecast_min_rh_pct": 40,
+   "forecast_min_rh_pct": 35,
    "forecast_max_rh_pct": 75,
    "PSR": "Low",
-   "forecast_weather_en": "Fine at first. Cold and dry. Becoming cloudy.",
-   "forecast_weather_tc": "初時天晴，天氣寒冷及乾燥，漸轉多雲。",
-   "forecast_wind_en": "Northeast force 4.",
-   "forecast_wind_tc": "東北風4級。"
+   "forecast_weather_en": "Cold in the morning. Very dry at first. Mainly cloudy. Sunny periods during the day.",
+   "forecast_weather_tc": "早上寒冷。初時非常乾燥。大致多雲。日間部分時間有陽光。",
+   "forecast_wind_en": "North to northeast force 4.",
+   "forecast_wind_tc": "北至東北風4級。"
   },
   {
    "forecast_date": "2026-12-29",
