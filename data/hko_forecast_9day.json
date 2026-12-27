@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-27T00:00:00+08:00",
+ "updateTime": "2026-12-27T07:20:00+08:00",
  "generalSituation_en": "Under the persistent influence of an intense winter monsoon, it will be cold in the morning and at night over the coast of Guangdong today and tomorrow. The weather will be very cold over inland areas. It will be generally fine and very dry. With the monsoon moderating, temperatures will rise over southern China midweek this week. It will be cloudier over the region. Another surge of the monsoon is expected to reach southern China on Friday, temperatures will fall again over the region. The weather will be rather cool in the morning and at night over the coast of Guangdong over the weekend. It will be cold over inland areas.",
  "generalSituation_tc": "受強烈冬季季候風的持續影響，今明兩日廣東沿岸早晚寒冷，內陸地區嚴寒，天氣普遍晴朗及非常乾燥。隨著季候風緩和，本週中期華南氣溫回升，該區雲量增多。預料另一股季候風會在星期五抵達華南，該區氣溫再度下降，週末期間廣東沿岸早晚相當清涼，內陸地區寒冷。",
- "retrieved_hkt": "2026-12-27 02:55 HKT",
+ "retrieved_hkt": "2026-12-27 10:39 HKT",
  "days": [
   {
    "forecast_date": "2026-12-27",
@@ -15,10 +15,10 @@
    "forecast_min_rh_pct": 25,
    "forecast_max_rh_pct": 55,
    "PSR": "Low",
-   "forecast_weather_en": "Cold in the morning. Very dry and becoming fine.",
-   "forecast_weather_tc": "早上寒冷。漸轉天晴，天氣非常乾燥。",
-   "forecast_wind_en": "North to northeast force 4 to 5, force 6 offshore and up to force 8 on high ground at first.",
-   "forecast_wind_tc": "北至東北風4至5級，初時離岸6級，高地達8級。"
+   "forecast_weather_en": "Cold in the morning. Fine and very dry.",
+   "forecast_weather_tc": "早上寒冷。天晴及非常乾燥。",
+   "forecast_wind_en": "North to northeast force 4 to 5, force 6 offshore and on high ground at first.",
+   "forecast_wind_tc": "北至東北風4至5級，初時離岸及高地6級。"
   },
   {
    "forecast_date": "2026-12-28",
