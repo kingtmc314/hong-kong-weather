@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-29T11:30:00+08:00",
- "generalSituation_en": "The winter monsoon now affecting the coast of Guangdong will be replaced by an easterly airstream gradually. Temperatures will rise further over the region in the next couple of days. A cold front is expected to move across the coast of southern China between New Year's Eve and New Year's Day morning. Temperatures will fall again over the region. Under the influence of the associated monsoon, it will be rather cool in the morning and at night over the coast of Guangdong during the weekend and early next week. It will be cold over inland areas. A replenishment of the monsoon is expected to affect southern China midweek next week. Temperatures will remain low over the region.",
- "generalSituation_tc": "現時影響廣東沿岸的冬季季候風會逐漸被一股偏東氣流取代，未來一兩日該區氣溫進一步回升。預料一道冷鋒會在除夕夜至元旦早上橫過華南沿岸，該區氣溫再度下降。受隨後的季候風影響，週末至下週初廣東沿岸早晚相當清涼，內陸地區寒冷。預料一股季候風補充會在下週中期影響華南，該區氣溫持續偏低。",
- "retrieved_hkt": "2026-12-29 12:41 HKT",
+ "updateTime": "2026-12-29T16:30:00+08:00",
+ "generalSituation_en": "Under the influence of an easterly airstream, temperatures will rise further over the coast of Guangdong tomorrow. A cold front is expected to move across the coast of southern China between New Year's Eve and New Year's Day morning. Temperatures will fall again over the region. Under the influence of the associated winter monsoon, it will be rather cool in the morning and at night over the coast of Guangdong during the weekend and early next week. It will be cold over inland areas. A replenishment of the monsoon is expected to affect southern China midweek next week. Temperatures will remain low over the region.",
+ "generalSituation_tc": "受偏東氣流影響，明日廣東沿岸氣溫進一步回升。預料一道冷鋒會在除夕夜至元旦早上橫過華南沿岸，該區氣溫再度下降。受隨後的冬季季候風影響，週末至下週初廣東沿岸早晚相當清涼，內陸地區寒冷。預料一股季候風補充會在下週中期影響華南，該區氣溫持續偏低。",
+ "retrieved_hkt": "2026-12-29 21:38 HKT",
  "days": [
   {
    "forecast_date": "2026-12-30",
@@ -29,8 +29,8 @@
    "forecast_min_rh_pct": 65,
    "forecast_max_rh_pct": 95,
    "PSR": "Low",
-   "forecast_weather_en": "Sunny periods. Visibility relatively low at first. One or two light rain patches in the morning and at night. Warm during the day.",
-   "forecast_weather_tc": "部分時間有陽光。初時能見度較低。早晚有一兩陣微雨。日間溫暖。",
+   "forecast_weather_en": "Sunny periods. Visibility relatively low in some areas. One or two light rain patches in the morning and at night. Warm during the day.",
+   "forecast_weather_tc": "部分時間有陽光，局部地區能見度較低。早晚有一兩陣微雨。日間溫暖。",
    "forecast_wind_en": "Light winds force 2, north force 4 later.",
    "forecast_wind_tc": "微風2級，稍後北風4級。"
   },
