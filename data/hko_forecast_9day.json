@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-29T16:30:00+08:00",
- "generalSituation_en": "Under the influence of an easterly airstream, temperatures will rise further over the coast of Guangdong tomorrow. A cold front is expected to move across the coast of southern China between New Year's Eve and New Year's Day morning. Temperatures will fall again over the region. Under the influence of the associated winter monsoon, it will be rather cool in the morning and at night over the coast of Guangdong during the weekend and early next week. It will be cold over inland areas. A replenishment of the monsoon is expected to affect southern China midweek next week. Temperatures will remain low over the region.",
- "generalSituation_tc": "受偏東氣流影響，明日廣東沿岸氣溫進一步回升。預料一道冷鋒會在除夕夜至元旦早上橫過華南沿岸，該區氣溫再度下降。受隨後的冬季季候風影響，週末至下週初廣東沿岸早晚相當清涼，內陸地區寒冷。預料一股季候風補充會在下週中期影響華南，該區氣溫持續偏低。",
- "retrieved_hkt": "2026-12-29 21:38 HKT",
+ "updateTime": "2026-12-30T00:00:00+08:00",
+ "generalSituation_en": "Under the influence of an easterly airstream, temperatures will further rise over the coast of Guangdong today. A cold front is expected to move across the coast of southern China between New Year's Eve and New Year's Day morning. Temperatures will fall again over the region. Under the influence of the associated winter monsoon, it will be rather cool in the morning and at night over the coast of Guangdong during the weekend and early next week. It will be cold over inland areas. A replenishment of the monsoon is expected to affect southern China midweek next week. Temperatures will remain low over the region.",
+ "generalSituation_tc": "受偏東氣流影響，今日廣東沿岸氣溫進一步回升。預料一道冷鋒會在除夕夜至元旦早上橫過華南沿岸，該區氣溫再度下降。受隨後的冬季季候風影響，週末至下週初廣東沿岸早晚相當清涼，內陸地區寒冷。預料一股季候風補充會在下週中期影響華南，該區氣溫持續偏低。",
+ "retrieved_hkt": "2026-12-30 05:17 HKT",
  "days": [
   {
    "forecast_date": "2026-12-30",
