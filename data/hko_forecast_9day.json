@@ -1,17 +1,17 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-30T16:30:00+08:00",
- "generalSituation_en": "A cold front will move across the coast of southern China between New Year's Eve and at first on New Year's Day. Temperatures will fall appreciably over the region. Under the influence of the associated winter monsoon, it will be rather cool in the morning and at night over the coast of Guangdong over the weekend. It will be cold over inland areas. With the monsoon moderating slightly, it will be cool in the morning and at night over Guangdong, and daytime temperatures will rise slightly early next week. A replenishment of the monsoon is expected to affect southern China in the middle and latter parts of next week, it will become cold over the region.",
- "generalSituation_tc": "一道冷鋒會在除夕夜至元旦初時橫過華南沿岸，該區氣溫顯著下降。受隨後的冬季季候風影響，週末期間廣東沿岸早晚相當清涼，內陸地區寒冷。隨著季候風稍為緩和，下週初廣東早晚清涼，日間氣溫略為回升。預料一股季候風補充會在下週中後期影響華南，該區天氣轉冷。",
- "retrieved_hkt": "2026-12-30 20:55 HKT",
+ "updateTime": "2026-12-31T00:00:00+08:00",
+ "generalSituation_en": "A cold front will move across the coast of southern China tonight to early tomorrow. Temperatures will fall appreciably over the region. Under the influence of the associated winter monsoon, it will be rather cool in the morning and at night over the coast of Guangdong over the weekend. It will be cold over inland areas. With the monsoon moderating slightly, it will be cool in the morning and at night over Guangdong, and daytime temperatures will rise slightly early next week. A replenishment of the monsoon is expected to affect southern China in the middle and latter parts of next week, it will become cold over the region.",
+ "generalSituation_tc": "一道冷鋒會在今夜至明日初時橫過華南沿岸，該區氣溫顯著下降。受隨後的冬季季候風影響，週末期間廣東沿岸早晚相當清涼，內陸地區寒冷。隨著季候風稍為緩和，下週初廣東早晚清涼，日間氣溫略為回升。預料一股季候風補充會在下週中後期影響華南，該區天氣轉冷。",
+ "retrieved_hkt": "2026-12-31 04:49 HKT",
  "days": [
   {
    "forecast_date": "2026-12-31",
    "weekday_en": "Thursday",
    "weekday_tc": "星期四",
    "forecast_min_temp_c": 19,
-   "forecast_max_temp_c": 24,
+   "forecast_max_temp_c": 23,
    "forecast_min_rh_pct": 70,
    "forecast_max_rh_pct": 95,
    "PSR": "Low",
