@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2026-12-31T11:30:00+08:00",
- "generalSituation_en": "Under the influence of the winter monsoon and a broad band of clouds, it will be windy and become appreciably cooler over the coast of southern China in the next couple of days. It will be rather cool in the morning and at night over the weekend, and cold over inland areas. The band of clouds covering southern China is expected to thin out briefly early next week. Temperatures will rise slightly during the day over the region, and it will still be cool in the morning and at night. A replenishment of the winter monsoon will bring cold and dry weather to southern China in the middle and latter parts of next week. It will be brighter over the region.",
- "generalSituation_tc": "受冬季季候風及一道廣闊雲帶影響，未來一兩日華南沿岸顯著轉涼，風勢頗大，週末期間早晚相當清涼，內陸地區寒冷。預料覆蓋華南的雲帶會在下週初短暫轉薄，該區日間氣溫略為回升，早晚仍然清涼。冬季季候風補充會在下週中後期為華南帶來寒冷及乾燥的天氣，該區天色較為明朗。",
- "retrieved_hkt": "2026-12-31 11:43 HKT",
+ "updateTime": "2026-12-31T16:30:00+08:00",
+ "generalSituation_en": "Under the influence of the winter monsoon and a broad band of clouds, it will be windy and become appreciably cooler over the coast of southern China in the next couple of days. It will be rather cool in the morning and at night over the weekend, and cold over inland areas. The band of clouds covering southern China is expected to thin out briefly early next week. Temperatures will rise slightly during the day over the region, and it will still be rather cool in the morning and at night. A replenishment of the winter monsoon will bring cold and dry weather to southern China in the middle and latter parts of next week. It will be brighter over the region.",
+ "generalSituation_tc": "受冬季季候風及一道廣闊雲帶影響，未來一兩日華南沿岸顯著轉涼，風勢頗大，週末期間早晚相當清涼，內陸地區寒冷。預料覆蓋華南的雲帶會在下週初短暫轉薄，該區日間氣溫略為回升，早晚仍然相當清涼。冬季季候風補充會在下週中後期為華南帶來寒冷及乾燥的天氣，該區天色較為明朗。",
+ "retrieved_hkt": "2026-12-31 21:13 HKT",
  "days": [
   {
    "forecast_date": "2027-01-01",
@@ -15,10 +15,10 @@
    "forecast_min_rh_pct": 50,
    "forecast_max_rh_pct": 85,
    "PSR": "Low",
-   "forecast_weather_en": "Becoming appreciably cooler. Mainly cloudy. One or two light rain patches at first. Dry with bright periods during the day.",
-   "forecast_weather_tc": "天氣顯著轉涼。大致多雲。初時有一兩陣微雨。日間部分時間天色明朗及乾燥。",
-   "forecast_wind_en": "North to northeast force 4 to 5, occasionally force 6 offshore and on high ground.",
-   "forecast_wind_tc": "北至東北風4至5級，離岸及高地間中6級。"
+   "forecast_weather_en": "Becoming cool appreciably. Mainly cloudy. One or two light rain patches at first, visibility rather low in some areas. Dry with bright periods during the day.",
+   "forecast_weather_tc": "天氣顯著轉涼。大致多雲。初時有一兩陣微雨，部分地區能見度頗低。日間部分時間天色明朗及乾燥。",
+   "forecast_wind_en": "North force 4 to 5, occasionally force 6 offshore and on high ground.",
+   "forecast_wind_tc": "北風4至5級，離岸及高地間中6級。"
   },
   {
    "forecast_date": "2027-01-02",
