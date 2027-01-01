@@ -1,10 +1,10 @@
 {
  "source_url_en": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
  "source_url_tc": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc",
- "updateTime": "2027-01-01T16:30:00+08:00",
- "generalSituation_en": "Under the influence of the winter monsoon and a broad band of clouds, it will become cold over the coast of Guangdong in the next couple of days. The band of clouds covering southern China is expected to thin out early next week. Daytime temperatures will rise slightly over the region, it will still be rather cool in the morning and at night. A replenishment of the winter monsoon will persistently bring cold and dry weather to southern China in the middle and latter parts of next week. The weather will be mainly fine over the region.",
- "generalSituation_tc": "受冬季季候風及一道廣闊雲帶影響，未來一兩日廣東沿岸漸轉寒冷。預料覆蓋華南的雲帶會在下週初轉薄，該區日間氣溫略為回升，早晚仍然相當清涼。冬季季候風補充會在下週中後期持續為華南帶來寒冷及乾燥的天氣，該區天色大致良好。",
- "retrieved_hkt": "2027-01-01 21:45 HKT",
+ "updateTime": "2027-01-02T04:45:00+08:00",
+ "generalSituation_en": "Under the influence of the winter monsoon and a broad band of clouds, it will become cold over the coast of Guangdong today and tomorrow. The band of clouds covering southern China is expected to thin out early next week. Daytime temperatures will rise slightly over the region, it will still be rather cool in the morning and at night. A replenishment of the winter monsoon will persistently bring cold and dry weather to southern China in the middle and latter parts of next week. The weather will be mainly fine over the region.",
+ "generalSituation_tc": "受冬季季候風及一道廣闊雲帶影響，今明兩日廣東沿岸漸轉寒冷。預料覆蓋華南的雲帶會在下週初轉薄，該區日間氣溫略為回升，早晚仍然相當清涼。冬季季候風補充會在下週中後期持續為華南帶來寒冷及乾燥的天氣，該區天色大致良好。",
+ "retrieved_hkt": "2027-01-02 05:22 HKT",
  "days": [
   {
    "forecast_date": "2027-01-02",
@@ -12,7 +12,7 @@
    "weekday_tc": "星期六",
    "forecast_min_temp_c": 14,
    "forecast_max_temp_c": 17,
-   "forecast_min_rh_pct": 50,
+   "forecast_min_rh_pct": 45,
    "forecast_max_rh_pct": 65,
    "PSR": "Low",
    "forecast_weather_en": "Mainly cloudy and dry. Rather cool in the morning and at night. Bright periods during the day.",
